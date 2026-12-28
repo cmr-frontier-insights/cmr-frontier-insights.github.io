@@ -6,10 +6,11 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   daily:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     env:
       FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
@@ -42,6 +43,13 @@ jobs:
           restore-keys: cmr-db-${{ runner.os }}-
       - name: Score and render daily report
         run: python -m src pipeline --hours 168
+      - name: Commit daily report and accumulated database
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cmr.sqlite3 data/daily-*.md data/items.json data/hot.json data/cumulative.json web/data/registry.js
+          git diff --cached --quiet || git commit -m "chore: 每日出刊与历史数据（自动）"
+          git push
       - uses: actions/upload-artifact@v4
         with:
           name: daily-report

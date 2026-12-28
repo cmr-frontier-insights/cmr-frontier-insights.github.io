@@ -1,9 +1,69 @@
 {
   "realtime": [
     {
+      "event_key": "item:cf56310035aced4b27ad002734a468b33f04e39a",
+      "title": "锂电池储能柜铁路试运在渝开启",
+      "heat": 1.85,
+      "source_count": 3,
+      "sources": [
+        "人民网（官媒）",
+        "新华网（官媒）",
+        "科技日报（官媒）"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:33:57.129032+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [
+          "人民日报"
+        ],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "cf56310035aced4b27ad002734a468b33f04e39a",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1227/c1004-40858445.html",
+          "published_at": "2026-12-27T00:33:57.129032+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
+        {
+          "id": "b10d8a7a7c3f5c666238b789736ca263382b8b3d",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/20261226/b360b255a2684a0f8b3e2b65e06f5dc9/c.html",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
       "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 3.48,
+      "heat": 0.89,
       "source_count": 4,
       "sources": [
         "人民网（官媒）",
@@ -86,7 +146,7 @@
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 1.98,
+      "heat": 0.51,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -138,7 +198,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.43,
+      "heat": 0.11,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -188,7 +248,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.43,
+      "heat": 0.11,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -239,9 +299,69 @@
   ],
   "weekly": [
     {
+      "event_key": "item:cf56310035aced4b27ad002734a468b33f04e39a",
+      "title": "锂电池储能柜铁路试运在渝开启",
+      "heat": 1.85,
+      "source_count": 3,
+      "sources": [
+        "人民网（官媒）",
+        "新华网（官媒）",
+        "科技日报（官媒）"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:33:57.129032+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [
+          "人民日报"
+        ],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "cf56310035aced4b27ad002734a468b33f04e39a",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1227/c1004-40858445.html",
+          "published_at": "2026-12-27T00:33:57.129032+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
+        {
+          "id": "b10d8a7a7c3f5c666238b789736ca263382b8b3d",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/20261226/b360b255a2684a0f8b3e2b65e06f5dc9/c.html",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
       "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 3.48,
+      "heat": 0.89,
       "source_count": 4,
       "sources": [
         "人民网（官媒）",
@@ -324,7 +444,7 @@
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 1.98,
+      "heat": 0.51,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -376,7 +496,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.43,
+      "heat": 0.11,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -426,7 +546,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.43,
+      "heat": 0.11,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -477,9 +597,69 @@
   ],
   "monthly": [
     {
+      "event_key": "item:cf56310035aced4b27ad002734a468b33f04e39a",
+      "title": "锂电池储能柜铁路试运在渝开启",
+      "heat": 1.85,
+      "source_count": 3,
+      "sources": [
+        "人民网（官媒）",
+        "新华网（官媒）",
+        "科技日报（官媒）"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:33:57.129032+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [
+          "人民日报"
+        ],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "cf56310035aced4b27ad002734a468b33f04e39a",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1227/c1004-40858445.html",
+          "published_at": "2026-12-27T00:33:57.129032+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
+        {
+          "id": "b10d8a7a7c3f5c666238b789736ca263382b8b3d",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/20261226/b360b255a2684a0f8b3e2b65e06f5dc9/c.html",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
       "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 3.48,
+      "heat": 0.89,
       "source_count": 4,
       "sources": [
         "人民网（官媒）",
@@ -562,7 +742,7 @@
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 1.98,
+      "heat": 0.51,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -614,7 +794,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.43,
+      "heat": 0.11,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -664,7 +844,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.43,
+      "heat": 0.11,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",

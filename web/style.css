@@ -194,6 +194,8 @@ kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px solid var
 .rest-list li { margin: 5px 0; }
 .report-box { margin-top: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; font-size: 12px; }
 .report-box summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.report-switch { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.report-switch .link-btn.active { font-weight: 700; color: var(--accent); }
 .markdown { white-space: pre-wrap; font-size: 11.5px; line-height: 1.6; color: var(--muted); margin-top: 10px; max-height: 420px; overflow: auto; }
 
 /* 排行条（热点榜 / 累积榜共用） */

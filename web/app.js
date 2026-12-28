@@ -145,8 +145,16 @@
       const pred = GROUPS[Number(state.category)][1];
       list = list.filter(pred);
     }
-    html += `<div class="feed-day">${esc(fmtDay(D.date || D.generatedAt))}<small>精选 ${list.length} 条 · 五维评分排序</small></div>`;
-    html += list.map(feedCard).join("") || '<div class="card muted">当前暂无精选条目</div>';
+    const byDay = new Map();
+    for (const i of list) {
+      const d = (i.published_at || "").slice(0, 10) || "未标日期";
+      if (!byDay.has(d)) byDay.set(d, []);
+      byDay.get(d).push(i);
+    }
+    const days = [...byDay.keys()].sort().reverse();
+    html += days.map(d => `<div class="feed-day">${esc(fmtDay(d))}<small>精选 ${byDay.get(d).length} 条 · 五维评分排序</small></div>`
+      + byDay.get(d).sort((a, b) => (b.score || 0) - (a.score || 0)).map(feedCard).join("")).join("")
+      || '<div class="card muted">当前暂无精选条目</div>';
     const restAll = ITEMS.filter(i => !i.selected && i.relevance >= 40);
     const perSource = {}, rest = [];
     for (const i of restAll) {
@@ -160,9 +168,22 @@
       html += `<div class="group-title">其余动态一览 · ${restAll.length}</div><div class="card"><ul class="rest-list">` +
         rest.map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
     }
-    html += `<details class="report-box"><summary>展开完整日报 Markdown（${esc(D.date || "")}）</summary><div class="markdown">${esc(D.daily || "")}</div></details>`;
+    const reports = D.reports || (D.date ? { [D.date]: D.daily || "" } : {});
+    const repDates = Object.keys(reports).sort().reverse();
+    const initialRep = repDates.includes(D.date) ? D.date : (repDates[0] || "");
+    html += `<details class="report-box"><summary>日报归档 · 共 ${repDates.length} 期（点击展开并切换日期）</summary>
+      <div class="report-switch">${repDates.map(d => `<button class="link-btn${d === initialRep ? " active" : ""}" data-report-date="${esc(d)}">${esc(d)}</button>`).join("")}</div>
+      <div class="markdown" id="report-md">${esc(reports[initialRep] || "")}</div></details>`;
     box.innerHTML = html;
     box.onclick = e => {
+      const pick = e.target.closest("[data-report-date]");
+      if (pick) {
+        const d = pick.dataset.reportDate;
+        const md = $("#report-md");
+        if (md) md.textContent = reports[d] || "";
+        box.querySelectorAll("[data-report-date]").forEach(b => b.classList.toggle("active", b === pick));
+        return;
+      }
       const row = e.target.closest("[data-goto]");
       if (!row) return;
       const target = document.getElementById("item-" + row.dataset.goto);

@@ -2,7 +2,7 @@
   "element": [
     {
       "name": "Y",
-      "heat": 1.87,
+      "heat": 1.37,
       "reports": 3,
       "items": [
         {
@@ -36,7 +36,7 @@
     },
     {
       "name": "Gd",
-      "heat": 1.48,
+      "heat": 1.27,
       "reports": 2,
       "items": [
         {
@@ -93,7 +93,7 @@
     },
     {
       "name": "Sc",
-      "heat": 0.69,
+      "heat": 0.18,
       "reports": 3,
       "items": [
         {
@@ -127,7 +127,7 @@
     },
     {
       "name": "La",
-      "heat": 0.48,
+      "heat": 0.12,
       "reports": 2,
       "items": [
         {
@@ -152,7 +152,7 @@
     },
     {
       "name": "Tb",
-      "heat": 0.42,
+      "heat": 0.11,
       "reports": 1,
       "items": [
         {
@@ -168,7 +168,7 @@
     },
     {
       "name": "Dy",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -184,7 +184,7 @@
     },
     {
       "name": "Er",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -200,7 +200,7 @@
     },
     {
       "name": "Ho",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -216,7 +216,7 @@
     },
     {
       "name": "Tm",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -232,7 +232,7 @@
     },
     {
       "name": "Yb",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -248,7 +248,7 @@
     },
     {
       "name": "Ce",
-      "heat": 0.21,
+      "heat": 0.05,
       "reports": 1,
       "items": [
         {
@@ -264,7 +264,7 @@
     },
     {
       "name": "Pr",
-      "heat": 0.19,
+      "heat": 0.05,
       "reports": 1,
       "items": [
         {
@@ -282,9 +282,63 @@
   "material": [
     {
       "name": "高分子",
-      "heat": 3.71,
-      "reports": 13,
+      "heat": 3.04,
+      "reports": 19,
       "items": [
+        {
+          "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
+          "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20475",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "15f3cc9dc365eeb6e1ccb69ea5e54627225d1218",
+          "title": "Hydration‐Triggered Phosphorescence Enhancement",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-27310",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 59.2
+        },
+        {
+          "id": "84d11a843186b3fec2eb9e5b7705e4eccd500ee3",
+          "title": "Coupling External Polymer Activation and Intracrystalline Transport in ZSM‐5‐Catalyzed Polyolefin Hydrocracking to Propane",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-25023",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.7
+        },
+        {
+          "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li\n                    <sub>2</sub>\n                    O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3143794",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 62.6
+        },
+        {
+          "id": "2991b2be5d0b9fe3a87f859efe690d8237e50697",
+          "title": "Controlled Synthesis of Low‐Molar‐Mass Poly(vinylidene fluoride): Facile Access to Bimodal Blends for High Dielectricity",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2965513",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 59.6
+        },
+        {
+          "id": "ece0ddcf11b3f3a0f9c2f73069ef7a97a0a44889",
+          "title": "Direct Transamidation of Aromatic Amides for Dynamic Covalent Polymer Networks",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c21967",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 59.6
+        },
         {
           "id": "00bfe76a437780daaff47ebf190cf82e99f12cb4",
           "title": "β-Barrel Nanopores Designed for Insertion into Thick Block Copolymer Membranes",
@@ -405,53 +459,125 @@
       ]
     },
     {
-      "name": "分子筛",
-      "heat": 2.41,
-      "reports": 4,
+      "name": "电池正极",
+      "heat": 2.15,
+      "reports": 9,
       "items": [
         {
-          "id": "d41fdeac457e6bdaad1f5c5b63f1873d099a3505",
-          "title": "超高硅多级孔ZSM-5分子筛助力废塑料催...",
+          "id": "2b5e64bf21596688efb5ac0b1fe1e566e156986f",
+          "title": "高镍电池为何寿命短？原子尺度找到病根",
           "source": "科学网",
           "source_id": "sciencenet",
-          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
-          "published_at": "2026-12-26T02:10:14.315579+00:00",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576951.shtm",
+          "published_at": "2026-12-27T10:33:05.721639+00:00",
           "score": 43.8
         },
         {
-          "id": "a10a26aa32243f4cd48f82376fc0c802309ef5cf",
-          "title": "超高硅多级孔ZSM-5分子筛助力废塑料催化转化",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
-          "published_at": "2026-12-26T02:10:14.311526+00:00",
-          "score": 47.1
-        },
-        {
-          "id": "d4c424021494f6960ec90af767b1e5551c0ec1ca",
-          "title": "10年磨出一双看穿分子筛的“眼睛”",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576523.shtm",
-          "published_at": "2026-12-25T01:28:52.714610+00:00",
-          "score": 0
-        },
-        {
-          "id": "7dfae8e6b339f9056ddaebb578a9f2b44ea7e1b3",
-          "title": "Ethene Dimerization and Oligomerization on Acidic Mordenite: The Effects of Acid Site Locations on Reactivity, Selectivity, and Stability",
+          "id": "bebc4f3c3b1d890c4b8f7093440a0b5f0b338087",
+          "title": "Electrochemical Hydrodefluorination of Perfluorooctanoic Acid Regulated by Interfacial Pd-H*",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
           "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/acscatal.6c07427",
+          "link": "https://doi.org/10.1021/acscatal.6c06600",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.5
+        },
+        {
+          "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
+          "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24458",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "5ee6600e002f721ceb993b2f60e757a702d421e5",
+          "title": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24366",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.2
+        },
+        {
+          "id": "fd08ab7ab289212869046d4d00f4e8acf473d7e3",
+          "title": "Transport closures for charged porous materials",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.41062v1",
+          "published_at": "2026-12-24T14:40:26+00:00",
+          "score": 52.1
+        },
+        {
+          "id": "d99502f4d53fe38337d622c533cb8729fa84a51f",
+          "title": "Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.76193",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "9e266c8aa9e0a22c33e03dea452ca51eb4ef07f6",
+          "title": "Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3505402",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 68.7
+        },
+        {
+          "id": "c359b32321e732b89e6226bf7907675cc28945d1",
+          "title": "Electronic limitations and ionic transport in manganese-based olivines",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014858/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 55.5
+        },
+        {
+          "id": "0685aa1256a0352f7dbb13907db3318a28c26c51",
+          "title": "Adaptive Proton‐Blocking Sodium Layers Enable Air‐Stable Sodium‐Ion Cathodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6595575",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 59.2
+          "score": 68.7
         }
       ]
     },
     {
       "name": "钙钛矿",
-      "heat": 2.31,
-      "reports": 7,
+      "heat": 1.79,
+      "reports": 9,
       "items": [
+        {
+          "id": "db9c25f30d538cb72f2730b00fa4070cdd839005",
+          "title": "新制备钙钛矿太阳能模组CTM效率损失...",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576909.shtm",
+          "published_at": "2026-12-27T02:47:05.895119+00:00",
+          "score": 43.8
+        },
+        {
+          "id": "3f1f1ebf60d19dd6b3204b5699af918c4688d91a",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9
+        },
+        {
+          "id": "e8409776b72b38430828c436e8f8b51002e4451a",
+          "title": "Molecule Engineering Reinforced Buried Interfacial Contact for Fully Textured Monolithic Perovskite–Silicon Tandem Solar Cells",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4040281",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 65.2
+        },
         {
           "id": "7602f7d00a77043606a7a6d64fb819ce901a375a",
           "title": "新制备钙钛矿太阳能模组CTM效率损失仅6.3%",
@@ -505,21 +631,12 @@
           "link": "https://doi.org/10.1021/jacs.6c20779",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 62.2
-        },
-        {
-          "id": "83ced0ed53ff6b685ce03cf761230487437ed903",
-          "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
-          "source": "Nature Energy",
-          "source_id": "nature_energy",
-          "link": "https://www.nature.com/articles/s41560-026-02140-4",
-          "published_at": "2026-12-21T00:00:00+00:00",
-          "score": 56.2
         }
       ]
     },
     {
       "name": "稀土永磁",
-      "heat": 2.16,
+      "heat": 1.54,
       "reports": 1,
       "items": [
         {
@@ -534,80 +651,28 @@
       ]
     },
     {
-      "name": "电池正极",
-      "heat": 1.74,
-      "reports": 7,
+      "name": "框架材料",
+      "heat": 1.21,
+      "reports": 8,
       "items": [
         {
-          "id": "fd08ab7ab289212869046d4d00f4e8acf473d7e3",
-          "title": "Transport closures for charged porous materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.41062v1",
-          "published_at": "2026-12-24T14:40:26+00:00",
-          "score": 52.1
-        },
-        {
-          "id": "d99502f4d53fe38337d622c533cb8729fa84a51f",
-          "title": "Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
+          "id": "32ce3cc0ff549d762e61b8ac5e1bb9b57b6be000",
+          "title": "Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering",
           "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
           "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/adma.76193",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 63.6
+          "link": "https://doi.org/10.1021/jacs.6c20867",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 59.6
         },
         {
-          "id": "9e266c8aa9e0a22c33e03dea452ca51eb4ef07f6",
-          "title": "Bicontinuous Crystalline–Amorphous Heterostructures via Defect Reorganization to Modulate Jahn–Teller Distortion for Highly Stable Sodium‐Ion Batteries",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.3505402",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 68.7
-        },
-        {
-          "id": "c359b32321e732b89e6226bf7907675cc28945d1",
-          "title": "Electronic limitations and ionic transport in manganese-based olivines",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014858/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 55.5
-        },
-        {
-          "id": "0685aa1256a0352f7dbb13907db3318a28c26c51",
-          "title": "Adaptive Proton‐Blocking Sodium Layers Enable Air‐Stable Sodium‐Ion Cathodes",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.6595575",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 68.7
-        },
-        {
-          "id": "f793bc4feeff41ff2e258aacbd7ff65a012d9313",
-          "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
-          "source": "Nature Materials",
-          "source_id": "nature_mater",
-          "link": "https://www.nature.com/articles/s41563-026-02814-0",
-          "published_at": "2026-12-21T00:00:00+00:00",
+          "id": "124eb3e9952888345aa4e5295b397639f9a0bdfc",
+          "title": "Reversibly Delocalized Single-Atom Catalysts",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20799",
+          "published_at": "2026-12-26T00:00:00+00:00",
           "score": 56.2
         },
-        {
-          "id": "1a5840040f82bb1247429eed02843adf71620a6a",
-          "title": "Unlocking rechargeable fluorinated carbon",
-          "source": "Nature Materials",
-          "source_id": "nature_mater",
-          "link": "https://www.nature.com/articles/s41563-026-02791-4",
-          "published_at": "2026-12-21T00:00:00+00:00",
-          "score": 56.2
-        }
-      ]
-    },
-    {
-      "name": "框架材料",
-      "heat": 1.59,
-      "reports": 6,
-      "items": [
         {
           "id": "388891e04af7b538dcdf29295c2b22e50f2a2d32",
           "title": "Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework",
@@ -665,10 +730,89 @@
       ]
     },
     {
-      "name": "合金与钢",
-      "heat": 1.37,
-      "reports": 4,
+      "name": "分子筛",
+      "heat": 1.14,
+      "reports": 6,
       "items": [
+        {
+          "id": "84d11a843186b3fec2eb9e5b7705e4eccd500ee3",
+          "title": "Coupling External Polymer Activation and Intracrystalline Transport in ZSM‐5‐Catalyzed Polyolefin Hydrocracking to Propane",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-25023",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.7
+        },
+        {
+          "id": "d41fdeac457e6bdaad1f5c5b63f1873d099a3505",
+          "title": "超高硅多级孔ZSM-5分子筛助力废塑料催...",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
+          "published_at": "2026-12-26T02:10:14.315579+00:00",
+          "score": 43.8
+        },
+        {
+          "id": "a10a26aa32243f4cd48f82376fc0c802309ef5cf",
+          "title": "超高硅多级孔ZSM-5分子筛助力废塑料催化转化",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
+          "published_at": "2026-12-26T02:10:14.311526+00:00",
+          "score": 47.1
+        },
+        {
+          "id": "57787e8e42ab79e7eaf676cf063f3c173032e3d6",
+          "title": "超高硅多级孔ZSM-5分子筛助力废塑料催化转化",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
+          "published_at": "2026-12-25T10:44:01.320077+00:00",
+          "score": 0
+        },
+        {
+          "id": "d4c424021494f6960ec90af767b1e5551c0ec1ca",
+          "title": "10年磨出一双看穿分子筛的“眼睛”",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576523.shtm",
+          "published_at": "2026-12-25T01:28:52.714610+00:00",
+          "score": 0
+        },
+        {
+          "id": "7dfae8e6b339f9056ddaebb578a9f2b44ea7e1b3",
+          "title": "Ethene Dimerization and Oligomerization on Acidic Mordenite: The Effects of Acid Site Locations on Reactivity, Selectivity, and Stability",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/acscatal.6c07427",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 59.2
+        }
+      ]
+    },
+    {
+      "name": "合金与钢",
+      "heat": 1.12,
+      "reports": 6,
+      "items": [
+        {
+          "id": "bebc4f3c3b1d890c4b8f7093440a0b5f0b338087",
+          "title": "Electrochemical Hydrodefluorination of Perfluorooctanoic Acid Regulated by Interfacial Pd-H*",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/acscatal.6c06600",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.5
+        },
+        {
+          "id": "15117d8023b4d86861a3317fa2bf3f35004c93d6",
+          "title": "Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7411477",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.5
+        },
         {
           "id": "d99502f4d53fe38337d622c533cb8729fa84a51f",
           "title": "Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
@@ -708,8 +852,56 @@
       ]
     },
     {
+      "name": "二维材料",
+      "heat": 0.4,
+      "reports": 1,
+      "items": [
+        {
+          "id": "410e3035748559c4a5360f6260bc85bb319189f4",
+          "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c17511",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 56.2
+        }
+      ]
+    },
+    {
+      "name": "先进陶瓷",
+      "heat": 0.4,
+      "reports": 1,
+      "items": [
+        {
+          "id": "105df680f77fc7630a54a8cac4312043e438f1e9",
+          "title": "A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c22089",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.0
+        }
+      ]
+    },
+    {
+      "name": "固态电解质",
+      "heat": 0.37,
+      "reports": 1,
+      "items": [
+        {
+          "id": "5ee6600e002f721ceb993b2f60e757a702d421e5",
+          "title": "Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24366",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.2
+        }
+      ]
+    },
+    {
       "name": "高熵材料",
-      "heat": 1.0,
+      "heat": 0.26,
       "reports": 3,
       "items": [
         {
@@ -743,8 +935,8 @@
     },
     {
       "name": "稀土矿物",
-      "heat": 0.39,
-      "reports": 1,
+      "heat": 0.17,
+      "reports": 3,
       "items": [
         {
           "id": "0bf8de217f39ab557b8ca0c3feccef0f5bcc221b",
@@ -754,12 +946,30 @@
           "link": "https://doi.org/10.1126/science.aef2946",
           "published_at": "2026-12-24T00:00:00+00:00",
           "score": 63.0
+        },
+        {
+          "id": "f3cf49acba0b92a512107b47f4447c6f34d69f93",
+          "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
+          "published_at": "2026-12-23T11:30:04+00:00",
+          "score": 43.8
+        },
+        {
+          "id": "b5be951c3de8d75448b1ae3b93b9ac1c6c1a55ae",
+          "title": "China and Central Asian nations vow to boost mineral supply chain links",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links",
+          "published_at": "2026-12-22T13:00:10+00:00",
+          "score": 43.8
         }
       ]
     },
     {
       "name": "稀土发光材料",
-      "heat": 0.18,
+      "heat": 0.05,
       "reports": 1,
       "items": [
         {
@@ -777,8 +987,8 @@
   "mechanism": [
     {
       "name": "界面与表面",
-      "heat": 18.74,
-      "reports": 47,
+      "heat": 14.27,
+      "reports": 62,
       "items": [
         {
           "id": "17d3fc33d5e5c7ec9ee997bd8d5e8038d5bb85e1",
@@ -824,6 +1034,114 @@
           "link": "https://doi.org/10.3301/rol.2026.37",
           "published_at": "2027-03-01T00:00:00+00:00",
           "score": 0
+        },
+        {
+          "id": "105df680f77fc7630a54a8cac4312043e438f1e9",
+          "title": "A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c22089",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.0
+        },
+        {
+          "id": "b5353a55a89b1c558bd00acb2b3212fdce1d90f2",
+          "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.75979",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.5
+        },
+        {
+          "id": "32ce3cc0ff549d762e61b8ac5e1bb9b57b6be000",
+          "title": "Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20867",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 59.6
+        },
+        {
+          "id": "33ca72a6dac51ca2f7e7c2132683bdc29a43b18a",
+          "title": "Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c19084",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "457fb04aad6abcf3b77386320c5374ff2d95a122",
+          "title": "Near-Unity CO 2 -to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c23255",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 60.6
+        },
+        {
+          "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
+          "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24458",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "3f1f1ebf60d19dd6b3204b5699af918c4688d91a",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9
+        },
+        {
+          "id": "84d11a843186b3fec2eb9e5b7705e4eccd500ee3",
+          "title": "Coupling External Polymer Activation and Intracrystalline Transport in ZSM‐5‐Catalyzed Polyolefin Hydrocracking to Propane",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-25023",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.7
+        },
+        {
+          "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li\n                    <sub>2</sub>\n                    O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3143794",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 62.6
+        },
+        {
+          "id": "d5eadc1e0f3d5860878de4623b74e5e020e6af06",
+          "title": "RNA‐Actuated Protein Degradation by CRISPR‒Cas7‐11 for Programming Sensing and Regulatory Protein Circuits",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4153690",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 58.9
+        },
+        {
+          "id": "15117d8023b4d86861a3317fa2bf3f35004c93d6",
+          "title": "Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7411477",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.5
+        },
+        {
+          "id": "57d59e2050d46438096c92ff2a0220f8784d605b",
+          "title": "Contact-Electro-Catalysis of CaF2 Regulated by Surface Fluorine",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c18971",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 61.0
         },
         {
           "id": "25a9deb647922d9fbb75d93e9ce351bc616037c6",
@@ -1006,6 +1324,15 @@
           "score": 55.5
         },
         {
+          "id": "1380c7f9eb27bf8535e763f6b566255607e5dbf6",
+          "title": "Electrostatic magic for flat-band regeneration in rhombohedral graphene",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40179v1",
+          "published_at": "2026-12-24T02:11:49+00:00",
+          "score": 53.5
+        },
+        {
           "id": "32f00bd430411854e0470429f8cc518965afccca",
           "title": "Site-Dependent Promotion of CO Hydrogenation on Rh(211): Role of Impurity Stability and Step-Edge Charge Distribution",
           "source": "ChemRxiv",
@@ -1040,6 +1367,24 @@
           "link": "https://doi.org/10.26434/chemrxiv.15014857/v1",
           "published_at": "2026-12-24T00:00:00+00:00",
           "score": 66.5
+        },
+        {
+          "id": "7d1c09f2472ee966123e677727c551a113a0cd06",
+          "title": "Electric-Field Control of Band Alignment in Graphene-Bilayer Silica Heterostructure",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40006v1",
+          "published_at": "2026-12-23T21:34:10+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "aaccc1990efef2c87c952ddf1bb1693cb26b4dee",
+          "title": "The hydrogen-deuterium isotope effect in the silicon T center: Microscopic mechanisms from first principles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.39890v1",
+          "published_at": "2026-12-23T19:39:52+00:00",
+          "score": 64.8
         },
         {
           "id": "667a272cf0250ccc05591a7d529ac555f89d026b",
@@ -1206,313 +1551,9 @@
       ]
     },
     {
-      "name": "表征方法",
-      "heat": 11.34,
-      "reports": 33,
-      "items": [
-        {
-          "id": "cfa1bc8e5e5adfed59973026e18bbf029267b9e9",
-          "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.22075/ppam.2026.41152.1226",
-          "published_at": "2027-05-01T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
-          "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 61.0
-        },
-        {
-          "id": "25a9deb647922d9fbb75d93e9ce351bc616037c6",
-          "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.41290v1",
-          "published_at": "2026-12-24T17:23:38+00:00",
-          "score": 66.0
-        },
-        {
-          "id": "af60d7b8b08feb7afa3eb1be055c08de5d4ea2ae",
-          "title": "The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.41265v1",
-          "published_at": "2026-12-24T17:06:58+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "fd08ab7ab289212869046d4d00f4e8acf473d7e3",
-          "title": "Transport closures for charged porous materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.41062v1",
-          "published_at": "2026-12-24T14:40:26+00:00",
-          "score": 52.1
-        },
-        {
-          "id": "61b9659233e206c538815053e15aa3074c40806f",
-          "title": "Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40808v1",
-          "published_at": "2026-12-24T11:25:02+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "388891e04af7b538dcdf29295c2b22e50f2a2d32",
-          "title": "Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c14063",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 63.0
-        },
-        {
-          "id": "f0b542e698967694e1652d1b50102cff18f2d42d",
-          "title": "Substituent Effects on the Photochemistry of Aqueous Phenolate-Based Anions Revealed by Extreme Ultraviolet Time-Resolved Photoelectron Spectroscopy",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c20822",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 61.0
-        },
-        {
-          "id": "d99502f4d53fe38337d622c533cb8729fa84a51f",
-          "title": "Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/adma.76193",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 63.6
-        },
-        {
-          "id": "0bf8de217f39ab557b8ca0c3feccef0f5bcc221b",
-          "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1126/science.aef2946",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 63.0
-        },
-        {
-          "id": "3645b0a2f99368cf66bdcbff20cd223131802f8d",
-          "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO$_2$(110) Surface",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40793v1",
-          "published_at": "2026-12-24T11:14:42+00:00",
-          "score": 53.5
-        },
-        {
-          "id": "7df760404860a72955b27a03c1371f0866050bf1",
-          "title": "Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40736v1",
-          "published_at": "2026-12-24T10:38:01+00:00",
-          "score": 52.1
-        },
-        {
-          "id": "adfe4a45e1af5230946cd3a4d2e2dc505f50c482",
-          "title": "Emissive‐State Energetics and Surface Structural Reorganization Govern Energy Dissipation in Atomically Precise C‐Centered Au(I)–Ag(I) Nanoclusters",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-26196",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 67.0
-        },
-        {
-          "id": "40c41ecb2b052dd25a953c8b1afa770ad0ebcc67",
-          "title": "Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40238v1",
-          "published_at": "2026-12-24T03:27:42+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "c359b32321e732b89e6226bf7907675cc28945d1",
-          "title": "Electronic limitations and ionic transport in manganese-based olivines",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014858/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 55.5
-        },
-        {
-          "id": "697f9d7817705283f1e6cb2e0b26392cf2773366",
-          "title": "CoGEF, EFEI and Newton Trajectories: The Role of Boundary Conditions in Mechanochemistry",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014876/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 53.5
-        },
-        {
-          "id": "736d6b7ec11d7a6141df56f363346c6c41591389",
-          "title": "Dynamic Surface Composition in AgAuCuPdPt High-Entropy Alloys for Formic Acid Electrooxidation",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014857/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 66.5
-        },
-        {
-          "id": "499b7cbbc2e5e17ae8b7483eed10eb1297a5f1c2",
-          "title": "Ontology-backed FAIR imaging and characterization data management for hydrogen electrochemical systems",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014856/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 60.4
-        },
-        {
-          "id": "3452c67cd367cb10c5d0abbde1774e89f00c8e0e",
-          "title": "Elucidating Fe behaviour in molten MgCl2 towards bio-derived FeNC oxygen reduction cathodes",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014859/v1",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 56.1
-        },
-        {
-          "id": "b2a1b24a2780b3f16ee40c5cae13fda5fb4b5d60",
-          "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.39718v1",
-          "published_at": "2026-12-23T18:44:38+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "c34553d5a468b3ba07373a8a32d0f3f2cbc715df",
-          "title": "Disorder-driven emergence of spin glass states in ZnFe$_{2}$O$_{4}$ particles",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.39641v1",
-          "published_at": "2026-12-23T18:07:22+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "316130157190b05085faffbd93cc8925d64fa34b",
-          "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.39495v1",
-          "published_at": "2026-12-23T16:53:39+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "0b7c9fcd3a06374054bec504fe1487131ebf7df5",
-          "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
-          "source": "Nature Materials",
-          "source_id": "nature_mater",
-          "link": "https://www.nature.com/articles/s41563-026-02842-w",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "01b96156c685d7ab8515039c450987657dfc7362",
-          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.38925v1",
-          "published_at": "2026-12-23T11:52:02+00:00",
-          "score": 53.5
-        },
-        {
-          "id": "3372b7fddff3f4d70aac3e4f268e2dadf156d90b",
-          "title": "Nickel-Catalyzed Decyanative Aminomethylation of Propargylic Esters Enabled by a Captodative Activation Strategy",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/acscatal.6c07435",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "ad1d242d6dfb0f65d1647dcb2efc789e4468db1a",
-          "title": "Sensitization Strategy for Visible‐Light‐Excited Organic Room‐Temperature Phosphorescence",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/adma.76212",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0
-        },
-        {
-          "id": "3151f53cde188db9b5d14acb9bbac197abe19940",
-          "title": "Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c21293",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 61.0
-        },
-        {
-          "id": "0545133d3cb6121d0f72df4a2b3c56e0bf5a6a7f",
-          "title": "Terahertz Lattice Dynamics Govern Topochemical Click Reactions in Molecular Solids",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c19729",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 63.6
-        },
-        {
-          "id": "13cd62a67da92707caefe0810e3cdfe042d1ad87",
-          "title": "Structural Factors Governing the Stability of Double‐Stranded Heterochiral β‐Helices",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.9311051",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "8042ec310eec96e209c93ee9f8f68c35afe9a657",
-          "title": "Ligand‐Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe‐N ‐C Nanozyme",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.7096234",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 61.0
-        },
-        {
-          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.2866318",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 67.5
-        },
-        {
-          "id": "ba3e6a12820dbaf502c73eebc6c6644a21d671c9",
-          "title": "Mechanistic Pathways of Copper Catalyst Reconstruction During CO\n                    <sub>2</sub>\n                    Electroreduction",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24775",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 61.0
-        },
-        {
-          "id": "9141eb5c90733a6c67823c9347fc6c1f74ca50b2",
-          "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co\n                    <sub>3</sub>\n                    O\n                    <sub>4</sub>\n                    to Promote Chlorine‐Mediated Ethylene Epoxidation",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.1084354",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 66.7
-        }
-      ]
-    },
-    {
       "name": "合成与制备",
-      "heat": 10.28,
-      "reports": 28,
+      "heat": 9.5,
+      "reports": 44,
       "items": [
         {
           "id": "55a8c6e6dfac3c0b571e98c4658d0a422fdbcb33",
@@ -1531,6 +1572,141 @@
           "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
           "published_at": "2027-03-01T00:00:00+00:00",
           "score": 61.0
+        },
+        {
+          "id": "105df680f77fc7630a54a8cac4312043e438f1e9",
+          "title": "A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c22089",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.0
+        },
+        {
+          "id": "b5353a55a89b1c558bd00acb2b3212fdce1d90f2",
+          "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.75979",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.5
+        },
+        {
+          "id": "26c9fb72088b9e6479902050ae595a7d4239429a",
+          "title": "Asymmetric Synthesis of Stelliferin D, Globostelletins C and D",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c18968",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
+          "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20475",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "a575b8d563f4c7e307fe3d742df9ee1ebee8f783",
+          "title": "Unexpected [4 + 2] Selectivity in Gold-Mediated Dearomative Pyrrole–Alkene Cycloaddition to Access 7-Azanorbornenes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20437",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "806cc1e25a29f1c64c791b71f73d5ccfb18ef53c",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "e7d180d12ba9378a58b40c45069bf447409ab6e4",
+          "title": "Fe(III)‐Mediated Photochemical CH\n                    <sub>3</sub>\n                    COOH Synthesis via Anaerobic Coupling of CH\n                    <sub>4</sub>\n                    and CO",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-27326",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 60.6
+        },
+        {
+          "id": "fbd473565bd6c892dcde350c0e7b9937fd4edd5d",
+          "title": "Highly Enantioselective Synthesis of Styrene Isosteres Through Late‐Stage Ligand Modification",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2430368",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "ee351c711bb30af4ca85c94281805264f20472bd",
+          "title": "Structural and Mechanistic Basis for a Noncanonical Baeyer–Villiger Monooxygenase in Alchivemycin Biosynthesis",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6467861",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "2991b2be5d0b9fe3a87f859efe690d8237e50697",
+          "title": "Controlled Synthesis of Low‐Molar‐Mass Poly(vinylidene fluoride): Facile Access to Bimodal Blends for High Dielectricity",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2965513",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 59.6
+        },
+        {
+          "id": "6969e2fe75150fbd8c4294f53d674b834534d990",
+          "title": "Polytetrafluoroethylene for Mechanochemical Halogen‐Atom Transfer: En Route to Thioethers",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6098938",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "0773cdcb6a354257b634f648e586f9c991595d77",
+          "title": "Directed Benzene Ring-Opening for Skeletal Reconstruction",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c21640",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "e2f364dd85d053f52fb2b2cf5b1dff79cd899b2f",
+          "title": "Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c17593",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "ece0ddcf11b3f3a0f9c2f73069ef7a97a0a44889",
+          "title": "Direct Transamidation of Aromatic Amides for Dynamic Covalent Polymer Networks",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c21967",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 59.6
+        },
+        {
+          "id": "b995ffca87c7c72fa7d58f9e59155e48d45c99be",
+          "title": "Electrochemical Transcarbonylation of Carboxylic Acids for the Synthesis of Chiral Ketones",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c25011",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 57.6
         },
         {
           "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
@@ -1704,6 +1880,15 @@
           "score": 57.6
         },
         {
+          "id": "7ae9e0bc7e6ad92f2341e87a64de61f699cffdc0",
+          "title": "Asymmetric Suzuki–Miyaura Allylation With Tertiary Allylic Alcohols Toward Axial Chirality",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4847684",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
           "id": "5788f3b94e2edcf3593d62334cfab2989d08ef8f",
           "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
           "source": "Angewandte Chemie International Edition",
@@ -1769,10 +1954,440 @@
       ]
     },
     {
-      "name": "催化机理",
-      "heat": 6.16,
-      "reports": 18,
+      "name": "表征方法",
+      "heat": 8.32,
+      "reports": 42,
       "items": [
+        {
+          "id": "dbdffe1a995eeda3d87a7b10ef783bf2fb99bb4f",
+          "title": "Electrochemical Performance of Electrodeposited Carbon at various Current Densities as Anode Material for Lithium-ion Batteries (LIBs)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.66514/ssst35-1-11-28",
+          "published_at": "2027-06-01T00:00:00+00:00",
+          "score": 60.6
+        },
+        {
+          "id": "cfa1bc8e5e5adfed59973026e18bbf029267b9e9",
+          "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.22075/ppam.2026.41152.1226",
+          "published_at": "2027-05-01T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
+          "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
+          "published_at": "2027-03-01T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "6205fb1799668271eff1e846a8d0dc4f82319536",
+          "title": "Coordination-engineered Non-bonding States for Stable Lattice Oxygen Oxidation in Water Electrolysis",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c19176",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "0c81df8a9d10230d8c97ab2bcdd1aa43f2822ce2",
+          "title": "Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c17087",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "544f46541ea1b3bd4b8a712e271526b9ccf648d4",
+          "title": "A Metallic Ground State in a Niobium‐Pyrazine Coordination Framework",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3814016",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "1c0c7939a4db4d3f6b6ae86e352bf0613a5a97b6",
+          "title": "Interbond Transition Enables Strong and Tough Poly(Vinyl Alcohol)‐Based Hydrogels for Puncture and Impact Protection",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2083806",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "15117d8023b4d86861a3317fa2bf3f35004c93d6",
+          "title": "Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7411477",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.5
+        },
+        {
+          "id": "625641ab21be1ecdbfde618fb0f322322c22ef66",
+          "title": "Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1618145",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "25a9deb647922d9fbb75d93e9ce351bc616037c6",
+          "title": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.41290v1",
+          "published_at": "2026-12-24T17:23:38+00:00",
+          "score": 66.0
+        },
+        {
+          "id": "af60d7b8b08feb7afa3eb1be055c08de5d4ea2ae",
+          "title": "The coherent layer breathing mode modulates exciton hybridization in a moiré heterobilayer",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.41265v1",
+          "published_at": "2026-12-24T17:06:58+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "fd08ab7ab289212869046d4d00f4e8acf473d7e3",
+          "title": "Transport closures for charged porous materials",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.41062v1",
+          "published_at": "2026-12-24T14:40:26+00:00",
+          "score": 52.1
+        },
+        {
+          "id": "61b9659233e206c538815053e15aa3074c40806f",
+          "title": "Maximal Chiral Radiation Engineering with Bound States in the Continuum and Momentum-Locked Valley Emission",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40808v1",
+          "published_at": "2026-12-24T11:25:02+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "388891e04af7b538dcdf29295c2b22e50f2a2d32",
+          "title": "Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c14063",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "f0b542e698967694e1652d1b50102cff18f2d42d",
+          "title": "Substituent Effects on the Photochemistry of Aqueous Phenolate-Based Anions Revealed by Extreme Ultraviolet Time-Resolved Photoelectron Spectroscopy",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20822",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "d99502f4d53fe38337d622c533cb8729fa84a51f",
+          "title": "Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.76193",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "0bf8de217f39ab557b8ca0c3feccef0f5bcc221b",
+          "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1126/science.aef2946",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "3645b0a2f99368cf66bdcbff20cd223131802f8d",
+          "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO$_2$(110) Surface",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40793v1",
+          "published_at": "2026-12-24T11:14:42+00:00",
+          "score": 53.5
+        },
+        {
+          "id": "7df760404860a72955b27a03c1371f0866050bf1",
+          "title": "Stacking- and twist-tunable electronic structure of transition metal dichalcogenide semiconductors",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40736v1",
+          "published_at": "2026-12-24T10:38:01+00:00",
+          "score": 52.1
+        },
+        {
+          "id": "adfe4a45e1af5230946cd3a4d2e2dc505f50c482",
+          "title": "Emissive‐State Energetics and Surface Structural Reorganization Govern Energy Dissipation in Atomically Precise C‐Centered Au(I)–Ag(I) Nanoclusters",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-26196",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 67.0
+        },
+        {
+          "id": "40c41ecb2b052dd25a953c8b1afa770ad0ebcc67",
+          "title": "Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40238v1",
+          "published_at": "2026-12-24T03:27:42+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "1380c7f9eb27bf8535e763f6b566255607e5dbf6",
+          "title": "Electrostatic magic for flat-band regeneration in rhombohedral graphene",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.40179v1",
+          "published_at": "2026-12-24T02:11:49+00:00",
+          "score": 53.5
+        },
+        {
+          "id": "c359b32321e732b89e6226bf7907675cc28945d1",
+          "title": "Electronic limitations and ionic transport in manganese-based olivines",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014858/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 55.5
+        },
+        {
+          "id": "697f9d7817705283f1e6cb2e0b26392cf2773366",
+          "title": "CoGEF, EFEI and Newton Trajectories: The Role of Boundary Conditions in Mechanochemistry",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014876/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 53.5
+        },
+        {
+          "id": "736d6b7ec11d7a6141df56f363346c6c41591389",
+          "title": "Dynamic Surface Composition in AgAuCuPdPt High-Entropy Alloys for Formic Acid Electrooxidation",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014857/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 66.5
+        },
+        {
+          "id": "499b7cbbc2e5e17ae8b7483eed10eb1297a5f1c2",
+          "title": "Ontology-backed FAIR imaging and characterization data management for hydrogen electrochemical systems",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014856/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 60.4
+        },
+        {
+          "id": "3452c67cd367cb10c5d0abbde1774e89f00c8e0e",
+          "title": "Elucidating Fe behaviour in molten MgCl2 towards bio-derived FeNC oxygen reduction cathodes",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014859/v1",
+          "published_at": "2026-12-24T00:00:00+00:00",
+          "score": 56.1
+        },
+        {
+          "id": "531387db75f10bcfaee9aadd174984a42d88af48",
+          "title": "Stacking-dependent vibrations and strain-driven band-gap crossovers in Janus carbon pnictide monolayers",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.39795v1",
+          "published_at": "2026-12-23T19:00:02+00:00",
+          "score": 0
+        },
+        {
+          "id": "b2a1b24a2780b3f16ee40c5cae13fda5fb4b5d60",
+          "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.39718v1",
+          "published_at": "2026-12-23T18:44:38+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "c34553d5a468b3ba07373a8a32d0f3f2cbc715df",
+          "title": "Disorder-driven emergence of spin glass states in ZnFe$_{2}$O$_{4}$ particles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.39641v1",
+          "published_at": "2026-12-23T18:07:22+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "316130157190b05085faffbd93cc8925d64fa34b",
+          "title": "Material parameters governing flux expulsion in niobium SRF cavities: Insights from a low RRR cavity",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.39495v1",
+          "published_at": "2026-12-23T16:53:39+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "0b7c9fcd3a06374054bec504fe1487131ebf7df5",
+          "title": "Alloyed electrodes stabilize high-resistance memristors for low-energy artificial intelligence hardware",
+          "source": "Nature Materials",
+          "source_id": "nature_mater",
+          "link": "https://www.nature.com/articles/s41563-026-02842-w",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "01b96156c685d7ab8515039c450987657dfc7362",
+          "title": "Anionic Au 6p honeycomb hosting nodal-line-derived electrons",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.38925v1",
+          "published_at": "2026-12-23T11:52:02+00:00",
+          "score": 53.5
+        },
+        {
+          "id": "3372b7fddff3f4d70aac3e4f268e2dadf156d90b",
+          "title": "Nickel-Catalyzed Decyanative Aminomethylation of Propargylic Esters Enabled by a Captodative Activation Strategy",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/acscatal.6c07435",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "ad1d242d6dfb0f65d1647dcb2efc789e4468db1a",
+          "title": "Sensitization Strategy for Visible‐Light‐Excited Organic Room‐Temperature Phosphorescence",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.76212",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 64.0
+        },
+        {
+          "id": "3151f53cde188db9b5d14acb9bbac197abe19940",
+          "title": "Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c21293",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "0545133d3cb6121d0f72df4a2b3c56e0bf5a6a7f",
+          "title": "Terahertz Lattice Dynamics Govern Topochemical Click Reactions in Molecular Solids",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c19729",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "13cd62a67da92707caefe0810e3cdfe042d1ad87",
+          "title": "Structural Factors Governing the Stability of Double‐Stranded Heterochiral β‐Helices",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9311051",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "8042ec310eec96e209c93ee9f8f68c35afe9a657",
+          "title": "Ligand‐Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe‐N ‐C Nanozyme",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7096234",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2866318",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 67.5
+        },
+        {
+          "id": "ba3e6a12820dbaf502c73eebc6c6644a21d671c9",
+          "title": "Mechanistic Pathways of Copper Catalyst Reconstruction During CO\n                    <sub>2</sub>\n                    Electroreduction",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24775",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "9141eb5c90733a6c67823c9347fc6c1f74ca50b2",
+          "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co\n                    <sub>3</sub>\n                    O\n                    <sub>4</sub>\n                    to Promote Chlorine‐Mediated Ethylene Epoxidation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1084354",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "score": 66.7
+        }
+      ]
+    },
+    {
+      "name": "催化机理",
+      "heat": 4.27,
+      "reports": 27,
+      "items": [
+        {
+          "id": "3c7a1df92778b5905d7cf130cae999a78a2543f8",
+          "title": "From Pulses to Pellets to Packed Beds: Understanding CrO x /Al2O3 Catalyst Deactivation during Propane Dehydrogenation through Multiscale Modeling",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/acscatal.6c06689",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "33ca72a6dac51ca2f7e7c2132683bdc29a43b18a",
+          "title": "Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c19084",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
+          "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20475",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "806cc1e25a29f1c64c791b71f73d5ccfb18ef53c",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "15117d8023b4d86861a3317fa2bf3f35004c93d6",
+          "title": "Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7411477",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 69.5
+        },
         {
           "id": "a10a26aa32243f4cd48f82376fc0c802309ef5cf",
           "title": "超高硅多级孔ZSM-5分子筛助力废塑料催化转化",
@@ -1781,6 +2396,42 @@
           "link": "http://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
           "published_at": "2026-12-26T02:10:14.311526+00:00",
           "score": 47.1
+        },
+        {
+          "id": "e2f364dd85d053f52fb2b2cf5b1dff79cd899b2f",
+          "title": "Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c17593",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "57d59e2050d46438096c92ff2a0220f8784d605b",
+          "title": "Contact-Electro-Catalysis of CaF2 Regulated by Surface Fluorine",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c18971",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "1b8198b74b1d1af1422dd4abc7052499c5b07ddb",
+          "title": "The Chemical Mechanism of the Twister-Sister Ribozyme",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c16395",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "57787e8e42ab79e7eaf676cf063f3c173032e3d6",
+          "title": "超高硅多级孔ZSM-5分子筛助力废塑料催化转化",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576880.shtm",
+          "published_at": "2026-12-25T10:44:01.320077+00:00",
+          "score": 0
         },
         {
           "id": "9a60a20ab0d969700cd6cbbe8a8846d85a472aae",
@@ -1939,8 +2590,8 @@
     },
     {
       "name": "缺陷与掺杂",
-      "heat": 4.13,
-      "reports": 10,
+      "heat": 2.39,
+      "reports": 12,
       "items": [
         {
           "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
@@ -1950,6 +2601,15 @@
           "link": "https://doi.org/10.15407/ufm.27.04.673",
           "published_at": "2027-11-01T00:00:00+00:00",
           "score": 59.1
+        },
+        {
+          "id": "298c2b43d5728f123b50fb83dbb16b42fd782b9a",
+          "title": "High‐Performance White Circularly Polarized OLEDs Enabled by Self‐Organized Chiral Liquid Crystal Semiconductor Materials",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-25282",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 60.6
         },
         {
           "id": "a57518d1982f2cc629dc163524b817702a1efbae",
@@ -2006,6 +2666,15 @@
           "score": 55.5
         },
         {
+          "id": "aaccc1990efef2c87c952ddf1bb1693cb26b4dee",
+          "title": "The hydrogen-deuterium isotope effect in the silicon T center: Microscopic mechanisms from first principles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.39890v1",
+          "published_at": "2026-12-23T19:39:52+00:00",
+          "score": 64.8
+        },
+        {
           "id": "b8e46f84bcc506366c7566d769d5ca81a29288f9",
           "title": "Nucleation-Layer-Free Polycrystalline Diamond Membranes for High-Quality Heterointegration",
           "source": "arXiv cond-mat.mtrl-sci",
@@ -2036,8 +2705,8 @@
     },
     {
       "name": "离子输运",
-      "heat": 2.58,
-      "reports": 6,
+      "heat": 2.33,
+      "reports": 8,
       "items": [
         {
           "id": "f9ad7293762928774a3832fbaac1fbe0957d0daa",
@@ -2047,6 +2716,24 @@
           "link": "https://doi.org/10.5281/zenodo.21477882",
           "published_at": "2027-07-15T00:00:00+00:00",
           "score": 0
+        },
+        {
+          "id": "b5353a55a89b1c558bd00acb2b3212fdce1d90f2",
+          "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.75979",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.5
+        },
+        {
+          "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
+          "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24458",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
         },
         {
           "id": "148523eb8fa6be435eef39a333892e5d5dae22c3",
@@ -2094,12 +2781,28 @@
           "score": 64.0
         }
       ]
+    },
+    {
+      "name": "相变与结构演化",
+      "heat": 0.58,
+      "reports": 1,
+      "items": [
+        {
+          "id": "fc255b7dd3f6a807276e9eac21c00c3020f8d1f7",
+          "title": "近带隙光可调控铁电相变，实现全光学操控极化",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576952.shtm",
+          "published_at": "2026-12-27T10:33:05.721606+00:00",
+          "score": 45.1
+        }
+      ]
     }
   ],
   "institution": [
     {
       "name": "工信部",
-      "heat": 35.79,
+      "heat": 25.48,
       "reports": 11,
       "items": [
         {
@@ -2205,8 +2908,8 @@
     },
     {
       "name": "商务部",
-      "heat": 14.69,
-      "reports": 6,
+      "heat": 9.8,
+      "reports": 7,
       "items": [
         {
           "id": "9111c74b0bd7692966eee014a5f3800c6a9fcc79",
@@ -2261,48 +2964,95 @@
           "link": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
           "score": 44.1
-        }
-      ]
-    },
-    {
-      "name": "人民日报",
-      "heat": 2.58,
-      "reports": 3,
-      "items": [
-        {
-          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
-          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
-          "published_at": "2026-12-26T02:10:34.227566+00:00",
-          "score": 44.1
         },
         {
-          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
-          "title": "中国科学院先进核能技术亮相深圳核博会",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
-          "published_at": "2026-12-25T08:27:25.567160+00:00",
+          "id": "7d02a0aff08f9900b5d9fd78a23706e41b3a353a",
+          "title": "商务部回应美拟签署《2026年出口管制...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+          "published_at": "2026-12-25T00:00:00+00:00",
           "score": 44.1
-        },
-        {
-          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
-          "published_at": "2026-12-25T08:27:23.418676+00:00",
-          "score": 46.4
         }
       ]
     },
     {
       "name": "中国新闻网",
-      "heat": 2.07,
-      "reports": 5,
+      "heat": 3.01,
+      "reports": 13,
       "items": [
+        {
+          "id": "22477cda02c1772e3db2aa3bfbdfc6bf2a7231a3",
+          "title": "-锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "590afc436102f1efe1b68ce8a37ef2a2edc09b0a",
+          "title": "锂电池储能柜铁路试运全国首发 中国储能出海再添新通道",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-27/news1079089.shtml",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "8f633c19a34e5642560251c4cca81b8cb0896523",
+          "title": "锂电池储能柜铁路试运全国首发 中国储能...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-27/news1079089.shtml",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "5f5417ee60491fc1f6a5b0057c67d78cd43ebdca",
+          "title": "全球储能竞速，中国企业优势何在？",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "451ea3236695522e360fa6c0168b05f3c3dae63c",
+          "title": "中新网深圳12月26日电(记者 索有为)一条全新的电池产线，冷启动调试过去要几周，如今几天就能跑起来。时下，广东制造的“先进”，正藏在这些看不见的变化里。 首次以先进制造业为主题的全国...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755134.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "7765c8ee9be05f4a8723a997e1fd59ae2f9b9e8e",
+          "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "cf125ed6651638f6fb11bc7a45c820ed9238a4f5",
+          "title": "-全球储能竞速，中国企业优势何在？",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "7d02a0aff08f9900b5d9fd78a23706e41b3a353a",
+          "title": "商务部回应美拟签署《2026年出口管制...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 44.1
+        },
         {
           "id": "a5998d6cd3ad9935b403911e837ea84d7011643f",
           "title": "-美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
@@ -2351,35 +3101,96 @@
       ]
     },
     {
-      "name": "北方稀土",
-      "heat": 1.79,
-      "reports": 2,
+      "name": "中国科学院",
+      "heat": 1.3,
+      "reports": 3,
       "items": [
         {
-          "id": "3a4e6caf703816250e75663851f6946e8bfbcb17",
-          "title": "北方稀土并购重组金蒙汇磁、江西奉兴两家公司 完善稀土全产业链布局",
-          "source": "中国稀土行业协会",
-          "source_id": "china_rare_earth_assoc",
-          "link": "https://ac-rei.org.cn/article/1aab992c-ec36-44d1-9040-aa6a9411bb42",
-          "published_at": "2026-12-21T00:00:00+00:00",
-          "score": 61.2
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5
         },
         {
-          "id": "38a4afe5cf636e62d8df15d0315021d730f7fb2b",
-          "title": "北方稀土关于控股股东增持公司股份计划的公告",
-          "source": "巨潮资讯网公告",
-          "source_id": "cninfo",
-          "link": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
-          "published_at": "2026-12-23T16:00:00+00:00",
-          "score": 41.7
+          "id": "d5eadc1e0f3d5860878de4623b74e5e020e6af06",
+          "title": "RNA‐Actuated Protein Degradation by CRISPR‒Cas7‐11 for Programming Sensing and Regulatory Protein Circuits",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4153690",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 58.9
+        },
+        {
+          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
+          "title": "中国科学院先进核能技术亮相深圳核博会",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
+          "published_at": "2026-12-25T08:27:25.567160+00:00",
+          "score": 44.1
+        }
+      ]
+    },
+    {
+      "name": "人民日报",
+      "heat": 1.24,
+      "reports": 4,
+      "items": [
+        {
+          "id": "cf56310035aced4b27ad002734a468b33f04e39a",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1227/c1004-40858445.html",
+          "published_at": "2026-12-27T00:33:57.129032+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
+          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "score": 44.1
+        },
+        {
+          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
+          "title": "中国科学院先进核能技术亮相深圳核博会",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
+          "published_at": "2026-12-25T08:27:25.567160+00:00",
+          "score": 44.1
+        },
+        {
+          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
+          "published_at": "2026-12-25T08:27:23.418676+00:00",
+          "score": 46.4
         }
       ]
     },
     {
       "name": "新华社",
-      "heat": 1.65,
-      "reports": 3,
+      "heat": 0.71,
+      "reports": 4,
       "items": [
+        {
+          "id": "b10d8a7a7c3f5c666238b789736ca263382b8b3d",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/20261226/b360b255a2684a0f8b3e2b65e06f5dc9/c.html",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
         {
           "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
           "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
@@ -2410,42 +3221,19 @@
       ]
     },
     {
-      "name": "自然资源部",
-      "heat": 1.29,
-      "reports": 1,
-      "items": [
-        {
-          "id": "00f145e3a189b897646972bdefb8e290cafc89a1",
-          "title": "中国自然资源部将统筹制定24种战略性矿产探矿权出让计划",
-          "source": "中国稀土行业协会",
-          "source_id": "china_rare_earth_assoc",
-          "link": "https://ac-rei.org.cn/article/643da1ec-ba88-463e-80f7-a52346ceea3b",
-          "published_at": "2026-12-21T00:00:00+00:00",
-          "score": 61.2
-        }
-      ]
-    },
-    {
-      "name": "中国科学院",
-      "heat": 0.7,
-      "reports": 1,
-      "items": [
-        {
-          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
-          "title": "中国科学院先进核能技术亮相深圳核博会",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
-          "published_at": "2026-12-25T08:27:25.567160+00:00",
-          "score": 44.1
-        }
-      ]
-    },
-    {
       "name": "科技日报",
-      "heat": 0.28,
-      "reports": 1,
+      "heat": 0.64,
+      "reports": 2,
       "items": [
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
         {
           "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
           "title": "我国研发出己二酸绿色合成新技术",
@@ -2458,8 +3246,24 @@
       ]
     },
     {
-      "name": "中国稀土集团",
+      "name": "北方稀土",
       "heat": 0.25,
+      "reports": 1,
+      "items": [
+        {
+          "id": "38a4afe5cf636e62d8df15d0315021d730f7fb2b",
+          "title": "北方稀土关于控股股东增持公司股份计划的公告",
+          "source": "巨潮资讯网公告",
+          "source_id": "cninfo",
+          "link": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+          "published_at": "2026-12-23T16:00:00+00:00",
+          "score": 41.7
+        }
+      ]
+    },
+    {
+      "name": "中国稀土集团",
+      "heat": 0.13,
       "reports": 1,
       "items": [
         {
@@ -2472,12 +3276,28 @@
           "score": 41.7
         }
       ]
+    },
+    {
+      "name": "国家发改委",
+      "heat": 0.04,
+      "reports": 1,
+      "items": [
+        {
+          "id": "873740e9f611fc861332f89f828eaceb20e66417",
+          "title": "Beijing encourages private firms to spearhead major tech breakthrough projects",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/economy/china-economy/article/3379088/beijing-encourages-private-firms-spearhead-major-tech-breakthrough-projects",
+          "published_at": "2026-12-23T07:00:11+00:00",
+          "score": 43.0
+        }
+      ]
     }
   ],
   "policy": [
     {
       "name": "标准与合规",
-      "heat": 16.91,
+      "heat": 10.32,
       "reports": 19,
       "items": [
         {
@@ -2655,8 +3475,8 @@
     },
     {
       "name": "稀土管理条例",
-      "heat": 8.29,
-      "reports": 10,
+      "heat": 8.05,
+      "reports": 18,
       "items": [
         {
           "id": "d1519d8d95189bc07fa8f1aefcc264568790889c",
@@ -2675,6 +3495,69 @@
           "link": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
           "published_at": "2026-12-25T01:28:52.376225+00:00",
           "score": 61.2
+        },
+        {
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5
+        },
+        {
+          "id": "e799918dabcae6d716e393851915d89a748e948f",
+          "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c22224",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 54.2
+        },
+        {
+          "id": "b5353a55a89b1c558bd00acb2b3212fdce1d90f2",
+          "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.75979",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.5
+        },
+        {
+          "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
+          "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20475",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
+          "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24458",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li\n                    <sub>2</sub>\n                    O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3143794",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 62.6
+        },
+        {
+          "id": "625641ab21be1ecdbfde618fb0f322322c22ef66",
+          "title": "Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1618145",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.6
         },
         {
           "id": "23d1121f53a1727177b3a60a33972ec46cc7f93d",
@@ -2747,13 +3630,22 @@
           "link": "https://doi.org/10.1002/anie.1084354",
           "published_at": "2026-12-23T00:00:00+00:00",
           "score": 66.7
+        },
+        {
+          "id": "f7b0a023c507a7070f97da0b22634e707d3cec80",
+          "title": "How the easing of US space export rules could complicate China’s commercial space ambitions",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/tech/policy/article/3379012/how-easing-us-space-export-rules-could-complicate-chinas-commercial-space-ambitions",
+          "published_at": "2026-12-22T13:30:09+00:00",
+          "score": 41.8
         }
       ]
     },
     {
       "name": "出口管制",
-      "heat": 5.99,
-      "reports": 6,
+      "heat": 3.7,
+      "reports": 12,
       "items": [
         {
           "id": "12917f4d61d34969e0082950514cbc3e8fb60046",
@@ -2774,11 +3666,47 @@
           "score": 44.1
         },
         {
+          "id": "7765c8ee9be05f4a8723a997e1fd59ae2f9b9e8e",
+          "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "99b85bda2ac0658d0232e781bca2a4bf5c186329",
+          "title": "China warns of global supply chain chaos if Trump implements chip export control bill",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill",
+          "published_at": "2026-12-25T13:30:10+00:00",
+          "score": 41.8
+        },
+        {
           "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
           "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
           "source": "新华网（官媒）",
           "source_id": "xinhua",
           "link": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 44.1
+        },
+        {
+          "id": "78a649e7cc68920b69fa8c1c4b6f1dafe08774ac",
+          "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+          "published_at": "2026-12-24T21:07:24+00:00",
+          "score": 41.8
+        },
+        {
+          "id": "7d02a0aff08f9900b5d9fd78a23706e41b3a353a",
+          "title": "商务部回应美拟签署《2026年出口管制...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
           "published_at": "2026-12-25T00:00:00+00:00",
           "score": 44.1
         },
@@ -2808,12 +3736,30 @@
           "link": "https://www.chinanews.com.cn/gj/shipin/cns/2026/12-24/news1078896.shtml",
           "published_at": "2026-12-24T00:00:00+00:00",
           "score": 43.0
+        },
+        {
+          "id": "f3cf49acba0b92a512107b47f4447c6f34d69f93",
+          "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
+          "published_at": "2026-12-23T11:30:04+00:00",
+          "score": 43.8
+        },
+        {
+          "id": "76ca8ad4257092bc6a0d325d1411eb8dfced3582",
+          "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US chip bill",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/tech/policy/article/3379050/chinas-semiconductor-industry-calls-forceful-countermeasures-against-us-chip-bill",
+          "published_at": "2026-12-23T01:22:12+00:00",
+          "score": 41.8
         }
       ]
     },
     {
       "name": "总量调控指标",
-      "heat": 0.28,
+      "heat": 0.07,
       "reports": 1,
       "items": [
         {
@@ -2826,12 +3772,28 @@
           "score": 46.8
         }
       ]
+    },
+    {
+      "name": "关键矿产清单",
+      "heat": 0.04,
+      "reports": 1,
+      "items": [
+        {
+          "id": "f3cf49acba0b92a512107b47f4447c6f34d69f93",
+          "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
+          "published_at": "2026-12-23T11:30:04+00:00",
+          "score": 43.8
+        }
+      ]
     }
   ],
   "company": [
     {
       "name": "工信部",
-      "heat": 35.79,
+      "heat": 25.48,
       "reports": 11,
       "items": [
         {
@@ -2937,8 +3899,8 @@
     },
     {
       "name": "商务部",
-      "heat": 14.69,
-      "reports": 6,
+      "heat": 9.8,
+      "reports": 7,
       "items": [
         {
           "id": "9111c74b0bd7692966eee014a5f3800c6a9fcc79",
@@ -2993,48 +3955,95 @@
           "link": "https://www.news.cn/fortune/20261225/2573b20596ad468d88440e2d0b74f247/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
           "score": 44.1
-        }
-      ]
-    },
-    {
-      "name": "人民日报",
-      "heat": 2.58,
-      "reports": 3,
-      "items": [
-        {
-          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
-          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
-          "published_at": "2026-12-26T02:10:34.227566+00:00",
-          "score": 44.1
         },
         {
-          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
-          "title": "中国科学院先进核能技术亮相深圳核博会",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
-          "published_at": "2026-12-25T08:27:25.567160+00:00",
+          "id": "7d02a0aff08f9900b5d9fd78a23706e41b3a353a",
+          "title": "商务部回应美拟签署《2026年出口管制...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+          "published_at": "2026-12-25T00:00:00+00:00",
           "score": 44.1
-        },
-        {
-          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
-          "published_at": "2026-12-25T08:27:23.418676+00:00",
-          "score": 46.4
         }
       ]
     },
     {
       "name": "中国新闻网",
-      "heat": 2.07,
-      "reports": 5,
+      "heat": 3.01,
+      "reports": 13,
       "items": [
+        {
+          "id": "22477cda02c1772e3db2aa3bfbdfc6bf2a7231a3",
+          "title": "-锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "590afc436102f1efe1b68ce8a37ef2a2edc09b0a",
+          "title": "锂电池储能柜铁路试运全国首发 中国储能出海再添新通道",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-27/news1079089.shtml",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "8f633c19a34e5642560251c4cca81b8cb0896523",
+          "title": "锂电池储能柜铁路试运全国首发 中国储能...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-27/news1079089.shtml",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "5f5417ee60491fc1f6a5b0057c67d78cd43ebdca",
+          "title": "全球储能竞速，中国企业优势何在？",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "451ea3236695522e360fa6c0168b05f3c3dae63c",
+          "title": "中新网深圳12月26日电(记者 索有为)一条全新的电池产线，冷启动调试过去要几周，如今几天就能跑起来。时下，广东制造的“先进”，正藏在这些看不见的变化里。 首次以先进制造业为主题的全国...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755134.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "7765c8ee9be05f4a8723a997e1fd59ae2f9b9e8e",
+          "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "cf125ed6651638f6fb11bc7a45c820ed9238a4f5",
+          "title": "-全球储能竞速，中国企业优势何在？",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "7d02a0aff08f9900b5d9fd78a23706e41b3a353a",
+          "title": "商务部回应美拟签署《2026年出口管制...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 44.1
+        },
         {
           "id": "a5998d6cd3ad9935b403911e837ea84d7011643f",
           "title": "-美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
@@ -3083,35 +4092,96 @@
       ]
     },
     {
-      "name": "北方稀土",
-      "heat": 1.79,
-      "reports": 2,
+      "name": "中国科学院",
+      "heat": 1.3,
+      "reports": 3,
       "items": [
         {
-          "id": "3a4e6caf703816250e75663851f6946e8bfbcb17",
-          "title": "北方稀土并购重组金蒙汇磁、江西奉兴两家公司 完善稀土全产业链布局",
-          "source": "中国稀土行业协会",
-          "source_id": "china_rare_earth_assoc",
-          "link": "https://ac-rei.org.cn/article/1aab992c-ec36-44d1-9040-aa6a9411bb42",
-          "published_at": "2026-12-21T00:00:00+00:00",
-          "score": 61.2
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5
         },
         {
-          "id": "38a4afe5cf636e62d8df15d0315021d730f7fb2b",
-          "title": "北方稀土关于控股股东增持公司股份计划的公告",
-          "source": "巨潮资讯网公告",
-          "source_id": "cninfo",
-          "link": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
-          "published_at": "2026-12-23T16:00:00+00:00",
-          "score": 41.7
+          "id": "d5eadc1e0f3d5860878de4623b74e5e020e6af06",
+          "title": "RNA‐Actuated Protein Degradation by CRISPR‒Cas7‐11 for Programming Sensing and Regulatory Protein Circuits",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4153690",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 58.9
+        },
+        {
+          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
+          "title": "中国科学院先进核能技术亮相深圳核博会",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
+          "published_at": "2026-12-25T08:27:25.567160+00:00",
+          "score": 44.1
+        }
+      ]
+    },
+    {
+      "name": "人民日报",
+      "heat": 1.24,
+      "reports": 4,
+      "items": [
+        {
+          "id": "cf56310035aced4b27ad002734a468b33f04e39a",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1227/c1004-40858445.html",
+          "published_at": "2026-12-27T00:33:57.129032+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "e2383d1d1ace30231350994003ea47d3016e27fb",
+          "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
+          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "score": 44.1
+        },
+        {
+          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
+          "title": "中国科学院先进核能技术亮相深圳核博会",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
+          "published_at": "2026-12-25T08:27:25.567160+00:00",
+          "score": 44.1
+        },
+        {
+          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
+          "published_at": "2026-12-25T08:27:23.418676+00:00",
+          "score": 46.4
         }
       ]
     },
     {
       "name": "新华社",
-      "heat": 1.65,
-      "reports": 3,
+      "heat": 0.71,
+      "reports": 4,
       "items": [
+        {
+          "id": "b10d8a7a7c3f5c666238b789736ca263382b8b3d",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/20261226/b360b255a2684a0f8b3e2b65e06f5dc9/c.html",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 43.0
+        },
         {
           "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
           "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
@@ -3142,42 +4212,19 @@
       ]
     },
     {
-      "name": "自然资源部",
-      "heat": 1.29,
-      "reports": 1,
-      "items": [
-        {
-          "id": "00f145e3a189b897646972bdefb8e290cafc89a1",
-          "title": "中国自然资源部将统筹制定24种战略性矿产探矿权出让计划",
-          "source": "中国稀土行业协会",
-          "source_id": "china_rare_earth_assoc",
-          "link": "https://ac-rei.org.cn/article/643da1ec-ba88-463e-80f7-a52346ceea3b",
-          "published_at": "2026-12-21T00:00:00+00:00",
-          "score": 61.2
-        }
-      ]
-    },
-    {
-      "name": "中国科学院",
-      "heat": 0.7,
-      "reports": 1,
-      "items": [
-        {
-          "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
-          "title": "中国科学院先进核能技术亮相深圳核博会",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1211/c1004-40849649.html",
-          "published_at": "2026-12-25T08:27:25.567160+00:00",
-          "score": 44.1
-        }
-      ]
-    },
-    {
       "name": "科技日报",
-      "heat": 0.28,
-      "reports": 1,
+      "heat": 0.64,
+      "reports": 2,
       "items": [
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        },
         {
           "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
           "title": "我国研发出己二酸绿色合成新技术",
@@ -3190,8 +4237,24 @@
       ]
     },
     {
-      "name": "中国稀土集团",
+      "name": "北方稀土",
       "heat": 0.25,
+      "reports": 1,
+      "items": [
+        {
+          "id": "38a4afe5cf636e62d8df15d0315021d730f7fb2b",
+          "title": "北方稀土关于控股股东增持公司股份计划的公告",
+          "source": "巨潮资讯网公告",
+          "source_id": "cninfo",
+          "link": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225740194.PDF",
+          "published_at": "2026-12-23T16:00:00+00:00",
+          "score": 41.7
+        }
+      ]
+    },
+    {
+      "name": "中国稀土集团",
+      "heat": 0.13,
       "reports": 1,
       "items": [
         {
@@ -3204,12 +4267,28 @@
           "score": 41.7
         }
       ]
+    },
+    {
+      "name": "国家发改委",
+      "heat": 0.04,
+      "reports": 1,
+      "items": [
+        {
+          "id": "873740e9f611fc861332f89f828eaceb20e66417",
+          "title": "Beijing encourages private firms to spearhead major tech breakthrough projects",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/economy/china-economy/article/3379088/beijing-encourages-private-firms-spearhead-major-tech-breakthrough-projects",
+          "published_at": "2026-12-23T07:00:11+00:00",
+          "score": 43.0
+        }
+      ]
     }
   ],
   "price_target": [
     {
       "name": "Y",
-      "heat": 1.87,
+      "heat": 1.37,
       "reports": 3,
       "items": [
         {
@@ -3243,7 +4322,7 @@
     },
     {
       "name": "Gd",
-      "heat": 1.48,
+      "heat": 1.27,
       "reports": 2,
       "items": [
         {
@@ -3300,7 +4379,7 @@
     },
     {
       "name": "Sc",
-      "heat": 0.69,
+      "heat": 0.18,
       "reports": 3,
       "items": [
         {
@@ -3334,7 +4413,7 @@
     },
     {
       "name": "La",
-      "heat": 0.48,
+      "heat": 0.12,
       "reports": 2,
       "items": [
         {
@@ -3359,7 +4438,7 @@
     },
     {
       "name": "Tb",
-      "heat": 0.42,
+      "heat": 0.11,
       "reports": 1,
       "items": [
         {
@@ -3375,7 +4454,7 @@
     },
     {
       "name": "Dy",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -3391,7 +4470,7 @@
     },
     {
       "name": "Er",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -3407,7 +4486,7 @@
     },
     {
       "name": "Ho",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -3423,7 +4502,7 @@
     },
     {
       "name": "Tm",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -3439,7 +4518,7 @@
     },
     {
       "name": "Yb",
-      "heat": 0.39,
+      "heat": 0.1,
       "reports": 1,
       "items": [
         {
@@ -3455,7 +4534,7 @@
     },
     {
       "name": "Ce",
-      "heat": 0.21,
+      "heat": 0.05,
       "reports": 1,
       "items": [
         {
@@ -3471,7 +4550,7 @@
     },
     {
       "name": "Pr",
-      "heat": 0.19,
+      "heat": 0.05,
       "reports": 1,
       "items": [
         {

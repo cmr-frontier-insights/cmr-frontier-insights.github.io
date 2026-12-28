@@ -79,6 +79,11 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
     # 供零依赖静态前端直接加载（file:// 与 GitHub Pages 均可）
     # 信源注册表不进入公开 bundle，单独写入 registry.js，仅持口令解锁后按需加载
     sources = _source_summary()
+    reports = {
+        p.stem.replace("daily-", ""): p.read_text(encoding="utf-8")
+        for p in sorted(out.glob("daily-20??-??-??.md"))
+    }
+    reports[date.isoformat()] = text
     bundle = {
         "generatedAt": dt.datetime.now(UTC).isoformat(),
         "date": date.isoformat(),
@@ -89,6 +94,7 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         "hot": boards,
         "cumulative": cumulative,
         "daily": text,
+        "reports": reports,
     }
     js = "window.CMR_DATA = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
     registry_js = ("window.CMR_REGISTRY = "

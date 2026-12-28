@@ -42,10 +42,10 @@ def ingest(store: Store, hours: int = 72, offline: bool = False) -> list[Item]:
     inserted = store.upsert_many(items)
     store.log_run(len(items), inserted)
     log.info("采集 %d 条，新增入库 %d 条，库内总计 %d 条", len(items), inserted, store.count())
-    return store.get_items(hours=max(hours, 168))
+    return store.get_items(hours=max(hours, 720))
 
 
-def process_store(store: Store, hours: int = 168) -> list[Item]:
+def process_store(store: Store, hours: int = 720) -> list[Item]:
     items = cluster_events([annotate(it) for it in store.get_items(hours=hours)])
     for it in items:
         score_item(it)
