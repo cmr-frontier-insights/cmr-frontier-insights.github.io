@@ -734,11 +734,12 @@
   }
 
   function reviewDates() {
-    const set = new Set(Object.keys(D.reports || {}));
-    if (D.date) set.add(D.date);
+    const maxDate = D.date || "";
+    const set = new Set(Object.keys(D.reports || {}).filter(d => !maxDate || d <= maxDate));
+    if (maxDate) set.add(maxDate);
     for (const i of ITEMS) {
       const d = (i.published_at || "").slice(0, 10);
-      if (/^20\d\d-\d\d-\d\d$/.test(d)) set.add(d);
+      if (/^20\d\d-\d\d-\d\d$/.test(d) && (!maxDate || d <= maxDate)) set.add(d);
     }
     return [...set].sort();
   }
