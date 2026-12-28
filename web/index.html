@@ -21,6 +21,7 @@
         <button class="nav-btn active" data-view="daily" title="精选"><span class="nav-ico">▤</span><span class="nav-txt">精选</span></button>
         <button class="nav-btn" data-view="review" title="日报回顾"><span class="nav-ico">◷</span><span class="nav-txt">日报</span></button>
         <button class="nav-btn" data-view="hot" title="热点榜"><span class="nav-ico">♨</span><span class="nav-txt">热点</span></button>
+        <button class="nav-btn" data-view="conference" title="国内外顶会专栏"><span class="nav-ico">◆</span><span class="nav-txt">顶会</span></button>
         <button class="nav-btn" data-view="cumulative" title="累积热度"><span class="nav-ico">▥</span><span class="nav-txt">累积</span></button>
         <button class="nav-btn" data-view="elements" title="元素追踪"><span class="nav-ico">◈</span><span class="nav-txt">元素</span></button>
         <button class="nav-btn" data-view="analysis" title="数据分析"><span class="nav-ico">◫</span><span class="nav-txt">分析</span></button>
@@ -64,11 +65,11 @@
           <div class="section-head">
             <div>
               <h2>日报回顾</h2>
-              <p class="muted">按时间顺序回看每期日报与当日收录内容 · 点击时间轴日期或逐期翻页</p>
+              <p class="muted">默认最新在前（Newest first）· 回看每期日报与当日收录内容 · 点击时间轴日期或逐期翻页</p>
             </div>
             <div class="tabs" id="review-controls">
-              <button class="tab active" data-review-order="asc">从早到晚</button>
-              <button class="tab" data-review-order="desc">从新到旧</button>
+              <button class="tab" data-review-order="asc">从早到晚</button>
+              <button class="tab active" data-review-order="desc">从新到旧</button>
             </div>
           </div>
           <div id="review-body" class="review-layout"></div>
@@ -87,6 +88,21 @@
             </div>
           </div>
           <div id="hot-list" class="rank-list"></div>
+        </section>
+
+        <section id="view-conference" class="view">
+          <div class="section-head">
+            <div>
+              <h2>国内外顶会专栏</h2>
+              <p class="muted">化学 · 材料 · 稀土方向顶会清单与会议热点分享 · 会议相关条目自动进入热点与累积分析</p>
+            </div>
+            <div class="tabs" id="conference-tabs">
+              <button class="tab active" data-conf-group="all">全部</button>
+              <button class="tab" data-conf-group="overseas">国际顶会</button>
+              <button class="tab" data-conf-group="domestic">国内顶会</button>
+            </div>
+          </div>
+          <div id="conference-body"></div>
         </section>
 
         <section id="view-cumulative" class="view">

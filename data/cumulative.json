@@ -107,7 +107,7 @@
         },
         {
           "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
-          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO₄ cathodes from first principles",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.39559v1",
@@ -282,7 +282,7 @@
   "material": [
     {
       "name": "高分子",
-      "heat": 3.04,
+      "heat": 2.99,
       "reports": 19,
       "items": [
         {
@@ -314,7 +314,7 @@
         },
         {
           "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
-          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li\n                    <sub>2</sub>\n                    O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3143794",
@@ -440,7 +440,7 @@
         },
         {
           "id": "314707a4064cf31f18fee9e335e51ba3b7c88984",
-          "title": "A Borane‐Cluster‐Anion‐Pillared Supramolecular Framework for High‐Capacity CO\n                    <sub>2</sub>\n                    Capture and One‐Step C\n                    <sub>2</sub>\n                    H\n                    <sub>4</sub>\n                    Purification From Ternary Mixtures",
+          "title": "A Borane‐Cluster‐Anion‐Pillared Supramolecular Framework for High‐Capacity CO₂ Capture and One‐Step C₂ H₄ Purification From Ternary Mixtures",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-25183",
@@ -460,7 +460,7 @@
     },
     {
       "name": "电池正极",
-      "heat": 2.15,
+      "heat": 2.11,
       "reports": 9,
       "items": [
         {
@@ -548,7 +548,7 @@
     },
     {
       "name": "钙钛矿",
-      "heat": 1.79,
+      "heat": 1.76,
       "reports": 9,
       "items": [
         {
@@ -652,7 +652,7 @@
     },
     {
       "name": "框架材料",
-      "heat": 1.21,
+      "heat": 1.19,
       "reports": 8,
       "items": [
         {
@@ -684,7 +684,7 @@
         },
         {
           "id": "254b987ad88e6f6bed9137320c678bc97df17205",
-          "title": "Spatial Programming of Electron and Proton Transfer on Zr‐Oxo Nodes for Selective Photocatalytic C(\n                    <i>sp</i>\n                    <sup>3</sup>\n                    )─H Oxidation",
+          "title": "Spatial Programming of Electron and Proton Transfer on Zr‐Oxo Nodes for Selective Photocatalytic C( sp³ )─H Oxidation",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.9721466",
@@ -711,7 +711,7 @@
         },
         {
           "id": "f62c41542c494817d8df7f354664e27ab470cc39",
-          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+          "title": "Counteranion‐Engineering Enables Rapid CO₂ Multicomponent Reactions in [Cu₈ I] Cluster‐Based Metal–Organic Frameworks",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-25926",
@@ -731,7 +731,7 @@
     },
     {
       "name": "分子筛",
-      "heat": 1.14,
+      "heat": 1.12,
       "reports": 6,
       "items": [
         {
@@ -792,7 +792,7 @@
     },
     {
       "name": "合金与钢",
-      "heat": 1.12,
+      "heat": 1.11,
       "reports": 6,
       "items": [
         {
@@ -853,7 +853,7 @@
     },
     {
       "name": "二维材料",
-      "heat": 0.4,
+      "heat": 0.39,
       "reports": 1,
       "items": [
         {
@@ -869,7 +869,7 @@
     },
     {
       "name": "先进陶瓷",
-      "heat": 0.4,
+      "heat": 0.39,
       "reports": 1,
       "items": [
         {
@@ -901,7 +901,7 @@
     },
     {
       "name": "高熵材料",
-      "heat": 0.26,
+      "heat": 0.25,
       "reports": 3,
       "items": [
         {
@@ -987,7 +987,7 @@
   "mechanism": [
     {
       "name": "界面与表面",
-      "heat": 14.27,
+      "heat": 14.14,
       "reports": 62,
       "items": [
         {
@@ -1109,7 +1109,7 @@
         },
         {
           "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
-          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li\n                    <sub>2</sub>\n                    O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3143794",
@@ -1208,7 +1208,7 @@
         },
         {
           "id": "3645b0a2f99368cf66bdcbff20cd223131802f8d",
-          "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO$_2$(110) Surface",
+          "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO₂(110) Surface",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.40793v1",
@@ -1235,7 +1235,7 @@
         },
         {
           "id": "4201f29009ebf7b0e6853355659ab752bcf1a2aa",
-          "title": "Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO\n                    <sub>2</sub>\n                    Reduction",
+          "title": "Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO₂ Reduction",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-26436",
@@ -1244,7 +1244,7 @@
         },
         {
           "id": "872ce49955c5f871730da2b7393b64aaa33dea96",
-          "title": "Two‐Dimensional Ti\n                    <sub>3</sub>\n                    C\n                    <sub>2</sub>\n                    T\n                    <sub>x</sub>\n                    MXene Molecular Sieve Membranes With Turing‐Type Patterns for High‐Efficiency HCl Separation",
+          "title": "Two‐Dimensional Ti₃ C₂ T x MXene Molecular Sieve Membranes With Turing‐Type Patterns for High‐Efficiency HCl Separation",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.9732460",
@@ -1271,7 +1271,7 @@
         },
         {
           "id": "b2992cb7d11142fbc65f711b8ee69474bf362509",
-          "title": "Macrocycle‐Directed Topological Divergence in Cu–Ag Nanoclusters Modulates Ethylene–Ethanol Selectivity in CO\n                    <sub>2</sub>\n                    Electroreduction",
+          "title": "Macrocycle‐Directed Topological Divergence in Cu–Ag Nanoclusters Modulates Ethylene–Ethanol Selectivity in CO₂ Electroreduction",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.5103388",
@@ -1523,7 +1523,7 @@
         },
         {
           "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H₂ O₂ Production",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.2866318",
@@ -1532,7 +1532,7 @@
         },
         {
           "id": "ba3e6a12820dbaf502c73eebc6c6644a21d671c9",
-          "title": "Mechanistic Pathways of Copper Catalyst Reconstruction During CO\n                    <sub>2</sub>\n                    Electroreduction",
+          "title": "Mechanistic Pathways of Copper Catalyst Reconstruction During CO₂ Electroreduction",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24775",
@@ -1552,7 +1552,7 @@
     },
     {
       "name": "合成与制备",
-      "heat": 9.5,
+      "heat": 9.39,
       "reports": 44,
       "items": [
         {
@@ -1629,7 +1629,7 @@
         },
         {
           "id": "e7d180d12ba9378a58b40c45069bf447409ab6e4",
-          "title": "Fe(III)‐Mediated Photochemical CH\n                    <sub>3</sub>\n                    COOH Synthesis via Anaerobic Coupling of CH\n                    <sub>4</sub>\n                    and CO",
+          "title": "Fe(III)‐Mediated Photochemical CH₃ COOH Synthesis via Anaerobic Coupling of CH₄ and CO",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27326",
@@ -1836,7 +1836,7 @@
         },
         {
           "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
-          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO₄ cathodes from first principles",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.39559v1",
@@ -1899,7 +1899,7 @@
         },
         {
           "id": "0da28348f60c3891f6620f20ae3eceabf688377d",
-          "title": "Ionic Vinylene‐Linked Porous Organic Cages for Photocatalytic H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Generation",
+          "title": "Ionic Vinylene‐Linked Porous Organic Cages for Photocatalytic H₂ O₂ Generation",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24392",
@@ -1908,7 +1908,7 @@
         },
         {
           "id": "f62c41542c494817d8df7f354664e27ab470cc39",
-          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+          "title": "Counteranion‐Engineering Enables Rapid CO₂ Multicomponent Reactions in [Cu₈ I] Cluster‐Based Metal–Organic Frameworks",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-25926",
@@ -1917,7 +1917,7 @@
         },
         {
           "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H₂ O₂ Production",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.2866318",
@@ -1955,7 +1955,7 @@
     },
     {
       "name": "表征方法",
-      "heat": 8.32,
+      "heat": 8.25,
       "reports": 42,
       "items": [
         {
@@ -2113,7 +2113,7 @@
         },
         {
           "id": "3645b0a2f99368cf66bdcbff20cd223131802f8d",
-          "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO$_2$(110) Surface",
+          "title": "Ultrafast Polaron Formation Efficiently Traps Electrons Beneath the Rutile TiO₂(110) Surface",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.40793v1",
@@ -2212,7 +2212,7 @@
         },
         {
           "id": "b2a1b24a2780b3f16ee40c5cae13fda5fb4b5d60",
-          "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe$_2$ and CuInS$_2$",
+          "title": "Understanding Raman spectra from zone-folding: chalcopyrite and CuAu phases of CuInSe₂ and CuInS₂",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.39718v1",
@@ -2221,7 +2221,7 @@
         },
         {
           "id": "c34553d5a468b3ba07373a8a32d0f3f2cbc715df",
-          "title": "Disorder-driven emergence of spin glass states in ZnFe$_{2}$O$_{4}$ particles",
+          "title": "Disorder-driven emergence of spin glass states in ZnFe₂O₄ particles",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.39641v1",
@@ -2311,7 +2311,7 @@
         },
         {
           "id": "35ac1a3f09f6a599e01c1368f860da98fe185461",
-          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H\n                    <sub>2</sub>\n                    O\n                    <sub>2</sub>\n                    Production",
+          "title": "Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H₂ O₂ Production",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.2866318",
@@ -2320,7 +2320,7 @@
         },
         {
           "id": "ba3e6a12820dbaf502c73eebc6c6644a21d671c9",
-          "title": "Mechanistic Pathways of Copper Catalyst Reconstruction During CO\n                    <sub>2</sub>\n                    Electroreduction",
+          "title": "Mechanistic Pathways of Copper Catalyst Reconstruction During CO₂ Electroreduction",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24775",
@@ -2329,7 +2329,7 @@
         },
         {
           "id": "9141eb5c90733a6c67823c9347fc6c1f74ca50b2",
-          "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co\n                    <sub>3</sub>\n                    O\n                    <sub>4</sub>\n                    to Promote Chlorine‐Mediated Ethylene Epoxidation",
+          "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co₃ O₄ to Promote Chlorine‐Mediated Ethylene Epoxidation",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.1084354",
@@ -2340,7 +2340,7 @@
     },
     {
       "name": "催化机理",
-      "heat": 4.27,
+      "heat": 4.2,
       "reports": 27,
       "items": [
         {
@@ -2498,7 +2498,7 @@
         },
         {
           "id": "4201f29009ebf7b0e6853355659ab752bcf1a2aa",
-          "title": "Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO\n                    <sub>2</sub>\n                    Reduction",
+          "title": "Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO₂ Reduction",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-26436",
@@ -2570,7 +2570,7 @@
         },
         {
           "id": "f62c41542c494817d8df7f354664e27ab470cc39",
-          "title": "Counteranion‐Engineering Enables Rapid CO\n                    <sub>2</sub>\n                    Multicomponent Reactions in [Cu\n                    <sub>8</sub>\n                    I] Cluster‐Based Metal–Organic Frameworks",
+          "title": "Counteranion‐Engineering Enables Rapid CO₂ Multicomponent Reactions in [Cu₈ I] Cluster‐Based Metal–Organic Frameworks",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-25926",
@@ -2590,7 +2590,7 @@
     },
     {
       "name": "缺陷与掺杂",
-      "heat": 2.39,
+      "heat": 2.37,
       "reports": 12,
       "items": [
         {
@@ -2622,7 +2622,7 @@
         },
         {
           "id": "de67096a101d0cb827488738b8e761d6a4da3deb",
-          "title": "Lattice-preserving polarization rotation in $β''$-In$_2$Se$_3$ under electric field and interlayer sliding",
+          "title": "Lattice-preserving polarization rotation in β''-In₂Se₃ under electric field and interlayer sliding",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.41092v1",
@@ -2705,7 +2705,7 @@
     },
     {
       "name": "离子输运",
-      "heat": 2.33,
+      "heat": 2.31,
       "reports": 8,
       "items": [
         {
@@ -2784,7 +2784,7 @@
     },
     {
       "name": "相变与结构演化",
-      "heat": 0.58,
+      "heat": 0.57,
       "reports": 1,
       "items": [
         {
@@ -2802,7 +2802,7 @@
   "institution": [
     {
       "name": "工信部",
-      "heat": 25.48,
+      "heat": 25.38,
       "reports": 11,
       "items": [
         {
@@ -2908,7 +2908,7 @@
     },
     {
       "name": "商务部",
-      "heat": 9.8,
+      "heat": 9.75,
       "reports": 7,
       "items": [
         {
@@ -2978,7 +2978,7 @@
     },
     {
       "name": "中国新闻网",
-      "heat": 3.01,
+      "heat": 2.96,
       "reports": 13,
       "items": [
         {
@@ -3102,7 +3102,7 @@
     },
     {
       "name": "中国科学院",
-      "heat": 1.3,
+      "heat": 1.27,
       "reports": 3,
       "items": [
         {
@@ -3136,7 +3136,7 @@
     },
     {
       "name": "人民日报",
-      "heat": 1.24,
+      "heat": 1.22,
       "reports": 4,
       "items": [
         {
@@ -3179,7 +3179,7 @@
     },
     {
       "name": "新华社",
-      "heat": 0.71,
+      "heat": 0.7,
       "reports": 4,
       "items": [
         {
@@ -3222,7 +3222,7 @@
     },
     {
       "name": "科技日报",
-      "heat": 0.64,
+      "heat": 0.63,
       "reports": 2,
       "items": [
         {
@@ -3297,7 +3297,7 @@
   "policy": [
     {
       "name": "标准与合规",
-      "heat": 10.32,
+      "heat": 10.27,
       "reports": 19,
       "items": [
         {
@@ -3401,7 +3401,7 @@
         },
         {
           "id": "e2742e55cc375dd421b6f9e593040372e058b1cd",
-          "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl$_2$",
+          "title": "Polarization and stacking control chiral phonons in the van der Waals ferroelectric NbOCl₂",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.39506v1",
@@ -3475,7 +3475,7 @@
     },
     {
       "name": "稀土管理条例",
-      "heat": 8.05,
+      "heat": 7.98,
       "reports": 18,
       "items": [
         {
@@ -3543,7 +3543,7 @@
         },
         {
           "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
-          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li\n                    <sub>2</sub>\n                    O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3143794",
@@ -3570,7 +3570,7 @@
         },
         {
           "id": "254b987ad88e6f6bed9137320c678bc97df17205",
-          "title": "Spatial Programming of Electron and Proton Transfer on Zr‐Oxo Nodes for Selective Photocatalytic C(\n                    <i>sp</i>\n                    <sup>3</sup>\n                    )─H Oxidation",
+          "title": "Spatial Programming of Electron and Proton Transfer on Zr‐Oxo Nodes for Selective Photocatalytic C( sp³ )─H Oxidation",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.9721466",
@@ -3624,7 +3624,7 @@
         },
         {
           "id": "9141eb5c90733a6c67823c9347fc6c1f74ca50b2",
-          "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co\n                    <sub>3</sub>\n                    O\n                    <sub>4</sub>\n                    to Promote Chlorine‐Mediated Ethylene Epoxidation",
+          "title": "Tailoring Interfacial Water Structures via Ni‐Incorporated Co₃ O₄ to Promote Chlorine‐Mediated Ethylene Epoxidation",
           "source": "Angewandte Chemie International Edition",
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.1084354",
@@ -3644,7 +3644,7 @@
     },
     {
       "name": "出口管制",
-      "heat": 3.7,
+      "heat": 3.67,
       "reports": 12,
       "items": [
         {
@@ -3793,7 +3793,7 @@
   "company": [
     {
       "name": "工信部",
-      "heat": 25.48,
+      "heat": 25.38,
       "reports": 11,
       "items": [
         {
@@ -3899,7 +3899,7 @@
     },
     {
       "name": "商务部",
-      "heat": 9.8,
+      "heat": 9.75,
       "reports": 7,
       "items": [
         {
@@ -3969,7 +3969,7 @@
     },
     {
       "name": "中国新闻网",
-      "heat": 3.01,
+      "heat": 2.96,
       "reports": 13,
       "items": [
         {
@@ -4093,7 +4093,7 @@
     },
     {
       "name": "中国科学院",
-      "heat": 1.3,
+      "heat": 1.27,
       "reports": 3,
       "items": [
         {
@@ -4127,7 +4127,7 @@
     },
     {
       "name": "人民日报",
-      "heat": 1.24,
+      "heat": 1.22,
       "reports": 4,
       "items": [
         {
@@ -4170,7 +4170,7 @@
     },
     {
       "name": "新华社",
-      "heat": 0.71,
+      "heat": 0.7,
       "reports": 4,
       "items": [
         {
@@ -4213,7 +4213,7 @@
     },
     {
       "name": "科技日报",
-      "heat": 0.64,
+      "heat": 0.63,
       "reports": 2,
       "items": [
         {
@@ -4393,7 +4393,7 @@
         },
         {
           "id": "7a9160357af6c645ebf58fa1e7486153d0dec166",
-          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO$_4$ cathodes from first principles",
+          "title": "Voltage tuning, miscibility and mechanical stability of 3d transition-metal-substituted LiNiPO₄ cathodes from first principles",
           "source": "arXiv cond-mat.mtrl-sci",
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.39559v1",
@@ -4564,5 +4564,6 @@
         }
       ]
     }
-  ]
+  ],
+  "conference": []
 }

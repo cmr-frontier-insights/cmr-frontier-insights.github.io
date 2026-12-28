@@ -522,6 +522,21 @@ channels:
     compliance: public_conference_program
     note: 会期按会议官网议程与摘要 PDF 单独跑批处理
 
+  - id: cn_conference_bridge
+    name: 国内顶会公告与议程桥
+    kind: rss_bridge
+    url: ""
+    urls_env: CMR_CN_CONFERENCE_FEED_URLS
+    region: domestic
+    lang: zh
+    weight: 1.2
+    interval_min: 1440
+    enabled: false
+    category: conference
+    tags: conference,domestic
+    compliance: public_conference_program
+    note: 中国化学会 / 中国材料大会 / 中国稀土学会等官方公告授权桥；会期摘要可按官网批处理导入
+
   - id: x_api_v2
     name: X API v2 热度流
     kind: social_api

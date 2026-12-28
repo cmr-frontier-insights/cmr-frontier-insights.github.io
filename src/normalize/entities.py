@@ -6,9 +6,11 @@ from typing import Any
 
 from ..models import Item
 from ..util import load_yaml, sha1
+from .text import clean_text
 
 ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 TAXONOMY = load_yaml(ROOT / "config" / "taxonomy.yaml")
+CONFERENCES = load_yaml(ROOT / "config" / "conferences.yaml")
 _SOURCES = load_yaml(ROOT / "config" / "sources.yaml")
 DOMAIN_BOOST = {c["id"]: float(c.get("domain_boost", 0))
                 for c in _SOURCES.get("channels", []) if c.get("domain_boost")}
@@ -71,6 +73,12 @@ def extract_entities(text: str, taxonomy: dict[str, Any] | None = None) -> dict[
                 found.append(row.get("zh") or row.get("id") or row["symbol"])
         return found
 
+    conferences = []
+    for row in CONFERENCES.get("conferences", []):
+        aliases = [row.get("name", ""), row.get("zh", "")] + list(row.get("aliases") or [])
+        if _alias_hits(text, [a for a in aliases if a]):
+            conferences.append(row.get("zh") or row.get("name", ""))
+
     return {
         "elements": sorted(set(elements)),
         "groups": collect("element_groups"),
@@ -78,6 +86,7 @@ def extract_entities(text: str, taxonomy: dict[str, Any] | None = None) -> dict[
         "mechanisms": collect("mechanisms"),
         "policies": collect("policies"),
         "institutions": collect("institutions"),
+        "conferences": sorted(set(conferences)),
         "cas": sorted(set(CAS_RE.findall(text))),
         "policy_numbers": [f"{m.group(1) or m.group(3)}-{m.group(2) or m.group(4)}"
                            for m in POLICY_RE.finditer(text)],
@@ -119,6 +128,8 @@ def event_key(item: Item, entities: dict[str, list[str]] | None = None) -> str:
 
 
 def annotate(item: Item) -> Item:
+    item.title = clean_text(item.title)
+    item.summary = clean_text(item.summary)
     text = f"{item.title} {item.summary}"
     if not item.doi:
         m = DOI_RE.search(text)

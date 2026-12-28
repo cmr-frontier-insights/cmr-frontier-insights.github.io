@@ -55,7 +55,7 @@ leaderboards:
   weekly_limit: 20
   monthly_limit: 20
   cumulative_limit: 20
-  cumulative_categories: [element, material, mechanism, institution, policy, company, price_target]
+  cumulative_categories: [element, material, mechanism, institution, policy, company, price_target, conference]
 
 dedup:
   same_event_hours: 72

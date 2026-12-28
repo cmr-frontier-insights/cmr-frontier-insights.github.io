@@ -1,0 +1,153 @@
+version: 1
+description: 化学·材料·稀土方向国内外顶会清单；用于会议专栏、实体识别与热点分享联动
+
+groups:
+  - { id: overseas, zh: 国际顶会 }
+  - { id: domestic, zh: 国内顶会 }
+
+conferences:
+  # ---------- 国际 ----------
+  - id: acs_national
+    name: ACS National Meeting & Exposition
+    zh: 美国化学会全国年会
+    group: overseas
+    when: 每年春、秋两届
+    region: 美国
+    url: https://www.acs.org/meetings.html
+    aliases: [ACS National Meeting, ACS Spring Meeting, ACS Fall Meeting, American Chemical Society National Meeting, 美国化学会年会]
+
+  - id: mrs_meeting
+    name: MRS Spring / Fall Meeting
+    zh: 美国材料研究学会春/秋季年会
+    group: overseas
+    when: 春季、秋季各一届
+    region: 美国
+    url: https://www.mrs.org/meetings-events/
+    aliases: [MRS Spring Meeting, MRS Fall Meeting, Materials Research Society Meeting, 美国材料研究学会年会]
+
+  - id: tms_annual
+    name: TMS Annual Meeting & Exhibition
+    zh: 美国矿物、金属与材料学会年会
+    group: overseas
+    when: 每年春季
+    region: 美国
+    url: https://www.tms.org/Meetings/
+    aliases: [TMS Annual Meeting, The Minerals, Metals & Materials Society, TMS 年会]
+
+  - id: e_mrs
+    name: E-MRS Spring / Fall Meeting
+    zh: 欧洲材料研究学会年会
+    group: overseas
+    when: 春季、秋季各一届
+    region: 欧洲
+    url: https://www.european-mrs.com/meetings
+    aliases: [E-MRS, European Materials Research Society]
+
+  - id: ecs_meeting
+    name: ECS Meeting
+    zh: 电化学学会双年会
+    group: overseas
+    when: 每年春、秋两届
+    region: 美国/欧洲
+    url: https://www.electrochem.org/meetings
+    aliases: [ECS Meeting, Electrochemical Society Meeting, 电化学学会年会]
+
+  - id: icre
+    name: International Conference on Rare Earths
+    zh: 国际稀土大会
+    group: overseas
+    when: 约每三年一届（以官网为准）
+    region: 国际
+    url: https://www.rareearth.org/
+    aliases: [International Conference on Rare Earths, ICRE, 国际稀土大会]
+
+  - id: nature_conference
+    name: Nature Conferences
+    zh: Nature 系列专题会议
+    group: overseas
+    when: 全年滚动（以官网为准）
+    region: 国际
+    url: https://www.nature.com/natureconferences
+    aliases: [Nature Conference, Nature Conferences, Nature 会议]
+
+  - id: ai4science
+    name: AI for Science / Materials Workshops
+    zh: 人工智能与材料科学顶会专题
+    group: overseas
+    when: 与 NeurIPS / ICML / ICLR 同期或独立举办
+    region: 国际
+    url: https://neurips.cc/
+    aliases: [AI for Science, AI4Materials, NeurIPS, ICML, ICLR, 材料人工智能会议]
+
+  # ---------- 国内 ----------
+  - id: ccs_annual
+    name: 中国化学会全国学术年会
+    zh: 中国化学会年会（CCS）
+    group: domestic
+    when: 每年夏秋季（以官网为准）
+    region: 中国
+    url: https://www.chemsoc.org.cn/
+    aliases: [中国化学会全国学术年会, 中国化学会年会, CCS 年会, Chinese Chemical Society Annual Meeting]
+
+  - id: cmrs_annual
+    name: 中国材料大会
+    zh: 中国材料研究学会年会（C-MRS）
+    group: domestic
+    when: 每年暑期（以官网为准）
+    region: 中国
+    url: https://www.c-mrs.org.cn/
+    aliases: [中国材料大会, 中国材料研究学会年会, C-MRS, China Materials Conference]
+
+  - id: cre_annual
+    name: 中国稀土学会学术年会
+    zh: 中国稀土学会年会
+    group: domestic
+    when: 每年（以官网为准）
+    region: 中国
+    url: http://www.csre.org.cn/
+    aliases: [中国稀土学会学术年会, 中国稀土学会年会, 稀土年会]
+
+  - id: csc_annual
+    name: 中国化学会催化委员会全国催化会议
+    zh: 全国催化会议
+    group: domestic
+    when: 每两年一届（以官网为准）
+    region: 中国
+    url: https://www.chemsoc.org.cn/
+    aliases: [全国催化会议, 中国化学会催化大会, National Catalysis Conference]
+
+  - id: cps_annual
+    name: 中国物理学会秋季学术会议
+    zh: 中国物理学会年会
+    group: domestic
+    when: 每年秋季
+    region: 中国
+    url: https://www.cps.org.cn/
+    aliases: [中国物理学会秋季学术会议, 中国物理学会年会, 凝聚态物理会议]
+
+  - id: china_battery
+    name: 中国国际电池技术交流会/展览会（CIBF）
+    zh: 中国电池大会
+    group: domestic
+    when: 每年（以官网为准）
+    region: 中国
+    url: https://www.cibf.org.cn/
+    aliases: [CIBF, 中国国际电池技术交流会, 中国电池大会]
+
+  - id: chimia_cn
+    name: 中国国际化工展览会 / 石化大会
+    zh: 化工与材料产业大会
+    group: domestic
+    when: 每年（以官网为准）
+    region: 中国
+    url: https://www.chemsoc.org.cn/
+    aliases: [中国国际化工展览会, 石油和化学工业大会, 化工产业大会]
+
+  - id: china_new_materials
+    name: 中国国际新材料产业博览会
+    zh: 新材料产业博览会
+    group: domestic
+    when: 每年（以官网为准）
+    region: 中国
+    url: https://www.miit.gov.cn/
+    aliases: [中国国际新材料产业博览会, 新材料产业大会, 新材料博览会]

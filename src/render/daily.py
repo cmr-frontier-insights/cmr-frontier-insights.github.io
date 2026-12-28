@@ -95,6 +95,7 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         "cumulative": cumulative,
         "daily": text,
         "reports": reports,
+        "conferences": _conference_summary(),
     }
     js = "window.CMR_DATA = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
     registry_js = ("window.CMR_REGISTRY = "
@@ -108,6 +109,12 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         (web_data / "registry.js").write_text(registry_js, encoding="utf-8")
     return {"items": len(items), "selected": len(selected), "hot": len(boards["realtime"]),
             "report": str(out / f"daily-{date.isoformat()}.md")}
+
+
+def _conference_summary() -> list[dict]:
+    from ..util import load_yaml
+    cfg = load_yaml(Path(__file__).resolve().parents[2] / "config" / "conferences.yaml")
+    return cfg.get("conferences", [])
 
 
 def _source_summary() -> list[dict]:

@@ -6,9 +6,10 @@
   const SELECTED = ITEMS.filter(i => i.selected).sort((a, b) => b.score - a.score);
   const HOT = D.hot || { realtime: [], weekly: [], monthly: [] };
   const CUM = D.cumulative || {};
+  const CONFS = D.conferences || [];
   const CUM_LABELS = {
     element: "元素", material: "材料体系", mechanism: "机理", institution: "机构",
-    policy: "政策", company: "企业", price_target: "价格标的"
+    policy: "政策", company: "企业", price_target: "价格标的", conference: "顶会"
   };
   const ELEMENT_NAMES = {
     La: "镧", Ce: "铈", Pr: "镨", Nd: "钕", Pm: "钷", Sm: "钐", Eu: "铕", Gd: "钆",
@@ -30,10 +31,25 @@
   };
   const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element",
                   element: "", q: "", storyKey: "", storyTitle: "", prevView: "daily",
-                  reviewOrder: "asc", reviewDate: "" };
+                  reviewOrder: "desc", reviewDate: "",
+                  confGroup: "all", confFocus: "" };
 
   const $ = s => document.querySelector(s);
   const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // 与 src/normalize/text.py 同口径：把题录的 <sub>/<sup>/LaTeX 上下标转为 Unicode 并折叠异常换行
+  const SUB_MAP = { "0": "₀", "1": "₁", "2": "₂", "3": "₃", "4": "₄", "5": "₅", "6": "₆", "7": "₇", "8": "₈", "9": "₉", "+": "₊", "-": "₋", "(": "₍", ")": "₎" };
+  const SUP_MAP = { "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹", "+": "⁺", "-": "⁻", "(": "⁽", ")": "⁾" };
+  const mapChars = (s, map) => String(s).replace(/\s+/g, "").split("").map(c => map[c] || c).join("");
+  const cleanText = v => String(v == null ? "" : v)
+    .replace(/<\s*sub\s*>([\s\S]*?)<\s*\/\s*sub\s*>/gi, (_m, s) => mapChars(s, SUB_MAP))
+    .replace(/<\s*sup\s*>([\s\S]*?)<\s*\/\s*sup\s*>/gi, (_m, s) => mapChars(s, SUP_MAP))
+    .replace(/_\{([^{}]+)\}|_([A-Za-z0-9])/g, (_m, a, b) => mapChars(a || b, SUB_MAP))
+    .replace(/\^\{([^{}]+)\}|\^([A-Za-z0-9+-])/g, (_m, a, b) => mapChars(a || b, SUP_MAP))
+    .replace(/\$/g, "")
+    .replace(/<\/?\s*(?:sub|sup|i|b|em|strong|span|small)\s*[^>]*>/gi, "")
+    .replace(/\s+/g, " ").trim()
+    .replace(/([A-Za-z0-9\)])\s+([₀₁₂₃₄₅₆₇₈₉₊₋₍₎⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁽⁾])/g, "$1$2");
+  const txt = v => esc(cleanText(v));
   const fmtDate = s => { try { return new Date(s).toLocaleString("zh-CN", { hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (_) { return s || ""; } };
   const fmtDay = s => { try { return new Date(s).toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" }); } catch (_) { return s || ""; } };
 
@@ -50,9 +66,9 @@
   function card(i, lead) {
     return `<article class="card ${lead ? "lead" : ""}">
       ${lead ? '<div class="lead-label">今日头条 · TOP STORY</div>' : ""}
-      <h3><a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}" title="查看同事件多来源整合">${esc(i.title)}</a></h3>
+      <h3><a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}" title="查看同事件多来源整合">${txt(i.title)}</a></h3>
       <div class="meta">${chips(i)}<span>${esc(fmtDate(i.published_at))}</span></div>
-      <p class="summary">${esc((i.summary || "").slice(0, 420))}</p>
+      <p class="summary">${txt((i.summary || "").slice(0, 420))}</p>
       ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
       <div class="card-foot">
         <span class="muted">${esc(i.evidence_level || "未分级")} · ${esc(i.lang || "")}</span>
@@ -78,8 +94,8 @@
       <div class="feed-score"><b>${Number(i.score || 0).toFixed(1)}</b>
         <span class="chip">${esc(CATEGORY_ZH[i.category] || i.category)}</span></div>
       <div class="feed-main">
-        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}" title="查看同事件多来源整合">${esc(i.title)}</a></h3>
-        <p class="summary">${esc((i.summary || "").slice(0, 360))}</p>
+        <h3><a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}" title="查看同事件多来源整合">${txt(i.title)}</a></h3>
+        <p class="summary">${txt((i.summary || "").slice(0, 360))}</p>
         ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
       </div>
       <div class="feed-side">
@@ -118,7 +134,7 @@
         <div class="digest-list">${SELECTED.slice(0, 5).map((i, idx) => `
           <div class="digest-row" data-goto="${esc(i.id)}">
             <span class="digest-num">${String(idx + 1).padStart(2, "0")}</span>
-            <span class="digest-title">${esc(i.title)}</span>
+            <span class="digest-title">${txt(i.title)}</span>
             <span class="digest-score">${Number(i.score || 0).toFixed(1)}</span>
             <span class="digest-arrow">›</span>
           </div>`).join("")}</div></div>`;
@@ -132,8 +148,8 @@
           <span class="vis-glyph">${esc(glyph)}</span>
           <span class="vis-foot">${esc(CATEGORY_ZH[lead.category] || lead.category)} · ${esc(lead.source)}</span></div>
         <div class="lead-body"><div class="lead-label">头条精选</div>
-          <h3><a href="${esc(lead.link)}" target="_blank" rel="noopener" data-story="${esc(lead.event_key || lead.id)}" title="查看同事件多来源整合">${esc(lead.title)}</a></h3>
-          <p class="summary">${esc((lead.summary || "").slice(0, 240))}</p>
+          <h3><a href="${esc(lead.link)}" target="_blank" rel="noopener" data-story="${esc(lead.event_key || lead.id)}" title="查看同事件多来源整合">${txt(lead.title)}</a></h3>
+          <p class="summary">${txt((lead.summary || "").slice(0, 240))}</p>
           <div class="meta"><span class="chip blue">评分 ${Number(lead.score || 0).toFixed(1)}</span>
             <span class="chip">${esc(lead.source)}</span><span>${esc(fmtDate(lead.published_at))}</span>
             <button class="link-btn" data-detail="${esc(lead.id)}">评分详情</button>
@@ -167,7 +183,7 @@
     }
     if (rest.length) {
       html += `<div class="group-title">其余动态一览 · ${restAll.length}</div><div class="card"><ul class="rest-list">` +
-        rest.map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
+        rest.map(i => `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${txt(i.title)}</a> · <span class="muted">${esc(i.source)}</span></li>`).join("") + "</ul></div>";
     }
     const reports = D.reports || (D.date ? { [D.date]: D.daily || "" } : {});
     const repDates = Object.keys(reports).sort().reverse();
@@ -175,7 +191,7 @@
     html += `<details class="report-box"><summary>日报归档 · 共 ${repDates.length} 期（点击展开并切换日期）
       <button class="link-btn" data-review-open style="margin-left:10px">打开完整日报回顾 →</button></summary>
       <div class="report-switch">${repDates.map(d => `<button class="link-btn${d === initialRep ? " active" : ""}" data-report-date="${esc(d)}">${esc(d)}</button>`).join("")}</div>
-      <div class="markdown" id="report-md">${esc(reports[initialRep] || "")}</div></details>`;
+      <div class="markdown" id="report-md">${txt(reports[initialRep] || "")}</div></details>`;
     box.innerHTML = html;
     box.onclick = e => {
       if (e.target.closest("[data-review-open]")) { e.preventDefault(); switchView("review"); return; }
@@ -183,7 +199,7 @@
       if (pick) {
         const d = pick.dataset.reportDate;
         const md = $("#report-md");
-        if (md) md.textContent = reports[d] || "";
+        if (md) md.textContent = cleanText(reports[d] || "");
         box.querySelectorAll("[data-report-date]").forEach(b => b.classList.toggle("active", b === pick));
         return;
       }
@@ -204,7 +220,7 @@
       <li class="source-item">
         <div class="source-item-top">
           <span class="src-idx">${String(idx + 1).padStart(2, "0")}</span>
-          <a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+          <a href="${esc(it.link)}" target="_blank" rel="noopener">${txt(it.title)}</a>
         </div>
         <div class="meta">
           <span class="chip">${esc(it.source)}</span>
@@ -216,7 +232,7 @@
       </li>`).join("") || '<li class="muted">暂无来源明细</li>';
     $("#modal-body").innerHTML = `
       <div class="lead-label">来源合集 · ${esc(label)}</div>
-      <h2 style="margin:6px 0 4px;font-size:21px">${esc(title)}
+      <h2 style="margin:6px 0 4px;font-size:21px">${txt(title)}
         <span class="muted" style="font-size:13px;font-weight:400">${(list || []).length} 条</span></h2>
       <p class="muted">${esc(sub)}</p>
       <ol class="source-collection">${itemsHtml}</ol>`;
@@ -289,22 +305,22 @@
     const paras = list.map((i, idx) => `<section class="story-para">
         <div class="story-para-head"><span class="src-idx">[${idx + 1}]</span>
           <b>${esc(i.source)}</b><span class="muted">${esc(fmtDate(i.published_at))}</span>
-          <a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)} ↗</a></div>
-        <p>${esc((i.summary || "").trim() || i.title)}</p>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener">${txt(i.title)} ↗</a></div>
+        <p>${txt((i.summary || "").trim() || i.title)}</p>
       </section>`).join("");
     const leadChips = lead.id ? chips(lead).replace(/<span class="chip">[^<]*<\/span>/, "") : "";
     $("#story-main").innerHTML = `
       <div class="lead-label">多来源整合 · ${sources.length} 家信源 · ${list.length} 条报道</div>
-      <h2 class="story-title">${esc(title)}</h2>
+      <h2 class="story-title">${txt(title)}</h2>
       <div class="meta">${leadChips}${heat != null ? `<span class="chip blue">热度 ${Number(heat).toFixed(1)}</span>` : ""}</div>
-      <div class="story-abstract"><h3>摘要</h3><p>${esc((lead.summary || title).slice(0, 900))}</p></div>
+      <div class="story-abstract"><h3>摘要</h3><p>${txt((lead.summary || title).slice(0, 900))}</p></div>
       ${lead.recommendation_reason ? `<div class="story-reason"><h3>推荐理由</h3><p>${esc(lead.recommendation_reason)}</p></div>` : ""}
       <h3 class="story-sec-title">来源整合</h3>
       <div class="story-paras">${paras || '<p class="muted">暂无来源明细</p>'}</div>`;
 
     const links = list.map((i, idx) => `<li class="story-link">
         <div class="story-link-top"><span class="src-idx">${String(idx + 1).padStart(2, "0")}</span>
-          <a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener">${txt(i.title)}</a></div>
         <div class="meta"><span class="chip">${esc(i.source)}</span>
           <span>${esc(fmtDate(i.published_at))}</span>${langChip(i.lang)}</div>
       </li>`).join("") || '<li class="muted">暂无链接</li>';
@@ -332,6 +348,36 @@
           <span class="chip">${esc(lead.evidence_level || "未分级")}</span></div></div>`;
   }
 
+  function fallbackCopy(text, done) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); } catch (_) {}
+    ta.remove();
+  }
+
+  function copyShare(text, btn) {
+    const done = () => {
+      if (!btn) return;
+      const old = btn.dataset.label || btn.textContent;
+      btn.dataset.label = old;
+      btn.textContent = "已复制 ✓";
+      setTimeout(() => { btn.textContent = old; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText)
+      navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    else fallbackCopy(text, done);
+  }
+
+  function hotShareText(ev) {
+    const url = location.origin + location.pathname + "#story=" + encodeURIComponent(ev.event_key);
+    const links = (ev.items || []).slice(0, 6).map(x => x.link).join("\n");
+    return `【CMR 前沿动态 · 热点分享】${cleanText(ev.title)}\n热度 ${Number(ev.heat || 0).toFixed(1)} · ${ev.source_count || 0} 个独立来源 · ${(ev.languages || []).join("/")}\n整合详情：${url}\n原文链接：\n${links}`;
+  }
+
   function renderHot() {
     const rows = HOT[state.hotBoard] || [];
     const max = Math.max(1, ...rows.map(r => r.heat));
@@ -339,11 +385,19 @@
     box.innerHTML = rows.map((e, idx) => `
       <div class="bar-row hot-bar" data-hot-idx="${idx}" role="button" tabindex="0"
            title="点击查看该热点事件的全部来源链接">
-        <div class="bar-name"><span class="bar-rank">${String(idx + 1).padStart(2, "0")}</span>${esc(e.title)}</div>
+        <div class="bar-name"><span class="bar-rank">${String(idx + 1).padStart(2, "0")}</span>${txt(e.title)}</div>
         <div class="bar-track"><div class="bar-fill" style="width:${(e.heat / max * 100).toFixed(1)}%"></div></div>
-        <div class="bar-val">${Number(e.heat).toFixed(1)} · ${e.source_count} 源 <span class="bar-more">查看 ↗</span></div>
+        <div class="bar-val">${Number(e.heat).toFixed(1)} · ${e.source_count} 源 <span class="bar-more">查看 ↗</span>
+          <button class="link-btn hot-share" data-hot-share="${esc(e.event_key)}" title="复制热点分享文案">分享</button></div>
       </div>`).join("") || '<div class="card muted">暂无热点事件（需 ≥2 个独立信源）</div>';
     box.onclick = e => {
+      const sh = e.target.closest("[data-hot-share]");
+      if (sh) {
+        e.stopPropagation();
+        const ev = (HOT[state.hotBoard] || []).find(x => x.event_key === sh.dataset.hotShare);
+        if (ev) copyShare(hotShareText(ev), sh);
+        return;
+      }
       const row = e.target.closest("[data-hot-idx]");
       if (row) showStoryEvent(state.hotBoard, Number(row.dataset.hotIdx));
     };
@@ -360,6 +414,82 @@
     showSourceModal(CUM_LABELS[cat] || cat, name,
       `近 7 天与「${name}」相关的全部收录条目，点击标题直达原文 · 热度 ${Number(row.heat).toFixed(1)}`,
       row.items);
+  }
+
+  function renderConference() {
+    const box = $("#conference-body");
+    if (!box) return;
+    const confNames = CONFS.map(c => c.zh || c.name);
+    const confEntities = i => (i.entities && i.entities.conferences) || [];
+    const confItems = ITEMS.filter(i => i.category === "conference" || confEntities(i).length)
+      .sort((a, b) => (b.published_at || "").localeCompare(a.published_at || ""));
+    const uniqHot = [];
+    const seen = new Set();
+    for (const ev of (HOT.realtime || []).concat(HOT.weekly || [], HOT.monthly || [])) {
+      if (seen.has(ev.event_key)) continue;
+      seen.add(ev.event_key);
+      uniqHot.push(ev);
+    }
+    const confHot = uniqHot.filter(ev => (ev.entities && ev.entities.conferences || []).length
+      || confNames.some(n => cleanText(ev.title).includes(n)));
+    const hotShow = (confHot.length ? confHot : (HOT.realtime || []).slice(0, 3)).slice(0, 6);
+    const cumConf = Object.fromEntries((CUM.conference || []).map(r => [r.name, r]));
+    const groups = state.confGroup === "all" ? CONFS : CONFS.filter(c => c.group === state.confGroup);
+    const hotHtml = hotShow.map(ev => `<div class="conf-hot-card">
+        <div class="conf-hot-main">
+          <a href="#story" data-story="${esc(ev.event_key)}">${txt(ev.title)}</a>
+          <div class="meta"><span class="chip blue">热度 ${Number(ev.heat).toFixed(1)}</span>
+            <span class="chip">${ev.source_count} 源</span><span class="chip">${(ev.languages || []).join(" / ")}</span>
+            ${confHot.includes(ev) ? '<span class="chip teal">会议相关</span>' : ""}</div>
+        </div>
+        <button class="link-btn" data-hot-share="${esc(ev.event_key)}">复制分享 ↗</button>
+      </div>`).join("") || '<div class="card muted">暂无热点事件</div>';
+    const cards = groups.map(c => {
+      const stat = cumConf[c.zh] || { heat: 0, reports: 0 };
+      const n = confItems.filter(i => confEntities(i).includes(c.zh)).length;
+      return `<article class="conf-card ${state.confFocus === c.zh ? "active" : ""}" data-conf-focus="${esc(c.zh)}" role="button" tabindex="0">
+        <div class="conf-card-top"><span class="chip ${c.group === "domestic" ? "teal" : "blue"}">${c.group === "domestic" ? "国内" : "国际"}</span>
+          <span class="muted">${esc(c.region || "")}</span></div>
+        <h3>${esc(c.zh)}</h3><p class="conf-en">${esc(c.name)}</p>
+        <div class="meta"><span>会期：${esc(c.when || "以官网为准")}</span></div>
+        <div class="conf-card-foot"><span class="muted">近 7 天热度 ${Number(stat.heat).toFixed(1)} · 关联 ${n} 条</span>
+          <a href="${esc(c.url)}" target="_blank" rel="noopener" data-conf-link>官网 ↗</a></div>
+      </article>`;
+    }).join("");
+    const list = state.confFocus ? confItems.filter(i => confEntities(i).includes(state.confFocus)) : confItems;
+    box.innerHTML = `
+      <div class="conf-section"><div class="conf-head"><h3>会议热点分享</h3>
+        <span class="muted">${confHot.length ? "与国内外顶会相关的多源热点，可一键复制分享文案与原文链接" : "暂无命中顶会别名的热点，先展示最新学术热点；会议报道入库后自动关联"}</span></div>
+        <div class="conf-hot-list">${hotHtml}</div></div>
+      <div class="conf-section"><div class="conf-head"><h3>国内外顶会日历</h3>
+        <span class="muted">${CONFS.length} 个重点会议 · 点击卡片筛选下方条目${state.confFocus ? ' · 当前筛选：' + esc(state.confFocus) + ' <button class="link-btn" data-conf-clear>清除</button>' : ""}</span></div>
+        <div class="conf-grid">${cards || '<div class="card muted">暂无会议配置</div>'}</div></div>
+      <div class="conf-section"><div class="conf-head"><h3>会议相关收录条目 · ${list.length}</h3>
+        <span class="muted">命中顶会别名或会议通道的条目，已参与热度与热点分析</span></div>
+        ${list.length ? list.slice(0, 60).map(feedCard).join("") : '<div class="card muted">当前暂无会议条目。可在 GitHub Secrets 配置 <code>CMR_CONFERENCE_FEED_URLS</code> / <code>CMR_CN_CONFERENCE_FEED_URLS</code> 接入会议官方公告授权桥，或用 <code>python -m src import-xmol --file &lt;题录文件&gt;</code> 导入会议论文题录。</div>'}
+      </div>`;
+    box.onclick = e => {
+      const sh = e.target.closest("[data-hot-share]");
+      if (sh) {
+        e.stopPropagation();
+        const ev = uniqHot.find(x => x.event_key === sh.dataset.hotShare)
+          || (HOT.realtime || []).find(x => x.event_key === sh.dataset.hotShare);
+        if (ev) copyShare(hotShareText(ev), sh);
+        return;
+      }
+      if (e.target.closest("[data-conf-clear]")) { state.confFocus = ""; renderConference(); return; }
+      if (e.target.closest("[data-conf-link]")) return;
+      const card = e.target.closest("[data-conf-focus]");
+      if (card) {
+        state.confFocus = state.confFocus === card.dataset.confFocus ? "" : card.dataset.confFocus;
+        renderConference();
+      }
+    };
+    box.onkeydown = e => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const card = e.target.closest("[data-conf-focus]");
+      if (card) { e.preventDefault(); card.click(); }
+    };
   }
 
   function renderCum() {
@@ -516,11 +646,14 @@
         ${trendSvg(dc2.tot, dc2.sel, days)}
         <div class="mini-title">近期原文链接</div>
         <ul class="topic-hits">${recent.map(i =>
-          `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+          `<li><a href="${esc(i.link)}" target="_blank" rel="noopener">${txt(i.title)}</a>
             <span class="muted">${esc(fmtDate(i.published_at))} · ${Number(i.score || 0).toFixed(0)} 分</span></li>`).join("") || '<li class="muted">暂无收录条目</li>'}</ul></div>`;
     }).join("");
 
     $("#analysis-body").innerHTML = `
+      <div class="ana-card"><div class="ana-head"><h3>评分口径 · 分数是怎么来的</h3>
+        <button class="link-btn" data-scoring-guide>查看五维评分与热度公式说明 →</button></div>
+        <p class="muted">精选分 = 实质份量 25% + 信息增量 20% + 证据强度 25% + 机制信息量 15% + 可迁移性 15%（≥58 且相关性 ≥45 入选）；热度榜另按多源扩散与时间衰减计算。</p></div>
       <div class="kpi-row">${kpis.map(([n, l]) => `<div class="stat-card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
       <div class="ana-card"><div class="ana-head"><h3>近 14 天收录与精选趋势</h3><span class="muted">浅色=收录 · 深色=精选 · 悬停查看当日</span></div>
         ${trendSvg(dc.tot, dc.sel, days)}</div>
@@ -680,9 +813,9 @@
       .map(([k, v]) => `<div class="meta"><b>${esc(k)}</b> ${v.map(esc).join(" · ")}</div>`).join("");
     $("#modal-body").innerHTML = `
       <div class="lead-label">条目详情 · ${esc(i.id.slice(0, 10))}</div>
-      <h2 style="margin:6px 0 10px;font-size:20px">${esc(i.title)}</h2>
+      <h2 style="margin:6px 0 10px;font-size:20px">${txt(i.title)}</h2>
       <div class="meta">${chips(i)}<span>${esc(fmtDate(i.published_at))}</span></div>
-      <p class="summary">${esc(i.summary)}</p>
+      <p class="summary">${txt(i.summary)}</p>
       ${i.recommendation_reason ? `<p class="reason">推荐理由：${esc(i.recommendation_reason)}</p>` : ""}
       <div class="group-title">五维评分 · 总分 ${Number(i.score || 0).toFixed(1)}</div>${dimHtml}
       <p class="muted">评分方法：${esc(METHOD_ZH[(i.score_details || {}).method] || (i.score_details || {}).method || "—")}
@@ -690,14 +823,39 @@
       <div class="group-title">命中实体</div>${ents || '<p class="muted">无</p>'}
       <div class="card-foot" style="margin-top:16px">
         <span class="muted">DOI：${esc(i.doi || "—")} · 事件键：${esc((i.event_key || "").slice(0, 20))}</span>
-        <span><a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a></span>
+        <span><button class="link-btn" data-scoring-guide>评分方法说明</button> · <a href="${esc(i.link)}" target="_blank" rel="noopener">打开原文 ↗</a></span>
       </div>`;
+    $("#modal").hidden = false;
+  }
+
+  function showScoringGuide() {
+    $("#modal-body").innerHTML = `
+      <div class="lead-label">评分与热度口径 · 一页看懂</div>
+      <h2 style="margin:6px 0 8px;font-size:20px">分数是怎么来的</h2>
+      <p class="muted">先做相关性预筛，再按五维 0–100 打分加权合成；热度榜另按多源扩散与时间衰减计算，两者口径不同。</p>
+      <div class="group-title">一、精选评分（总分 0–100，≥58 且相关性 ≥45 才进精选）</div>
+      <table class="guide-table"><thead><tr><th>维度</th><th>权重</th><th>看什么</th></tr></thead><tbody>
+        <tr><td>实质份量</td><td>25%</td><td>性能提升幅度、是否有对照与误差棒、可否重复与放大</td></tr>
+        <tr><td>信息增量</td><td>20%</td><td>相对已有文献与材料数据库是否为新体系、新机制或新数据</td></tr>
+        <tr><td>证据强度</td><td>25%</td><td>同行评审实验 10 分加成；预印本 0；会议摘要 −5；企业宣称 −10；开源数据/代码 +5；独立验证 +8</td></tr>
+        <tr><td>机制信息量</td><td>15%</td><td>构效关系、4f 电子与晶场、缺陷/界面与反应路径</td></tr>
+        <tr><td>可迁移性与影响面</td><td>15%</td><td>元素替代、工艺兼容、供应链可行性与下游撬动；含 Dy/Tb/Nd +5</td></tr>
+      </tbody></table>
+      <p class="muted">双评机制：配置 LLM 后由「严谨审稿人」与「产业分析员」独立打分取较高者；总分差 &gt;15 触发仲裁，仅复核分歧最大的两个维度并标「待核查」；未配置 LLM 时自动降级为启发式评分（基于数字密度、实体数、证据等级）。总分始终按配置权重重算，防止算术偏差。</p>
+      <div class="group-title">二、相关性硬门槛与预筛</div>
+      <p class="muted">相关性 = 22 + 6×领域词命中 + 7×实体命中，叠加元素/材料/政策共现与关键元素加权；低于 34 直接淘汰，精选需 ≥45。标题黑名单过滤招聘、广告、勘误、卷首、目录与无数据签约公告；社媒类不进入精选。</p>
+      <div class="group-title">三、热度分（用于热点榜与累积榜，与精选分不同）</div>
+      <p class="muted">Heat = Σ(来源权重 × 类别权重 × 区域权重 × e^(−ln2·Δt/半衰期) × (1+政策/价格冲击)) × (1+跨语种扩散) × (1+0.15×(独立信源数−1))。默认半衰期 24h，政策 96h、产业 48h；实时榜要求 ≥2 个独立信源。累积榜按元素/材料/机理/机构/政策/企业/价格标的与会议维度汇总近 7 天热度。</p>
+      <div class="card-foot" style="margin-top:14px"><span class="muted">配置见 config/scoring.yaml、config/heat.yaml；完整方法见 docs/methodology.md</span></div>`;
     $("#modal").hidden = false;
   }
 
   /* ---------- 日报回顾：按时间顺序翻阅历史成刊与当日条目 ---------- */
   function renderMd(md) {
-    const lines = String(md || "").replace(/\r\n/g, "\n").split("\n");
+    const pre = String(md || "").replace(/\r\n/g, "\n")
+      .replace(/<\s*sub\s*>([\s\S]*?)<\s*\/\s*sub\s*>/gi, (_m, s) => mapChars(s, SUB_MAP))
+      .replace(/<\s*sup\s*>([\s\S]*?)<\s*\/\s*sup\s*>/gi, (_m, s) => mapChars(s, SUP_MAP));
+    const lines = pre.split("\n").map(cleanText);
     const inline = s => esc(s).replace(
       /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*(.+?)\*\*|(https?:\/\/[^\s<]+)/g,
       (_m, t, u, b, raw) => t ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>`
@@ -785,7 +943,7 @@
       ${dayItems.length ? `<div class="review-items">
         <div class="review-paper-head">当日收录条目 <span class="muted">${dayItems.length} 条 · 点击标题查看同事件多来源整合</span></div>
         <ol class="review-item-list">${dayItems.map(i => `<li>
-          <a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}">${esc(i.title)}</a>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}">${txt(i.title)}</a>
           <span class="meta"><span class="chip ${i.selected ? "blue" : ""}">${esc(i.source)}</span>
           <span class="chip">评分 ${Number(i.score || 0).toFixed(1)}</span>${i.selected ? '<span class="chip teal">精选</span>' : ""}
           <span>${esc(fmtDate(i.published_at))}</span></span>
@@ -806,7 +964,7 @@
   }
 
   const VIEW_TITLES = {
-    daily: "精选", review: "日报回顾", hot: "热点榜", cumulative: "累积热度", elements: "元素追踪",
+    daily: "精选", review: "日报回顾", hot: "热点榜", conference: "顶会专栏", cumulative: "累积热度", elements: "元素追踪",
     analysis: "数据分析", api: "开放接口", sources: "信源注册表", story: "多来源整合"
   };
 
@@ -819,6 +977,7 @@
     if (catTabs) catTabs.style.display = view === "daily" ? "" : "none";
     if (view === "review") renderReview();
     if (view === "hot") renderHot();
+    if (view === "conference") renderConference();
     if (view === "cumulative") renderCum();
     if (view === "elements") renderElements();
     if (view === "analysis") renderAnalysis();
@@ -858,6 +1017,12 @@
       $("#hot-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
       renderHot();
     });
+    $("#conference-tabs").addEventListener("click", e => {
+      const b = e.target.closest("[data-conf-group]"); if (!b) return;
+      state.confGroup = b.dataset.confGroup;
+      $("#conference-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      renderConference();
+    });
     $("#cum-tabs").innerHTML = Object.keys(CUM_LABELS).map(k =>
       `<button class="tab ${k === state.cumCategory ? "active" : ""}" data-cum="${k}">${CUM_LABELS[k]}</button>`).join("");
     $("#cum-tabs").addEventListener("click", e => {
@@ -883,6 +1048,7 @@
     });
     $("#story-back").onclick = () => switchView(state.prevView || "daily");
     document.addEventListener("click", e => {
+      const g = e.target.closest("[data-scoring-guide]"); if (g) { showScoringGuide(); return; }
       const d = e.target.closest("[data-detail]"); if (d) showDetail(d.dataset.detail);
       const s = e.target.closest("[data-story]");
       if (s && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
@@ -915,9 +1081,13 @@
     if (ownerUnlocked || (ownerParam && ownerHash(ownerParam) === OWNER_HASH)) unlockOwner();
     else if (ownerParam === "1") openOwnerModal();
 
-    renderHero(); renderDaily(); renderReview(); renderHot(); renderCum(); renderElements(); renderAnalysis(); renderApi();
-    const startView = (location.hash || "").replace("#", "");
-    if (startView && $("#view-" + startView)) switchView(startView);
+    renderHero(); renderDaily(); renderReview(); renderHot(); renderConference(); renderCum(); renderElements(); renderAnalysis(); renderApi();
+    const startHash = (location.hash || "").replace(/^#/, "");
+    if (startHash.startsWith("story=")) {
+      state.storyKey = decodeURIComponent(startHash.slice(6));
+      state.prevView = "conference";
+      switchView("story");
+    } else if (startHash && $("#view-" + startHash)) switchView(startHash);
   }
   init();
 })();

@@ -19,7 +19,8 @@
 
 ## 2. 收录与归并（Normalize & Cluster）
 
-- `src/normalize/entities.py` 从标题与摘要中抽取：17 种稀土元素、16 类材料体系、8 类机理、5 类政策、14 家机构，并识别 DOI；
+- `src/normalize/entities.py` 从标题与摘要中抽取：17 种稀土元素、16 类材料体系、8 类机理、5 类政策、14 家机构、国内外 16 个化学/材料/稀土顶会（`config/conferences.yaml`），并识别 DOI；
+- `src/normalize/text.py` 在入库前把 Crossref/RSS 题录的 `<sub>`/`<sup>` 与 LaTeX 上下标转为 Unicode 字符并折叠异常换行，避免分子式标题在页面被拆行；前端使用同等口径兼容历史数据；
 - 事件主键 `event_key` 由 `DOI + 元素/材料/政策实体 + 标题词袋` 组合生成，使中英文不同来源对同一事件的报道归并为一个事件簇；
 - SQLite 按 `sha1(source_id|link|title)` 去重，DOI 可后补。
 
@@ -48,6 +49,7 @@ Heat = Σ(来源权重 × 类别权重 × 区域权重 × e^(-ln2·Δt/半衰期
        × (1 + 跨语种扩散加成) × (1 + 0.15 × (独立信源数 - 1))
 ```
 
-- 实时榜要求 ≥2 个独立信源；周/月榜同口径滚动；累积榜逐日记录近 7 天元素/材料/机理/机构/政策/价格标的排名；
+- 实时榜要求 ≥2 个独立信源；周/月榜同口径滚动；累积榜逐日记录近 7 天元素/材料/机理/机构/政策/价格标的与「顶会」维度排名；
+- 国内外顶会专栏（`config/conferences.yaml`）以会议别名识别命中条目，自动汇入热点榜与会议热点分享，可一键复制含整合详情链接与原文链接的分享文案；`CMR_CONFERENCE_FEED_URLS` / `CMR_CN_CONFERENCE_FEED_URLS` 可接入官方公告授权桥；
 - `src/render/daily.py` 产出 `daily-YYYY-MM-DD.md`、`daily-latest.md`、`items.json`、`hot.json`、`cumulative.json` 与前端数据包 `bundle.js`；
 - 同一份数据通过只读 HTTP API v1、MCP Server、静态站对外开放。

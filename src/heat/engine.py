@@ -80,6 +80,7 @@ def cumulative_ranking(items: list[Item], cfg: dict | None = None) -> dict[str, 
         "element": "elements", "material": "materials", "mechanism": "mechanisms",
         "institution": "institutions", "policy": "policies",
         "company": "institutions", "price_target": "elements",
+        "conference": "conferences",
     }
     result: dict[str, list[dict]] = {}
     for category, field in mapping.items():
