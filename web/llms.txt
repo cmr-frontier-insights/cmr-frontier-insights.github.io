@@ -2,8 +2,8 @@
 
 > 化学·材料·稀土前沿动态：顶刊、预印本、监管指标与价格行情，按机制与证据打分精选，每日成刊。
 
-- 站点：https://carolluo1224.github.io/cmr-frontier-insights/
-- 仓库：https://github.com/CarolLuo1224/cmr-frontier-insights
+- 站点：https://cmr-frontier-insights.github.io/
+- 仓库：https://github.com/cmr-frontier-insights/cmr-frontier-insights.github.io
 - 数据包：data/bundle.js（同源 JSON，供静态站与脚本读取）
 - 日报：data/daily-latest.md
 - 本地 API：`python -m src serve --port 8765` 提供 /api/v1/items、/api/v1/hot-topics、/api/v1/dailies/latest、/llms.txt

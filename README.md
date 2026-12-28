@@ -1,5 +1,7 @@
 # CMR Frontier Insights
 
+在线站点：https://cmr-frontier-insights.github.io/ · 仓库：https://github.com/cmr-frontier-insights/cmr-frontier-insights.github.io
+
 化学 · 材料 · 稀土前沿动态系统。对标 [CBA Frontier Insights](https://www.cba-usa.news/) 的四段流水线（**采集 → 收录与归并 → 精选评分 → 成刊与榜单**），并开放**静态站、REST API、MCP Server 与 RSS 桥**。
 
 **零外部依赖，Python 3.10+ 直接运行。**
