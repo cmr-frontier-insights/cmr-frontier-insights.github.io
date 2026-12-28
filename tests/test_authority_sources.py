@@ -179,6 +179,18 @@ class AuthoritySourcesTest(unittest.TestCase):
         out = cluster_events([annotate(i) for i in (a, b, c, d)])
         self.assertEqual(len({i.event_key for i in out}), 4)
 
+    def test_frontend_chronological_daily_review(self):
+        js = (ROOT / "web" / "app.js").read_text(encoding="utf-8")
+        html = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+        css = (ROOT / "web" / "style.css").read_text(encoding="utf-8")
+        self.assertIn('data-view="review"', html)
+        self.assertIn('id="view-review"', html)
+        self.assertIn("review: \"日报回顾\"", js)
+        for token in ("function renderReview", "function renderMd", "data-review-date",
+                      "data-review-step", "data-review-order", "data-review-latest"):
+            self.assertIn(token, js)
+        self.assertIn(".review-layout", css)
+
 
 if __name__ == "__main__":
     unittest.main()

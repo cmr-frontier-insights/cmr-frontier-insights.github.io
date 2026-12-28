@@ -29,7 +29,8 @@
     llm_single: "LLM 单次（已标待核查）", llm_fallback_heuristic: "LLM 不可用 · 降级"
   };
   const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element",
-                  element: "", q: "", storyKey: "", storyTitle: "", prevView: "daily" };
+                  element: "", q: "", storyKey: "", storyTitle: "", prevView: "daily",
+                  reviewOrder: "asc", reviewDate: "" };
 
   const $ = s => document.querySelector(s);
   const esc = v => String(v == null ? "" : v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -171,11 +172,13 @@
     const reports = D.reports || (D.date ? { [D.date]: D.daily || "" } : {});
     const repDates = Object.keys(reports).sort().reverse();
     const initialRep = repDates.includes(D.date) ? D.date : (repDates[0] || "");
-    html += `<details class="report-box"><summary>日报归档 · 共 ${repDates.length} 期（点击展开并切换日期）</summary>
+    html += `<details class="report-box"><summary>日报归档 · 共 ${repDates.length} 期（点击展开并切换日期）
+      <button class="link-btn" data-review-open style="margin-left:10px">打开完整日报回顾 →</button></summary>
       <div class="report-switch">${repDates.map(d => `<button class="link-btn${d === initialRep ? " active" : ""}" data-report-date="${esc(d)}">${esc(d)}</button>`).join("")}</div>
       <div class="markdown" id="report-md">${esc(reports[initialRep] || "")}</div></details>`;
     box.innerHTML = html;
     box.onclick = e => {
+      if (e.target.closest("[data-review-open]")) { e.preventDefault(); switchView("review"); return; }
       const pick = e.target.closest("[data-report-date]");
       if (pick) {
         const d = pick.dataset.reportDate;
@@ -692,8 +695,117 @@
     $("#modal").hidden = false;
   }
 
+  /* ---------- 日报回顾：按时间顺序翻阅历史成刊与当日条目 ---------- */
+  function renderMd(md) {
+    const lines = String(md || "").replace(/\r\n/g, "\n").split("\n");
+    const inline = s => esc(s).replace(
+      /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*(.+?)\*\*|(https?:\/\/[^\s<]+)/g,
+      (_m, t, u, b, raw) => t ? `<a href="${u}" target="_blank" rel="noopener">${t}</a>`
+        : b ? `<strong>${b}</strong>`
+        : `<a href="${raw}" target="_blank" rel="noopener">${raw}</a>`);
+    const out = [];
+    let listTag = "";
+    const closeList = () => { if (listTag) { out.push(`</${listTag}>`); listTag = ""; } };
+    for (const raw of lines) {
+      const line = raw.trim();
+      const h = line.match(/^(#{1,4})\s+(.+)$/);
+      const bq = line.match(/^>\s?(.*)$/);
+      const ul = line.match(/^[-*]\s+(.+)$/);
+      const ol = line.match(/^\d+[.)]\s+(.+)$/);
+      if (!line) { closeList(); continue; }
+      if (h) {
+        closeList();
+        const lv = Math.min(h[1].length + 1, 5);
+        out.push(`<h${lv}>${inline(h[2])}</h${lv}>`);
+        continue;
+      }
+      if (bq) { closeList(); out.push(`<blockquote>${inline(bq[1])}</blockquote>`); continue; }
+      if (ul || ol) {
+        const tag = ul ? "ul" : "ol";
+        if (listTag !== tag) { closeList(); out.push(`<${tag}>`); listTag = tag; }
+        out.push(`<li>${inline((ul || ol)[1])}</li>`);
+        continue;
+      }
+      closeList();
+      out.push(line.startsWith("原文：") ? `<p class="md-origin">${inline(line)}</p>` : `<p>${inline(line)}</p>`);
+    }
+    closeList();
+    return out.join("");
+  }
+
+  function reviewDates() {
+    const set = new Set(Object.keys(D.reports || {}));
+    if (D.date) set.add(D.date);
+    for (const i of ITEMS) {
+      const d = (i.published_at || "").slice(0, 10);
+      if (/^20\d\d-\d\d-\d\d$/.test(d)) set.add(d);
+    }
+    return [...set].sort();
+  }
+
+  function renderReview() {
+    const box = $("#review-body");
+    if (!box) return;
+    const reports = D.reports || (D.date ? { [D.date]: D.daily || "" } : {});
+    const all = reviewDates();
+    const ordered = state.reviewOrder === "desc" ? [...all].reverse() : all;
+    if (!state.reviewDate || !all.includes(state.reviewDate))
+      state.reviewDate = all.includes(D.date) ? D.date : (ordered[0] || "");
+    const date = state.reviewDate;
+    const idx = ordered.indexOf(date);
+    const prev = idx > 0 ? ordered[idx - 1] : "";
+    const next = idx >= 0 && idx < ordered.length - 1 ? ordered[idx + 1] : "";
+    const dayItems = ITEMS.filter(i => (i.published_at || "").slice(0, 10) === date)
+      .sort((a, b) => (b.selected ? 1 : 0) - (a.selected ? 1 : 0) || (b.score || 0) - (a.score || 0));
+    const daySel = dayItems.filter(i => i.selected);
+    const md = reports[date] || "";
+    const wd = d => "日一二三四五六"[new Date(d + "T00:00:00").getDay()];
+    const dayCount = d => ITEMS.filter(i => (i.published_at || "").slice(0, 10) === d).length;
+    const rail = `<aside class="review-rail">
+      <div class="review-rail-head">时间轴 · ${all.length} 天 · ${Object.keys(reports).length} 期日报</div>
+      ${ordered.map(d => `<button class="review-day ${d === date ? "active" : ""}" data-review-date="${esc(d)}">
+        <span class="review-day-main">${esc(d)} <small>周${wd(d)}</small></span>
+        <span class="review-day-meta">${reports[d] ? '<i class="rdot"></i>已出刊' : "仅收录"} · ${dayCount(d)} 条</span>
+      </button>`).join("")}
+    </aside>`;
+    const main = `<article class="review-main">
+      <div class="review-nav">
+        <button class="link-btn" data-review-step="${esc(prev)}" ${prev ? "" : "disabled"}>← 上一期${prev ? " " + esc(prev) : ""}</button>
+        <div class="review-nav-title">${esc(fmtDay(date))} <small>周${wd(date)} · 精选 ${daySel.length} / 收录 ${dayItems.length}</small></div>
+        <div class="review-nav-right">
+          <button class="link-btn" data-review-latest>回到最新</button>
+          <button class="link-btn" data-review-step="${esc(next)}" ${next ? "" : "disabled"}>下一期${next ? " " + esc(next) : ""} →</button>
+        </div>
+      </div>
+      ${md ? `<div class="review-paper">
+        <div class="review-paper-head">当日成刊日报 <span class="muted">${esc(date)} · 完整回顾 · 原文链接可直接打开</span></div>
+        <div class="markdown md-rich">${renderMd(md)}</div>
+      </div>` : '<div class="card muted">该日期尚无成刊日报，以下为当日收录条目。</div>'}
+      ${dayItems.length ? `<div class="review-items">
+        <div class="review-paper-head">当日收录条目 <span class="muted">${dayItems.length} 条 · 点击标题查看同事件多来源整合</span></div>
+        <ol class="review-item-list">${dayItems.map(i => `<li>
+          <a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}">${esc(i.title)}</a>
+          <span class="meta"><span class="chip ${i.selected ? "blue" : ""}">${esc(i.source)}</span>
+          <span class="chip">评分 ${Number(i.score || 0).toFixed(1)}</span>${i.selected ? '<span class="chip teal">精选</span>' : ""}
+          <span>${esc(fmtDate(i.published_at))}</span></span>
+        </li>`).join("")}</ol>
+      </div>` : ""}
+    </article>`;
+    box.innerHTML = rail + main;
+    box.onclick = e => {
+      const pick = e.target.closest("[data-review-date]");
+      if (pick) { state.reviewDate = pick.dataset.reviewDate; renderReview(); return; }
+      const step = e.target.closest("[data-review-step]");
+      if (step && step.dataset.reviewStep) { state.reviewDate = step.dataset.reviewStep; renderReview(); return; }
+      if (e.target.closest("[data-review-latest]")) {
+        state.reviewDate = all.includes(D.date) ? D.date : (all[all.length - 1] || "");
+        renderReview();
+      }
+    };
+  }
+
   const VIEW_TITLES = {
-    daily: "精选", hot: "热点榜", cumulative: "累积热度", elements: "元素追踪",
+    daily: "精选", review: "日报回顾", hot: "热点榜", cumulative: "累积热度", elements: "元素追踪",
     analysis: "数据分析", api: "开放接口", sources: "信源注册表", story: "多来源整合"
   };
 
@@ -704,6 +816,7 @@
     $("#page-title").textContent = VIEW_TITLES[view] || "精选";
     const catTabs = $("#cat-tabs");
     if (catTabs) catTabs.style.display = view === "daily" ? "" : "none";
+    if (view === "review") renderReview();
     if (view === "hot") renderHot();
     if (view === "cumulative") renderCum();
     if (view === "elements") renderElements();
@@ -731,6 +844,12 @@
       state.category = b.dataset.cat;
       $("#cat-tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
       renderDaily();
+    });
+    $("#review-controls").addEventListener("click", e => {
+      const b = e.target.closest("[data-review-order]"); if (!b) return;
+      state.reviewOrder = b.dataset.reviewOrder;
+      $("#review-controls").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      renderReview();
     });
     $("#hot-tabs").addEventListener("click", e => {
       const b = e.target.closest("[data-board]"); if (!b) return;
@@ -795,7 +914,7 @@
     if (ownerUnlocked || (ownerParam && ownerHash(ownerParam) === OWNER_HASH)) unlockOwner();
     else if (ownerParam === "1") openOwnerModal();
 
-    renderHero(); renderDaily(); renderHot(); renderCum(); renderElements(); renderAnalysis(); renderApi();
+    renderHero(); renderDaily(); renderReview(); renderHot(); renderCum(); renderElements(); renderAnalysis(); renderApi();
     const startView = (location.hash || "").replace("#", "");
     if (startView && $("#view-" + startView)) switchView(startView);
   }

@@ -198,6 +198,62 @@ kbd { font: inherit; font-size: 10px; color: var(--muted); border: 1px solid var
 .report-switch .link-btn.active { font-weight: 700; color: var(--accent); }
 .markdown { white-space: pre-wrap; font-size: 11.5px; line-height: 1.6; color: var(--muted); margin-top: 10px; max-height: 420px; overflow: auto; }
 
+/* ---------- 日报回顾（时间轴 + 成刊正文） ---------- */
+.review-layout { display: grid; grid-template-columns: 188px minmax(0, 1fr); gap: 14px; align-items: start; }
+.review-rail {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 10px; position: sticky; top: 72px; max-height: calc(100vh - 96px); overflow: auto;
+}
+.review-rail-head { font-size: 11.5px; font-weight: 700; color: var(--muted); padding: 2px 4px 9px; border-bottom: 1px solid var(--border); margin-bottom: 6px; }
+.review-day {
+  display: flex; flex-direction: column; gap: 2px; width: 100%; text-align: left; cursor: pointer;
+  border: 0; background: transparent; color: var(--text); font: inherit; padding: 7px 8px; border-radius: 7px;
+  border-left: 2px solid transparent;
+}
+.review-day:hover { background: var(--surface-2); }
+.review-day.active { background: var(--accent-soft); color: var(--accent); border-left-color: var(--accent); }
+.review-day-main { font-size: 12.5px; font-weight: 700; }
+.review-day-main small { font-weight: 400; color: var(--muted); }
+.review-day-meta { font-size: 10.5px; color: var(--muted); display: flex; align-items: center; gap: 4px; }
+.rdot { width: 5px; height: 5px; border-radius: 50%; background: var(--teal); display: inline-block; }
+.review-main { min-width: 0; }
+.review-nav {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 10px 14px; margin-bottom: 10px; box-shadow: var(--shadow);
+}
+.review-nav-title { font-size: 14px; font-weight: 700; }
+.review-nav-title small { font-weight: 400; color: var(--muted); font-size: 11.5px; margin-left: 6px; }
+.review-nav-right { display: flex; gap: 12px; }
+.link-btn:disabled { opacity: .4; cursor: not-allowed; }
+.review-paper, .review-items {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px 18px; margin-bottom: 10px; box-shadow: var(--shadow);
+}
+.review-paper-head {
+  font-size: 12.5px; font-weight: 700; padding-bottom: 9px; margin-bottom: 10px;
+  border-bottom: 1px solid var(--border); display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
+}
+.review-paper-head .muted { font-weight: 400; }
+.md-rich { white-space: normal; font-size: 12.5px; line-height: 1.75; color: var(--text); margin: 0; max-height: none; overflow: visible; }
+.md-rich h2 { font-size: 17px; margin: 16px 0 8px; }
+.md-rich h3 { font-size: 13.5px; margin: 14px 0 5px; padding-left: 8px; border-left: 2px solid var(--accent); }
+.md-rich h4, .md-rich h5 { font-size: 12px; margin: 10px 0 4px; color: var(--muted); }
+.md-rich p { margin: 5px 0; }
+.md-rich blockquote { margin: 6px 0; padding: 6px 10px; border-left: 3px solid var(--teal); background: var(--surface-2); border-radius: 0 6px 6px 0; }
+.md-rich ul, .md-rich ol { margin: 6px 0; padding-left: 20px; }
+.md-rich li { margin: 3px 0; }
+.md-rich a { word-break: break-all; }
+.md-rich .md-origin { font-size: 11.5px; color: var(--muted); }
+.review-item-list { margin: 0; padding-left: 20px; }
+.review-item-list li { margin: 7px 0; line-height: 1.5; }
+.review-item-list .meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 3px; font-size: 11px; color: var(--muted); }
+@media (max-width: 860px) {
+  .review-layout { grid-template-columns: 1fr; }
+  .review-rail { position: static; max-height: 180px; }
+  .review-day { padding: 5px 8px; }
+}
+
 /* 排行条（热点榜 / 累积榜共用） */
 .rank-list { display: flex; flex-direction: column; gap: 7px; }
 .bar-row {
