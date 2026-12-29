@@ -163,7 +163,7 @@ def _llm_call(system: str, user: str, temperature: float,
         return None
     if _LLM_BUDGET > 0:
         _LLM_BUDGET -= 1
-    use_model = model or os.getenv("CMR_LLM_MODEL", "gpt-4o-mini")
+    use_model = model or os.getenv("CMR_LLM_MODEL") or "gpt-4o-mini"
     timeout = int(os.getenv("CMR_LLM_TIMEOUT", "60"))
     body = json.dumps({
         "model": use_model, "temperature": temperature,
@@ -198,8 +198,8 @@ def llm_diagnose() -> dict[str, Any]:
         "url_set": bool(url),
         "url_endpoint": f"{u.scheme}://{u.netloc}{u.path}" if url else "",
         "key_set": bool(key),
-        "model": os.getenv("CMR_LLM_MODEL", "gpt-4o-mini"),
-        "second_model": os.getenv("CMR_LLM_SECOND_MODEL", "") or os.getenv("CMR_LLM_MODEL", "gpt-4o-mini"),
+        "model": os.getenv("CMR_LLM_MODEL") or "gpt-4o-mini",
+        "second_model": os.getenv("CMR_LLM_SECOND_MODEL") or os.getenv("CMR_LLM_MODEL") or "gpt-4o-mini",
         "timeout": int(os.getenv("CMR_LLM_TIMEOUT", "60")),
     }
     if not llm_enabled():
@@ -299,7 +299,7 @@ def score_item(item: Item, force: bool = False) -> Item:
     details: dict[str, Any] = {"method": "heuristic", "dimensions": base["dimensions"]}
     if llm_enabled() and not llm_circuit_open():
         payload = _payload(item)
-        model_a = os.getenv("CMR_LLM_MODEL", "gpt-4o-mini")
+        model_a = os.getenv("CMR_LLM_MODEL") or "gpt-4o-mini"
         model_b = os.getenv("CMR_LLM_SECOND_MODEL") or model_a
         raw_a = _llm_call(PROMPT, payload + "\n请以严谨审稿人视角打分。", 0.1, model_a)
         raw_b = _llm_call(PROMPT, payload + "\n请以产业分析员视角打分。", 0.4, model_b)

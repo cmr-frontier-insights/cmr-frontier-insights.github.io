@@ -135,6 +135,16 @@ class TestLLMResilience(unittest.TestCase):
         self.assertEqual(b.score_details["method"], "llm_fallback_heuristic")
         self.assertEqual(len(_Handler.calls), 2)
 
+    def test_empty_model_env_falls_back_to_default(self):
+        os.environ["CMR_LLM_MODEL"] = ""
+        os.environ["CMR_LLM_SECOND_MODEL"] = ""
+        out = score_item(self._item(0))
+        self.assertIn(out.score_details["method"], ("llm_dual", "llm_dual_arbitrated"))
+        self.assertEqual({c["model"] for c in _Handler.calls}, {"gpt-4o-mini"})
+        diag = llm_diagnose()
+        self.assertTrue(diag["ok"])
+        self.assertEqual(diag["model"], "gpt-4o-mini")
+
     def test_llm_diagnose(self):
         res = llm_diagnose()
         self.assertTrue(res["ok"])

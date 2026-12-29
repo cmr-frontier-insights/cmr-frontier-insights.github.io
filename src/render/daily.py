@@ -146,8 +146,8 @@ def scoring_status(items: list[Item]) -> dict:
         "llm_fallback": methods.get("llm_fallback_heuristic", 0),
         "prefilter_rejected": methods.get("prefilter_rejected", 0),
         "methods": dict(methods),
-        "models": [os.getenv("CMR_LLM_MODEL", "gpt-4o-mini"),
-                   os.getenv("CMR_LLM_SECOND_MODEL", "") or os.getenv("CMR_LLM_MODEL", "gpt-4o-mini")],
+        "models": [os.getenv("CMR_LLM_MODEL") or "gpt-4o-mini",
+                   os.getenv("CMR_LLM_SECOND_MODEL") or os.getenv("CMR_LLM_MODEL") or "gpt-4o-mini"],
     }
 
 
