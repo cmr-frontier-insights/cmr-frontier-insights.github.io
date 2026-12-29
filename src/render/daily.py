@@ -8,6 +8,7 @@ from pathlib import Path
 from ..heat.engine import build_leaderboards, cumulative_ranking
 from ..models import Item
 from ..util import UTC
+from .briefs import build_briefs, render_briefs_md
 
 SECTIONS = [
     ("论文与预印本", lambda i: i.category in ("paper", "preprint")),
@@ -60,11 +61,8 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         lines += [f"## {label}", ""]
         for idx, it in enumerate(group, 1):
             lines.append(_fmt_item(it, idx))
-    rest = [i for i in items if not i.selected and i.relevance >= 40]
-    if rest:
-        lines += ["## 其余动态一览", ""]
-        for it in rest[:40]:
-            lines.append(f"- {it.title} · {it.source} · {it.link}")
+    briefs = build_briefs(items, date.isoformat())
+    lines += [render_briefs_md(briefs), ""]
 
     lines += ["## 实时热点榜", ""]
     for idx, ev in enumerate(boards["realtime"], 1):
@@ -84,6 +82,22 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         for p in sorted(out.glob("daily-20??-??-??.md"))
     }
     reports[date.isoformat()] = text
+    briefs_by_date = {}
+    today_s = date.isoformat()
+    rest_days = sorted({str(i.published_at or "")[:10] for i in items
+                        if not i.selected and i.relevance >= 40
+                        and len(str(i.published_at or "")[:10]) == 10
+                        and str(i.published_at or "")[:10] <= today_s})
+    def _payload(p: dict) -> dict:
+        return {"date": p["date"], "briefs": p["briefs"],
+                "groups": [{"name": g["name"], "count": g["count"],
+                            "entries": g["entries"][:20]} for g in p["groups"]],
+                "total": p["total"]}
+
+    for d in rest_days[-14:]:
+        briefs_by_date[d] = _payload(build_briefs(items, d))
+    briefs_recent = {f"{n}d": _payload(build_briefs(items, today_s, backfill_days=n))
+                     for n in (3, 7)}
     bundle = {
         "generatedAt": dt.datetime.now(UTC).isoformat(),
         "date": date.isoformat(),
@@ -95,6 +109,8 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         "cumulative": cumulative,
         "daily": text,
         "reports": reports,
+        "briefs": briefs_by_date,
+        "briefs_recent": briefs_recent,
         "conferences": _conference_summary(),
     }
     js = "window.CMR_DATA = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
@@ -102,8 +118,10 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
                    + json.dumps(sources, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (out / "bundle.js").write_text(js, encoding="utf-8")
     (out / "registry.js").write_text(registry_js, encoding="utf-8")
-    web_data = Path(__file__).resolve().parents[2] / "web" / "data"
-    if web_data.parent.exists() and out.resolve() != web_data.resolve():
+    root = Path(__file__).resolve().parents[2]
+    web_data = root / "web" / "data"
+    # 仅正式数据目录同步到前端，避免测试/临时目录覆盖线上数据包
+    if web_data.parent.exists() and out.resolve() == (root / "data").resolve() and out.resolve() != web_data.resolve():
         web_data.mkdir(parents=True, exist_ok=True)
         (web_data / "bundle.js").write_text(js, encoding="utf-8")
         (web_data / "registry.js").write_text(registry_js, encoding="utf-8")

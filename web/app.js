@@ -31,7 +31,7 @@
   };
   const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element",
                   element: "", q: "", storyKey: "", storyTitle: "", prevView: "daily",
-                  reviewOrder: "desc", reviewDate: "",
+                  reviewOrder: "desc", reviewDate: "", briefDate: "",
                   confGroup: "all", confFocus: "" };
 
   const $ = s => document.querySelector(s);
@@ -864,8 +864,24 @@
     const out = [];
     let listTag = "";
     const closeList = () => { if (listTag) { out.push(`</${listTag}>`); listTag = ""; } };
-    for (const raw of lines) {
-      const line = raw.trim();
+    const cellsOf = line => line.replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.trim());
+    for (let li = 0; li < lines.length; li++) {
+      const line = lines[li].trim();
+      // Markdown 表格：表头 + 分隔行 + 数据行
+      if (line.startsWith("|") && /^\|[\s:|-]+\|$/.test((lines[li + 1] || "").trim())) {
+        closeList();
+        const head = cellsOf(line);
+        const rows = [];
+        li += 2;
+        while (li < lines.length && lines[li].trim().startsWith("|")) {
+          rows.push(cellsOf(lines[li].trim()));
+          li++;
+        }
+        li--;
+        out.push(`<table class="guide-table"><thead><tr>${head.map(c => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>`
+          + rows.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join("")}</tr>`).join("") + "</tbody></table>");
+        continue;
+      }
       const h = line.match(/^(#{1,4})\s+(.+)$/);
       const bq = line.match(/^>\s?(.*)$/);
       const ul = line.match(/^[-*]\s+(.+)$/);
@@ -963,8 +979,73 @@
     };
   }
 
+  /* ---------- 快讯与其余动态一览：参照日报分类速览模板 ---------- */
+  function renderBriefs() {
+    const box = $("#briefs-body"), tabs = $("#briefs-tabs");
+    if (!box) return;
+    const index = D.briefs || {}, recent = D.briefs_recent || {};
+    const dates = Object.keys(index).sort().reverse();
+    const rkeys = Object.keys(recent).sort((a, b) => parseInt(a) - parseInt(b));
+    const keys = [...rkeys, ...dates];
+    if (!keys.length) { box.innerHTML = '<div class="card muted">暂无可展示的动态条目</div>'; if (tabs) tabs.innerHTML = ""; return; }
+    if (!state.briefDate || !(recent[state.briefDate] || index[state.briefDate]))
+      state.briefDate = recent["3d"] ? "3d" : (dates.includes(D.date) ? D.date : dates[0]);
+    const p = recent[state.briefDate] || index[state.briefDate];
+    const scope = recent[state.briefDate]
+      ? `近 ${state.briefDate.slice(0, -1)} 日 · 截至 ${p.date || ""}`
+      : state.briefDate;
+    if (tabs) {
+      tabs.innerHTML = keys.map(k => `<button class="tab${k === state.briefDate ? " active" : ""}" data-brief-date="${esc(k)}" title="${k.endsWith("d") ? "近 " + k.slice(0, -1) + " 日" : esc(k)}">${k.endsWith("d") ? "近" + k.slice(0, -1) + "日" : esc(k.slice(5))}</button>`).join("");
+      tabs.onclick = e => {
+        const b = e.target.closest("[data-brief-date]");
+        if (b) { state.briefDate = b.dataset.briefDate; renderBriefs(); }
+      };
+    }
+    let html = `<div class="briefs-paper">
+      <div class="review-paper-head">${esc(scope)} <span class="muted">快讯 ${p.briefs.length} 条 · 其余动态 ${p.total} 条 · 按类别成一表、一行一件事</span></div>
+      <section class="briefs-sec">
+        <h3 class="briefs-num">07 <span>快讯</span></h3>
+        <ul class="briefs-quick">${p.briefs.map((e, idx) => `<li>
+          <span class="briefs-idx">${String(idx + 1).padStart(2, "0")}</span>
+          <a href="${esc(e.link)}" target="_blank" rel="noopener" data-brief-story="${esc(e.event_key)}" data-brief-link="${esc(e.link)}">${txt(e.event)}</a>
+          <span class="briefs-tag">${esc(e.source)}</span>
+        </li>`).join("") || '<li class="muted">暂无快讯</li>'}</ul>
+      </section>
+      <section class="briefs-sec">
+        <h3 class="briefs-num">08 <span>其余动态一览</span></h3>
+        <p class="muted">没有入选今日日报、但有具体事件的 ${p.total} 条动态，按类别成一表，一行一件事，一类一表。</p>
+        ${p.groups.map(g => `<div class="briefs-group">
+          <div class="briefs-group-head">${esc(g.name)} <small>${g.count} 件</small></div>
+          <div class="table-wrap"><table class="brief-table"><thead><tr><th>主体</th><th>动作/状态</th><th>事件</th><th>来源</th></tr></thead><tbody>
+          ${g.entries.map(e => `<tr data-brief-link="${esc(e.link)}" data-brief-story="${esc(e.event_key)}" data-brief-event="${esc(e.event)}">
+            <td class="bt-subject">${txt(e.subject)}</td>
+            <td class="bt-action">${esc(e.action)}</td>
+            <td class="bt-event"><a href="${esc(e.link)}" target="_blank" rel="noopener" data-brief-story="${esc(e.event_key)}" data-brief-event="${esc(e.event)}">${txt(e.event)}</a></td>
+            <td class="bt-source">${esc(e.source)}${e.date ? '<small>' + esc(e.date.slice(5)) + '</small>' : ""}</td>
+          </tr>`).join("")}
+          </tbody></table></div>
+        </div>`).join("")}
+      </section>
+    </div>`;
+    box.innerHTML = html;
+    box.onclick = e => {
+      const story = e.target.closest("[data-brief-story]");
+      if (story && (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) {
+        e.preventDefault();
+        showStoryByKey(story.dataset.briefStory, story.dataset.briefEvent || story.textContent.trim());
+        return;
+      }
+      const row = e.target.closest("tr[data-brief-link]");
+      if (row && !e.target.closest("a")) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) {
+          if (row.dataset.briefStory) showStoryByKey(row.dataset.briefStory, row.dataset.briefEvent || "");
+        } else window.open(row.dataset.briefLink, "_blank", "noopener");
+      }
+    };
+  }
+
   const VIEW_TITLES = {
-    daily: "精选", review: "日报回顾", hot: "热点榜", conference: "顶会专栏", cumulative: "累积热度", elements: "元素追踪",
+    daily: "精选", review: "日报回顾", briefs: "快讯与其余动态", hot: "热点榜", conference: "顶会专栏", cumulative: "累积热度", elements: "元素追踪",
     analysis: "数据分析", api: "开放接口", sources: "信源注册表", story: "多来源整合"
   };
 
@@ -976,6 +1057,7 @@
     const catTabs = $("#cat-tabs");
     if (catTabs) catTabs.style.display = view === "daily" ? "" : "none";
     if (view === "review") renderReview();
+    if (view === "briefs") renderBriefs();
     if (view === "hot") renderHot();
     if (view === "conference") renderConference();
     if (view === "cumulative") renderCum();
@@ -1081,7 +1163,7 @@
     if (ownerUnlocked || (ownerParam && ownerHash(ownerParam) === OWNER_HASH)) unlockOwner();
     else if (ownerParam === "1") openOwnerModal();
 
-    renderHero(); renderDaily(); renderReview(); renderHot(); renderConference(); renderCum(); renderElements(); renderAnalysis(); renderApi();
+    renderHero(); renderDaily(); renderReview(); renderBriefs(); renderHot(); renderConference(); renderCum(); renderElements(); renderAnalysis(); renderApi();
     const startHash = (location.hash || "").replace(/^#/, "");
     if (startHash.startsWith("story=")) {
       state.storyKey = decodeURIComponent(startHash.slice(6));

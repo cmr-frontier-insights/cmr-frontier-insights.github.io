@@ -452,3 +452,34 @@ pre { background: var(--surface-2); border-radius: 7px; padding: 9px 11px; overf
   .bar-row { grid-template-columns: 96px 1fr 112px; }
   .bar-more { display: none; }
 }
+
+/* ---------- 快讯与其余动态一览 ---------- */
+.briefs-paper { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px 24px; box-shadow: var(--shadow); }
+.briefs-paper .review-paper-head { margin: -4px 0 14px; }
+.briefs-sec { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--border); }
+.briefs-num { margin: 0 0 10px; font-size: 24px; font-weight: 800; letter-spacing: .5px; color: var(--accent); display: flex; align-items: baseline; gap: 10px; }
+.briefs-num span { font-size: 16px; color: var(--text); font-weight: 700; letter-spacing: 0; }
+.briefs-quick { list-style: none; padding: 0; margin: 0; }
+.briefs-quick li { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px dashed var(--border); font-size: 12.5px; }
+.briefs-quick li:last-child { border-bottom: 0; }
+.briefs-idx { color: var(--accent); font-weight: 800; font-size: 11px; flex: none; }
+.briefs-quick li a { flex: 1; color: var(--text); }
+.briefs-quick li a:hover { color: var(--accent); }
+.briefs-tag { color: var(--muted); font-size: 11px; flex: none; }
+.briefs-group { margin-top: 16px; }
+.briefs-group-head { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.briefs-group-head small { font-weight: 500; color: var(--muted); margin-left: 6px; }
+.brief-table { font-size: 12px; table-layout: fixed; }
+.brief-table th { padding: 6px 8px; color: var(--muted); font-weight: 600; background: var(--surface-2); border-top: 1px solid var(--border); }
+.brief-table td { padding: 7px 8px; border-top: 1px solid var(--border); vertical-align: top; line-height: 1.45; }
+.brief-table tbody tr { cursor: pointer; }
+.brief-table tbody tr:hover { background: var(--accent-soft); }
+.brief-table .bt-subject { width: 18%; font-weight: 700; color: var(--text); overflow-wrap: anywhere; }
+.brief-table .bt-action { width: 14%; color: var(--accent); font-weight: 600; white-space: nowrap; }
+.brief-table .bt-event { overflow-wrap: anywhere; }
+.brief-table .bt-event a { color: var(--text); }
+.brief-table tbody tr:hover .bt-event a { color: var(--accent); text-decoration: none; }
+.brief-table .bt-source { width: 18%; color: var(--muted); text-align: right; font-size: 11px; overflow-wrap: anywhere; }
+.brief-table .bt-source small { display: block; opacity: .8; }
+.md-rich table { width: 100%; table-layout: fixed; }
+.md-rich table td { overflow-wrap: anywhere; }

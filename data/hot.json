@@ -1,9 +1,61 @@
 {
   "realtime": [
     {
+      "event_key": "item:64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+      "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+      "heat": 2.07,
+      "source_count": 2,
+      "sources": [
+        "中国新闻网（官媒）",
+        "科技日报（官媒）"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-29T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "相变与结构演化"
+        ],
+        "policies": [],
+        "institutions": [
+          "中国新闻网"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        },
+        {
+          "id": "64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 1.76,
+      "heat": 1.49,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -74,7 +126,7 @@
     {
       "event_key": "item:c082038674c46f74fee7cf25ebc7dd1d474ba527",
       "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
-      "heat": 1.21,
+      "heat": 1.03,
       "source_count": 2,
       "sources": [
         "中国新闻网（官媒）",
@@ -124,7 +176,7 @@
     {
       "event_key": "doi:10.1002/anie.6230443",
       "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-      "heat": 0.9,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -176,7 +228,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m1112044600",
       "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
-      "heat": 0.9,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -224,7 +276,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24612",
       "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -272,7 +324,7 @@
     {
       "event_key": "doi:10.1002/anie.7408532",
       "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -320,7 +372,7 @@
     {
       "event_key": "doi:10.1002/anie.2561054",
       "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -372,7 +424,7 @@
     {
       "event_key": "doi:10.1002/anie.3614045",
       "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -405,7 +457,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1,
+          "score": 61.0,
           "lang": "en"
         },
         {
@@ -415,7 +467,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1,
+          "score": 61.0,
           "lang": "en"
         }
       ]
@@ -423,7 +475,7 @@
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 0.26,
+      "heat": 0.22,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -476,7 +528,7 @@
     {
       "event_key": "item:3df85ef026af0ea24b71fb14bac53d9f80985d97",
       "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 0.18,
+      "heat": 0.15,
       "source_count": 2,
       "sources": [
         "新华网（官媒）",
@@ -510,7 +562,7 @@
           "source_id": "xinhua",
           "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.3,
+          "score": 46.4,
           "lang": "zh"
         },
         {
@@ -538,7 +590,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.06,
+      "heat": 0.05,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -571,7 +623,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.1,
+          "score": 64.0,
           "lang": "en"
         },
         {
@@ -581,7 +633,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.1,
+          "score": 64.0,
           "lang": "en"
         }
       ]
@@ -589,7 +641,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.06,
+      "heat": 0.05,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -641,9 +693,61 @@
   ],
   "weekly": [
     {
+      "event_key": "item:64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+      "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+      "heat": 2.07,
+      "source_count": 2,
+      "sources": [
+        "中国新闻网（官媒）",
+        "科技日报（官媒）"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-29T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "相变与结构演化"
+        ],
+        "policies": [],
+        "institutions": [
+          "中国新闻网"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        },
+        {
+          "id": "64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 1.76,
+      "heat": 1.49,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -714,7 +818,7 @@
     {
       "event_key": "item:c082038674c46f74fee7cf25ebc7dd1d474ba527",
       "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
-      "heat": 1.21,
+      "heat": 1.03,
       "source_count": 2,
       "sources": [
         "中国新闻网（官媒）",
@@ -764,7 +868,7 @@
     {
       "event_key": "doi:10.1002/anie.6230443",
       "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-      "heat": 0.9,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -816,7 +920,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m1112044600",
       "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
-      "heat": 0.9,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -864,7 +968,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24612",
       "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -912,7 +1016,7 @@
     {
       "event_key": "doi:10.1002/anie.7408532",
       "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -960,7 +1064,7 @@
     {
       "event_key": "doi:10.1002/anie.2561054",
       "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1012,7 +1116,7 @@
     {
       "event_key": "doi:10.1002/anie.3614045",
       "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1045,7 +1149,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1,
+          "score": 61.0,
           "lang": "en"
         },
         {
@@ -1055,7 +1159,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1,
+          "score": 61.0,
           "lang": "en"
         }
       ]
@@ -1063,7 +1167,7 @@
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 0.26,
+      "heat": 0.22,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -1116,7 +1220,7 @@
     {
       "event_key": "item:3df85ef026af0ea24b71fb14bac53d9f80985d97",
       "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 0.18,
+      "heat": 0.15,
       "source_count": 2,
       "sources": [
         "新华网（官媒）",
@@ -1150,7 +1254,7 @@
           "source_id": "xinhua",
           "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.3,
+          "score": 46.4,
           "lang": "zh"
         },
         {
@@ -1178,7 +1282,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.06,
+      "heat": 0.05,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1211,7 +1315,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.1,
+          "score": 64.0,
           "lang": "en"
         },
         {
@@ -1221,7 +1325,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.1,
+          "score": 64.0,
           "lang": "en"
         }
       ]
@@ -1229,7 +1333,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.06,
+      "heat": 0.05,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1281,9 +1385,61 @@
   ],
   "monthly": [
     {
+      "event_key": "item:64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+      "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+      "heat": 2.07,
+      "source_count": 2,
+      "sources": [
+        "中国新闻网（官媒）",
+        "科技日报（官媒）"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-29T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "相变与结构演化"
+        ],
+        "policies": [],
+        "institutions": [
+          "中国新闻网"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        },
+        {
+          "id": "64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 1.76,
+      "heat": 1.49,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -1354,7 +1510,7 @@
     {
       "event_key": "item:c082038674c46f74fee7cf25ebc7dd1d474ba527",
       "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
-      "heat": 1.21,
+      "heat": 1.03,
       "source_count": 2,
       "sources": [
         "中国新闻网（官媒）",
@@ -1404,7 +1560,7 @@
     {
       "event_key": "doi:10.1002/anie.6230443",
       "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-      "heat": 0.9,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1456,7 +1612,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m1112044600",
       "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
-      "heat": 0.9,
+      "heat": 0.77,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1504,7 +1660,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24612",
       "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1552,7 +1708,7 @@
     {
       "event_key": "doi:10.1002/anie.7408532",
       "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1600,7 +1756,7 @@
     {
       "event_key": "doi:10.1002/anie.2561054",
       "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1652,7 +1808,7 @@
     {
       "event_key": "doi:10.1002/anie.3614045",
       "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
-      "heat": 0.45,
+      "heat": 0.38,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1685,7 +1841,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1,
+          "score": 61.0,
           "lang": "en"
         },
         {
@@ -1695,7 +1851,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1,
+          "score": 61.0,
           "lang": "en"
         }
       ]
@@ -1703,7 +1859,7 @@
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 0.26,
+      "heat": 0.22,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -1756,7 +1912,7 @@
     {
       "event_key": "item:3df85ef026af0ea24b71fb14bac53d9f80985d97",
       "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 0.18,
+      "heat": 0.15,
       "source_count": 2,
       "sources": [
         "新华网（官媒）",
@@ -1790,7 +1946,7 @@
           "source_id": "xinhua",
           "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.3,
+          "score": 46.4,
           "lang": "zh"
         },
         {
@@ -1818,7 +1974,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.06,
+      "heat": 0.05,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1851,7 +2007,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.1,
+          "score": 64.0,
           "lang": "en"
         },
         {
@@ -1861,7 +2017,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.1,
+          "score": 64.0,
           "lang": "en"
         }
       ]
@@ -1869,7 +2025,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.06,
+      "heat": 0.05,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",

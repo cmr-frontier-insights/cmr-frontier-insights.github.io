@@ -20,6 +20,7 @@
       <nav class="nav" id="nav" aria-label="主导航">
         <button class="nav-btn active" data-view="daily" title="精选"><span class="nav-ico">▤</span><span class="nav-txt">精选</span></button>
         <button class="nav-btn" data-view="review" title="日报回顾"><span class="nav-ico">◷</span><span class="nav-txt">日报</span></button>
+        <button class="nav-btn" data-view="briefs" title="快讯与其余动态一览"><span class="nav-ico">≡</span><span class="nav-txt">快讯</span></button>
         <button class="nav-btn" data-view="hot" title="热点榜"><span class="nav-ico">♨</span><span class="nav-txt">热点</span></button>
         <button class="nav-btn" data-view="conference" title="国内外顶会专栏"><span class="nav-ico">◆</span><span class="nav-txt">顶会</span></button>
         <button class="nav-btn" data-view="cumulative" title="累积热度"><span class="nav-ico">▥</span><span class="nav-txt">累积</span></button>
@@ -73,6 +74,17 @@
             </div>
           </div>
           <div id="review-body" class="review-layout"></div>
+        </section>
+
+        <section id="view-briefs" class="view">
+          <div class="section-head">
+            <div>
+              <h2>快讯与其余动态一览</h2>
+              <p class="muted">未入选今日精选、但有具体事件的动态 · 按类别成一表、一行一件事 · 点击行直达原文（Ctrl+点击看多来源整合）</p>
+            </div>
+            <div class="tabs" id="briefs-tabs"></div>
+          </div>
+          <div id="briefs-body"></div>
         </section>
 
         <section id="view-hot" class="view">

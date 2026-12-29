@@ -1004,7 +1004,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -1143,6 +1143,135 @@
     }
   },
   {
+    "id": "4a6695a0051e7277edeba8c9f43beb4015da6c4b",
+    "title": "Chip designer Alkaidsemi doubles on Hong Kong debut as Kunlun New Energy reverses gains",
+    "summary": "Hong Kong investors showed a strong appetite for semiconductor-related stocks on Tuesday as two mainland Chinese companies made their trading debuts, with shares of chip designer Alkaidsemi doubling from their offering price. Alkaidsemi, a fabless semiconductor designer, opened at HK52.80, up 100 per cent from its offering price of HK26.40. Meanwhile, lithium-ion battery electrolyte supplier Kunlun New Energy opened 1.8 per cent higher and briefly climbed to HK9.50 before reversing course and...",
+    "link": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains",
+    "source": "南华早报 (South China Morning Post)",
+    "source_id": "scmp",
+    "region": "domestic",
+    "lang": "en",
+    "category": "news",
+    "published_at": "2026-12-29T02:29:20+00:00",
+    "discovered_at": "2026-12-29T04:02:15.724045+00:00",
+    "weight": 1.2,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 64.0,
+    "score": 41.8,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:4a6695a0051e7277edeba8c9f43beb4015da6c4b",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "69f5e3b667de179c9440b1ad3fed922d7eae14a2",
+    "title": "Semiconductor boom fuels smuggling as silver seizures jump sevenfold in Hong Kong",
+    "summary": "Hong Kong has seized more than seven times as much suspected smuggled silver in the first nine months of this year as in all of 2025, with booming industrial demand from the semiconductor sector helping to fuel the illicit trade, the South China Morning Post has learned. Customs and Excise Department data showed that silver seizures from January to September this year totalled 875kg, valued at HK20 million (US2.6 million), up about 13-fold in value from 120kg worth HK1.5 million in all of...",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379582/hong-kong-silver-seizures-jump-sevenfold-chip-demand-fuels-smuggling",
+    "source": "南华早报 (South China Morning Post)",
+    "source_id": "scmp",
+    "region": "domestic",
+    "lang": "en",
+    "category": "news",
+    "published_at": "2026-12-29T02:00:16+00:00",
+    "discovered_at": "2026-12-29T04:01:54.441472+00:00",
+    "weight": 1.2,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 46.0,
+    "score": 41.8,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:69f5e3b667de179c9440b1ad3fed922d7eae14a2",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "31d29a317794933a1489ee5b0ac4b4aa750734d4",
+    "title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+    "summary": "As 2026 nears its end, China’s semiconductor industry can look back on a year spent pivoting from survival to aggressive scaling, and from home-grown artificial intelligence accelerators to breakthroughs in memory and foundational manufacturing tools. Despite tightened Washington export controls, the country’s chipmakers leaned on state capital, mounted blockbuster stock listings and took advantage of surging domestic AI demand to localise critical links in the supply chain. Here’s a look at...",
+    "link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+    "source": "南华早报 (South China Morning Post)",
+    "source_id": "scmp",
+    "region": "domestic",
+    "lang": "en",
+    "category": "news",
+    "published_at": "2026-12-29T02:00:08+00:00",
+    "discovered_at": "2026-12-29T04:01:54.441531+00:00",
+    "weight": 1.2,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 64.0,
+    "score": 41.8,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:31d29a317794933a1489ee5b0ac4b4aa750734d4",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
     "id": "57b887b7a8a3d306d7f034529d3d4a0e21d964ce",
     "title": "十堰市张湾区光储氢一体化项目场平及试桩工程完...",
     "summary": "科学网发布：十堰市张湾区光储氢一体化项目场平及试桩工程完...（详见原文）",
@@ -1225,6 +1354,233 @@
     }
   },
   {
+    "id": "64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+    "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+    "summary": "中国新闻网（官媒）发布：“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖（详见原文）",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
+    "source": "中国新闻网（官媒）",
+    "source_id": "chinanews",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:03:17.530816+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "相变与结构演化"
+      ],
+      "policies": [],
+      "institutions": [
+        "中国新闻网"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 47.0,
+    "score": 46.4,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 45.0,
+        "mechanism": 47.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "2e719584233e2eee7236aa0c6cb92078bd8e2dd8",
+    "title": "今天(29日)上午，全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。目前，企业已完成现场材料递交。 此次集采涉及阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗、曲...",
+    "summary": "中国新闻网（官媒）发布：今天(29日)上午，全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。目前，企业已完成现场材料递交。 此次集采涉及阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗、曲...（详见原文）",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756429.shtml",
+    "source": "中国新闻网（官媒）",
+    "source_id": "chinanews",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:03:14.872648+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国新闻网"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 34.0,
+    "score": 43.0,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:2e719584233e2eee7236aa0c6cb92078bd8e2dd8",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "f92a5014f6bf1c3ca202b7dc14c5814e8ad0c408",
+    "title": "今天(29日)上午，全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。目前，企业已完成现场材料递交。 此次集采涉及阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗...",
+    "summary": "中国新闻网（官媒）发布：今天(29日)上午，全国药品联盟集中带量采购(单克隆抗体)报价信息公开大会在安徽合肥举办。目前，企业已完成现场材料递交。 此次集采涉及阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗...（详见原文）",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756437.shtml",
+    "source": "中国新闻网（官媒）",
+    "source_id": "chinanews",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:03:14.872594+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国新闻网"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 34.0,
+    "score": 43.0,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:2e719584233e2eee7236aa0c6cb92078bd8e2dd8",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "922d48c642047a827600f851bea9ebef5da0a842",
+    "title": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌 29日，A股三大指数高开，随后探底回升，集体收涨。截至午...",
+    "summary": "中国新闻网（官媒）发布：A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌 29日，A股三大指数高开，随后探底回升，集体收涨。截至午...（详见原文）",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+    "source": "中国新闻网（官媒）",
+    "source_id": "chinanews",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:03:14.872404+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国新闻网"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 46.0,
+    "score": 43.0,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:922d48c642047a827600f851bea9ebef5da0a842",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "c85c55ffffa512bb4b46496b60bd7d5206a91679",
+    "title": "A股开盘：三大指数集体高开，超2300只个股飘红；半导体、通信设备上涨，互联网、房地产下跌 29日，A股三大指数集体高开。Wind数据显示，上证指数高开0.02%，深证成指高开0.15%，创业板指高...",
+    "summary": "中国新闻网（官媒）发布：A股开盘：三大指数集体高开，超2300只个股飘红；半导体、通信设备上涨，互联网、房地产下跌 29日，A股三大指数集体高开。Wind数据显示，上证指数高开0.02%，深证成指高开0.15%，创业板指高...（详见原文）",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
+    "source": "中国新闻网（官媒）",
+    "source_id": "chinanews",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-29T00:00:00+00:00",
+    "discovered_at": "2026-12-29T01:42:05.549490+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国新闻网"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 40.0,
+    "score": 54.2,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "0.02%、0.15%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:c85c55ffffa512bb4b46496b60bd7d5206a91679",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 90.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
     "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
     "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
     "summary": "科技日报（官媒）发布：“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖（详见原文）",
@@ -1254,12 +1610,12 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 46.3,
+    "score": 46.4,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
     "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
-    "event_key": "item:6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
+    "event_key": "item:64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
     "score_details": {
       "method": "heuristic",
       "dimensions": {
@@ -2155,6 +2511,180 @@
     }
   },
   {
+    "id": "edeca30db154e1667ff6c527f513cd9af588be1c",
+    "title": "Pulsed Electrolysis‐Driven Dynamic Reconstruction of Mn–CoSe₂ Into CoOOH@Mn–CoSe₂ for Efficient H₂ O₂ Electrosynthesis",
+    "summary": "ABSTRACT The electrochemical two‑electron oxygen reduction (2e − ORR) represents a sustainable approach for H 2 O 2 synthesis. Pulsed ORR electroreduction has been shown to improve catalytic performance, yet the structural evolution of the catalyst under pulsed operation and its impact on the reaction pathway remain inadequately understood. Herein, we reveal that pulsed electrolysis drives a dynamic surface reconstruction of hollow Mn–CoSe 2 nanocubes, transforming them into a double‐shelled CoOOH@Mn–CoSe 2 hollow architecture. This reconstruction, sustained by periodic potential alternation, generates a CoOOH shell as the active phase for the 2e − ORR while simultaneously preventing irreversible structural collapse and maintaining a dynamic surface equilibrium. As a result, the reconstructed catalyst achieves a H 2 O 2 selectivity of &gt; 95%, a Faradaic efficiency of ∼99%, and substantially enhanced long‐term stability. This work establishes pulsed electrolysis as a practical strategy for in situ catalyst restructuring, with potential applicability to other electrocatalytic systems facing similar deactivation challenges.",
+    "link": "https://doi.org/10.1002/anie.3046108",
+    "source": "Angewandte Chemie International Edition",
+    "source_id": "angew_chemie",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:01:24.319424+00:00",
+    "weight": 1.3,
+    "doi": "10.1002/anie.3046108",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面",
+        "合成与制备"
+      ],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 54.0,
+    "score": 67.0,
+    "selected": true,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "95%、99%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1002/anie.3046108",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 69.0,
+        "novelty": 56.0,
+        "evidence": 95.0,
+        "mechanism": 59.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "951654a281af195ec12a0c77f2d76c1beb6a2c42",
+    "title": "Oxidative Electrosynthesis of Formamide Using Molecular Nickel Phthalocyanine Catalysts",
+    "summary": "ABSTRACT Electrochemical C–N coupling from small‐molecule sources, such as MeOH and NH 3 , is a rapidly growing area focused on developing sustainable routes to societally useful organonitrogen chemicals. Current investigations have primarily concentrated on reductive pathways, while oxidative pathways remain significantly less explored and understood. Further, the complexity of active sites in commonly investigated heterogeneous systems limits the understanding of the underlying mechanistic foundation eventually needed to rationally design improved systems. To address this issue, we have developed a molecular model system for the oxidative electrosynthesis of formamide. In particular, we investigated nickel phthalocyanine complexes (NiPcR) with tuned functional groups (R = H, F, NH 2 , OBu), as well as nickel naphthalocyanine complexes (NiNc). Systematic modification of the phthalocyanine ligand revealed that medium electron donation enhances the catalytic performance for formamide production. In situ investigations suggested a surface‐solution coupling between NH 3 and an aldehyde‐like CH x O intermediate the key coupling step. Moreover, altering the carbon or nitrogen reactants revealed a significant decrease in catalytic activity for alcohol oxidation with increasing substrate size and steric hindrance. Investigation of different N‐sources indicated that catalytic performance depends on the nucleophilicity and basicity of the N‐reactant, providing additional mechanistic insights into the C–N coupling step.",
+    "link": "https://doi.org/10.1002/anie.6805525",
+    "source": "Angewandte Chemie International Edition",
+    "source_id": "angew_chemie",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:01:24.319413+00:00",
+    "weight": 1.3,
+    "doi": "10.1002/anie.6805525",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 53.0,
+    "score": 57.6,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1002/anie.6805525",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 95.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "3f717bac4960ff4cd7a7ad1370af0689f6579801",
+    "title": "Highly Selective Pseudouridine Tandem Reaction Enabling Comprehensive Transcriptome‐Wide Profiling Across Multiple Species",
+    "summary": "ABSTRACT Pseudouridine ( Ψ ) is one of the most prevalent RNA modifications in diverse RNA families and across numerous species, yet its precise distribution and biological roles remain insufficiently understood. This knowledge gap largely stems from the previous lack of highly efficient detection methods, particularly the challenge of developing a selective reaction for Ψ . We report here a tandem labeling for pseudouridine, which utilizes a unique intramolecular transesterification reaction, allowing for highly selective and efficient Ψ detection under mild conditions. By detecting the incorporated base as a mutation upon reverse transcription, our method, PUM‐seq ( P seudo U ridine M utation‐based sequencing), maps Ψ sites across the transcriptome at single‐nucleotide resolution. PUM‐seq efficiently detected all known Ψ sites in human rRNA, tRNA, mRNA, and all other RNA families with high sensitivity. We have also applied PUM‐seq to transcriptomes from diverse species and tissues, uncovering a conserved and widespread landscape of pseudouridine modification across evolutionary lineages. This approach provides a robust and unbiased platform for future studies on Ψ modifications and their biological significance, particularly in systematically quantifying Ψ stoichiometry across multiple samples.",
+    "link": "https://doi.org/10.1002/anie.5145111",
+    "source": "Angewandte Chemie International Edition",
+    "source_id": "angew_chemie",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:01:24.319329+00:00",
+    "weight": 1.3,
+    "doi": "10.1002/anie.5145111",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1002/anie.5145111",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "80ed7735a17acd96947c590f23b548a76e21dee4",
+    "title": "Defect‐Engineered Covalent Functionalization of Liquid‐Phase‐Exfoliated FePS₃ for Molecularly Programmable Humidity Sensing",
+    "summary": "ABSTRACT Solution‐processed two‐dimensional (2D) materials are promising for scalable and flexible electronics, yet liquid‐phase exfoliation introduces defects that can compromise device performance. Metal phosphorus trichalcogenides emerged as intrinsically semiconducting 2D materials with attractive electrical and magnetic properties, although controlled defect engineering and molecular functionalization of exfoliated nanosheets remain largely unexplored. Here, we demonstrate a defect‐guided covalent functionalization strategy for liquid‐phase‐exfoliated FePS 3 nanosheets. LPE generates point defects assigned to sulfur vacancies, with a higher apparent density at nanosheet edges, providing reactive anchor sites for covalent grafting of hexa(ethylene glycol) dithiol (HEG) and 1,16‐hexadecanedithiol (HEX). Beyond passivating sulfur vacancies, the dithiols bridge adjacent nanosheets and impart distinct hydrophilic or hydrophobic surface character, enabling programmable interactions between FePS 3 films and water. Consequently, humidity sensing can be broadly tuned: HEG‐functionalized films exhibit a pronounced, reproducible response with normalized response and recovery times of 0.01 and 0.03 s %RH − 1 , whereas HEX‐functionalized films exhibit reduced sensitivity to humidity. First‐principles calculations reveal that thiol grafting passivates sulfur vacancies while modulating interfacial water adsorption, providing a molecular‐level explanation for the observed sensing behavior. These findings establish defect‐guided molecular functionalization as a versatile strategy for programming the physicochemical properties of MPCh 3 nanosheets and advancing their integration into solution‐processed electronic devices.",
+    "link": "https://doi.org/10.1002/anie.9388943",
+    "source": "Angewandte Chemie International Edition",
+    "source_id": "angew_chemie",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-28T00:00:00+00:00",
+    "discovered_at": "2026-12-29T04:01:24.319315+00:00",
+    "weight": 1.3,
+    "doi": "10.1002/anie.9388943",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "缺陷与掺杂",
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 54.0,
+    "score": 61.0,
+    "selected": true,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1002/anie.9388943",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 56.0,
+        "evidence": 95.0,
+        "mechanism": 59.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
     "id": "f0eddb845c7944b9bc57932af5b391306417b7b5",
     "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
     "summary": "ABSTRACT Metal‐organic frameworks (MOFs) are compelling anode materials for lithium‐ion batteries (LIBs), yet their rigid lattices often hinder ion transport and structural buffering during cycling. Herein, we incorporate alkylimidazole modulators (L n , n = 3, 4, 8, 11, 12, 17) into the zeolitic imidazolate framework‐8 (ZIF‐8) lattice to impose steric constraints on local Zn‐imidazolate coordination, generating programmable local disorder that endows the framework with improved Li + accessibility and structural adaptivity. Among this series, L 11 –30 adopts an optimal structural state marked by modestly elongated Zn─N bonds, diminished Zn─N coordination correlations, and amplified local coordination disorder, while short‐range imidazolate connectivity remains largely preserved. This finely balanced local coordination environment enables efficient strain buffering across successive lithiation and delithiation. Concurrently, the hierarchically mesoporous architecture of L 11 –30 opens kinetically occluded internal pore domains to Li + , expediting ion diffusion and permitting access to buried redox‐active sites. Collectively, these structural attributes enable gradual electrochemical activation upon cycling, rationalizing the evolution of reversible capacity. L 11 –30 delivers a reversible capacity of 410 mAh g −1 after 800 cycles at 0.2 A g −1 and maintains 387 mAh g −1 after 1500 cycles at 2 A g −1 . This work establishes programmed local disorder to convert rigid MOFs into resilient hosts for stable lithium storage.",
@@ -2435,7 +2965,7 @@
       "policy_numbers": []
     },
     "relevance": 67.0,
-    "score": 62.6,
+    "score": 62.5,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -3410,7 +3940,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -3493,7 +4023,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -3539,7 +4069,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -4034,7 +4564,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 55.6,
+    "score": 55.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -5271,7 +5801,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -6018,7 +6548,7 @@
       "policy_numbers": []
     },
     "relevance": 80.0,
-    "score": 58.4,
+    "score": 58.5,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -6473,7 +7003,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -6804,7 +7334,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -8498,7 +9028,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -8592,7 +9122,7 @@
       "policy_numbers": []
     },
     "relevance": 74.0,
-    "score": 69.4,
+    "score": 69.5,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -8994,7 +9524,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 58.8,
+    "score": 58.9,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -9399,7 +9929,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -9574,7 +10104,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 63.1,
+    "score": 63.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -9914,7 +10444,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 63.1,
+    "score": 63.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -10136,7 +10666,7 @@
       "policy_numbers": []
     },
     "relevance": 60.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -10277,7 +10807,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 64.4,
+    "score": 64.5,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -10415,7 +10945,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 69.1,
+    "score": 69.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -11662,7 +12192,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -11798,7 +12328,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -11974,7 +12504,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 46.3,
+    "score": 46.4,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
@@ -12156,7 +12686,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 66.1,
+    "score": 66.0,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -12321,7 +12851,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -13117,7 +13647,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -13860,7 +14390,7 @@
       "policy_numbers": []
     },
     "relevance": 79.0,
-    "score": 55.6,
+    "score": 55.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -13980,7 +14510,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -14110,7 +14640,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -14156,7 +14686,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -14202,7 +14732,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 64.1,
+    "score": 64.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -14641,7 +15171,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 67.1,
+    "score": 67.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -15035,7 +15565,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -15463,7 +15993,7 @@
       "policy_numbers": []
     },
     "relevance": 67.0,
-    "score": 63.1,
+    "score": 63.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -15634,7 +16164,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -15870,7 +16400,7 @@
       "policy_numbers": []
     },
     "relevance": 49.0,
-    "score": 63.1,
+    "score": 63.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -16946,7 +17476,7 @@
       "policy_numbers": []
     },
     "relevance": 61.0,
-    "score": 55.6,
+    "score": 55.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -16992,7 +17522,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -17328,7 +17858,7 @@
       "policy_numbers": []
     },
     "relevance": 80.0,
-    "score": 66.6,
+    "score": 66.5,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -18283,7 +18813,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -19359,7 +19889,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.6,
+    "score": 53.5,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -19938,7 +20468,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 64.1,
+    "score": 64.0,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -19984,7 +20514,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 64.1,
+    "score": 64.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -20110,7 +20640,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -22093,7 +22623,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -22139,7 +22669,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 64.1,
+    "score": 64.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -22606,7 +23136,7 @@
       "policy_numbers": []
     },
     "relevance": 73.0,
-    "score": 66.1,
+    "score": 66.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -22833,7 +23363,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 67.4,
+    "score": 67.5,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -23109,7 +23639,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.1,
+    "score": 61.0,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
