@@ -142,13 +142,11 @@ def build_briefs(items: list[Item], date: str | None = None, backfill_days: int 
     """构建某日的快讯 + 分类其余动态一览；backfill_days 可向前补齐指定天数。"""
     pool = [i for i in items if not i.selected and i.relevance >= 40]
     if date:
-        day = [i for i in pool if str(i.published_at or "")[:10] == date]
-        if backfill_days > 0 and len(day) < 8:
+        if backfill_days > 0:
             cutoff = (dt.date.fromisoformat(date) - dt.timedelta(days=backfill_days)).isoformat()
-            extra = [i for i in pool if cutoff <= str(i.published_at or "")[:10] < date]
-            pool = day + sorted(extra, key=lambda x: str(x.published_at or ""), reverse=True)
+            pool = [i for i in pool if cutoff <= str(i.published_at or "")[:10] <= date]
         else:
-            pool = day
+            pool = [i for i in pool if str(i.published_at or "")[:10] == date]
     pool = sorted(pool, key=lambda x: (str(x.published_at or ""), x.relevance or 0), reverse=True)
     entries = _dedup([brief_entry(i) for i in pool])
 

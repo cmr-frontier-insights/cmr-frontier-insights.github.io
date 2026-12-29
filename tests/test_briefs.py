@@ -53,6 +53,12 @@ class BriefsTest(unittest.TestCase):
         self.assertIn("| 主体 | 动作/状态 | 事件 | 来源 |", md)
         self.assertIn("一行一件事", md)
 
+    def test_backfill_window_always_includes_prior_days(self):
+        items = [make_item(f"动态 {n}", relevance=50, published_at="2026-12-28T08:00:00Z") for n in range(10)]
+        items += [make_item(f"前日动态 {n}", relevance=50, published_at="2026-12-27T08:00:00Z") for n in range(8)]
+        self.assertEqual(build_briefs(items, "2026-12-28")["total"], 10)
+        self.assertEqual(build_briefs(items, "2026-12-28", backfill_days=1)["total"], 18)
+
     def test_frontend_briefs_view(self):
         html = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
         js = (ROOT / "web" / "app.js").read_text(encoding="utf-8")
