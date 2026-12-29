@@ -1,9 +1,9 @@
 {
   "realtime": [
     {
-      "event_key": "item:cf56310035aced4b27ad002734a468b33f04e39a",
+      "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 1.82,
+      "heat": 1.76,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -14,7 +14,7 @@
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-27T00:33:57.129032+00:00",
+      "latest_at": "2026-12-28T02:52:18.771537+00:00",
       "entities": {
         "elements": [],
         "groups": [],
@@ -29,6 +29,16 @@
         "policy_numbers": []
       },
       "items": [
+        {
+          "id": "d2b591f7501a81d31669d66911ef234de083eae7",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1228/c1004-40858785.html",
+          "published_at": "2026-12-28T02:52:18.771537+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
         {
           "id": "cf56310035aced4b27ad002734a468b33f04e39a",
           "title": "锂电池储能柜铁路试运在渝开启",
@@ -62,31 +72,27 @@
       ]
     },
     {
-      "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
-      "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 0.88,
-      "source_count": 4,
+      "event_key": "item:c082038674c46f74fee7cf25ebc7dd1d474ba527",
+      "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+      "heat": 1.21,
+      "source_count": 2,
       "sources": [
-        "人民网（官媒）",
-        "新华网（官媒）",
-        "科学网",
+        "中国新闻网（官媒）",
         "科技日报（官媒）"
       ],
       "languages": [
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-25T08:27:23.418676+00:00",
+      "latest_at": "2026-12-28T00:00:00+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [
-          "合成与制备"
-        ],
+        "mechanisms": [],
         "policies": [],
         "institutions": [
-          "人民日报"
+          "科技日报"
         ],
         "conferences": [],
         "cas": [],
@@ -94,61 +100,330 @@
       },
       "items": [
         {
-          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
-          "published_at": "2026-12-25T08:27:23.418676+00:00",
-          "score": 46.4,
-          "lang": "zh"
-        },
-        {
-          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "新华网（官媒）",
-          "source_id": "xinhua",
-          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
-          "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.4,
-          "lang": "zh"
-        },
-        {
-          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
-          "published_at": "2026-12-25T01:28:52.713720+00:00",
-          "score": 0,
-          "lang": "zh"
-        },
-        {
-          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
-          "published_at": "2026-12-25T01:28:52.712250+00:00",
-          "score": 0,
-          "lang": "zh"
-        },
-        {
-          "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
-          "title": "我国研发出己二酸绿色合成新技术",
+          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
           "source": "科技日报（官媒）",
           "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635669.html",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 46.4,
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0,
           "lang": "zh"
+        },
+        {
+          "id": "f36230069e37dcaa87f336ac9105a99933d269d2",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6230443",
+      "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [
+          "中国科学院"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5,
+          "lang": "en"
+        },
+        {
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-2026-m1112044600",
+      "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "2b6848593d68f10a345dd3306c09c809b6b5b536",
+          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "71812a6ce421395f8833cc80ee50c6e06a2b3ed1",
+          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24612",
+      "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "76c0eb5d212200571cf048283bd2e2dab3428f70",
+          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24612",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "d68e684a97943451d21db923f1ed9f1cc2156f7d",
+          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed . 2026, e1888676 by Willem H. Koppenol",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24612",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.7408532",
+      "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "df5df48d9b31ba9f270a4b8957fb717cddbaa1ca",
+          "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.7408532",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "1288a034ee3eb4687d35df031b2fb121c8476527",
+          "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7408532",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.2561054",
+      "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "钙钛矿"
+        ],
+        "mechanisms": [
+          "界面与表面"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c8bfff59e89e3191fb5107de6dd09b73cd587f4b",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9,
+          "lang": "en"
+        },
+        {
+          "id": "3f1f1ebf60d19dd6b3204b5699af918c4688d91a",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3614045",
+      "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "催化机理",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "79d44a1172fc3e125afb0cb0462ff0e1b770684d",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        },
+        {
+          "id": "806cc1e25a29f1c64c791b71f73d5ccfb18ef53c",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
         }
       ]
     },
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 0.5,
+      "heat": 0.26,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -158,7 +433,7 @@
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-26T02:10:34.227566+00:00",
+      "latest_at": "2026-12-26T02:45:49.660479+00:00",
       "entities": {
         "elements": [],
         "groups": [],
@@ -182,7 +457,7 @@
           "source": "人民网（官媒）",
           "source_id": "people_daily",
           "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
-          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "published_at": "2026-12-26T02:45:49.660479+00:00",
           "score": 44.1,
           "lang": "zh"
         },
@@ -199,9 +474,71 @@
       ]
     },
     {
+      "event_key": "item:3df85ef026af0ea24b71fb14bac53d9f80985d97",
+      "title": "我国研发出己二酸绿色合成新技术",
+      "heat": 0.18,
+      "source_count": 2,
+      "sources": [
+        "新华网（官媒）",
+        "科学网"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-25T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [
+          "新华社"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 46.3,
+          "lang": "zh"
+        },
+        {
+          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-24T15:20:06.929893+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-24T15:20:06.929494+00:00",
+          "score": 0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.11,
+      "heat": 0.06,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -234,7 +571,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0,
+          "score": 64.1,
           "lang": "en"
         },
         {
@@ -244,7 +581,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0,
+          "score": 64.1,
           "lang": "en"
         }
       ]
@@ -252,7 +589,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.11,
+      "heat": 0.06,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -304,9 +641,9 @@
   ],
   "weekly": [
     {
-      "event_key": "item:cf56310035aced4b27ad002734a468b33f04e39a",
+      "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 1.82,
+      "heat": 1.76,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -317,7 +654,7 @@
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-27T00:33:57.129032+00:00",
+      "latest_at": "2026-12-28T02:52:18.771537+00:00",
       "entities": {
         "elements": [],
         "groups": [],
@@ -332,6 +669,16 @@
         "policy_numbers": []
       },
       "items": [
+        {
+          "id": "d2b591f7501a81d31669d66911ef234de083eae7",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1228/c1004-40858785.html",
+          "published_at": "2026-12-28T02:52:18.771537+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
         {
           "id": "cf56310035aced4b27ad002734a468b33f04e39a",
           "title": "锂电池储能柜铁路试运在渝开启",
@@ -365,31 +712,27 @@
       ]
     },
     {
-      "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
-      "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 0.88,
-      "source_count": 4,
+      "event_key": "item:c082038674c46f74fee7cf25ebc7dd1d474ba527",
+      "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+      "heat": 1.21,
+      "source_count": 2,
       "sources": [
-        "人民网（官媒）",
-        "新华网（官媒）",
-        "科学网",
+        "中国新闻网（官媒）",
         "科技日报（官媒）"
       ],
       "languages": [
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-25T08:27:23.418676+00:00",
+      "latest_at": "2026-12-28T00:00:00+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [
-          "合成与制备"
-        ],
+        "mechanisms": [],
         "policies": [],
         "institutions": [
-          "人民日报"
+          "科技日报"
         ],
         "conferences": [],
         "cas": [],
@@ -397,61 +740,330 @@
       },
       "items": [
         {
-          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
-          "published_at": "2026-12-25T08:27:23.418676+00:00",
-          "score": 46.4,
-          "lang": "zh"
-        },
-        {
-          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "新华网（官媒）",
-          "source_id": "xinhua",
-          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
-          "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.4,
-          "lang": "zh"
-        },
-        {
-          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
-          "published_at": "2026-12-25T01:28:52.713720+00:00",
-          "score": 0,
-          "lang": "zh"
-        },
-        {
-          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
-          "published_at": "2026-12-25T01:28:52.712250+00:00",
-          "score": 0,
-          "lang": "zh"
-        },
-        {
-          "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
-          "title": "我国研发出己二酸绿色合成新技术",
+          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
           "source": "科技日报（官媒）",
           "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635669.html",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 46.4,
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0,
           "lang": "zh"
+        },
+        {
+          "id": "f36230069e37dcaa87f336ac9105a99933d269d2",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6230443",
+      "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [
+          "中国科学院"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5,
+          "lang": "en"
+        },
+        {
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-2026-m1112044600",
+      "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "2b6848593d68f10a345dd3306c09c809b6b5b536",
+          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "71812a6ce421395f8833cc80ee50c6e06a2b3ed1",
+          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24612",
+      "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "76c0eb5d212200571cf048283bd2e2dab3428f70",
+          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24612",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "d68e684a97943451d21db923f1ed9f1cc2156f7d",
+          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed . 2026, e1888676 by Willem H. Koppenol",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24612",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.7408532",
+      "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "df5df48d9b31ba9f270a4b8957fb717cddbaa1ca",
+          "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.7408532",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "1288a034ee3eb4687d35df031b2fb121c8476527",
+          "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7408532",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.2561054",
+      "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "钙钛矿"
+        ],
+        "mechanisms": [
+          "界面与表面"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c8bfff59e89e3191fb5107de6dd09b73cd587f4b",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9,
+          "lang": "en"
+        },
+        {
+          "id": "3f1f1ebf60d19dd6b3204b5699af918c4688d91a",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3614045",
+      "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "催化机理",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "79d44a1172fc3e125afb0cb0462ff0e1b770684d",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        },
+        {
+          "id": "806cc1e25a29f1c64c791b71f73d5ccfb18ef53c",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
         }
       ]
     },
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 0.5,
+      "heat": 0.26,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -461,7 +1073,7 @@
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-26T02:10:34.227566+00:00",
+      "latest_at": "2026-12-26T02:45:49.660479+00:00",
       "entities": {
         "elements": [],
         "groups": [],
@@ -485,7 +1097,7 @@
           "source": "人民网（官媒）",
           "source_id": "people_daily",
           "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
-          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "published_at": "2026-12-26T02:45:49.660479+00:00",
           "score": 44.1,
           "lang": "zh"
         },
@@ -502,9 +1114,71 @@
       ]
     },
     {
+      "event_key": "item:3df85ef026af0ea24b71fb14bac53d9f80985d97",
+      "title": "我国研发出己二酸绿色合成新技术",
+      "heat": 0.18,
+      "source_count": 2,
+      "sources": [
+        "新华网（官媒）",
+        "科学网"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-25T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [
+          "新华社"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 46.3,
+          "lang": "zh"
+        },
+        {
+          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-24T15:20:06.929893+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-24T15:20:06.929494+00:00",
+          "score": 0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.11,
+      "heat": 0.06,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -537,7 +1211,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0,
+          "score": 64.1,
           "lang": "en"
         },
         {
@@ -547,7 +1221,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0,
+          "score": 64.1,
           "lang": "en"
         }
       ]
@@ -555,7 +1229,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.11,
+      "heat": 0.06,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -607,9 +1281,9 @@
   ],
   "monthly": [
     {
-      "event_key": "item:cf56310035aced4b27ad002734a468b33f04e39a",
+      "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 1.82,
+      "heat": 1.76,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -620,7 +1294,7 @@
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-27T00:33:57.129032+00:00",
+      "latest_at": "2026-12-28T02:52:18.771537+00:00",
       "entities": {
         "elements": [],
         "groups": [],
@@ -635,6 +1309,16 @@
         "policy_numbers": []
       },
       "items": [
+        {
+          "id": "d2b591f7501a81d31669d66911ef234de083eae7",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://finance.people.com.cn/n1/2026/1228/c1004-40858785.html",
+          "published_at": "2026-12-28T02:52:18.771537+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        },
         {
           "id": "cf56310035aced4b27ad002734a468b33f04e39a",
           "title": "锂电池储能柜铁路试运在渝开启",
@@ -668,31 +1352,27 @@
       ]
     },
     {
-      "event_key": "item:b031dd404b2cebd8090f63bec8797d53a7190fad",
-      "title": "我国研发出己二酸绿色合成新技术",
-      "heat": 0.88,
-      "source_count": 4,
+      "event_key": "item:c082038674c46f74fee7cf25ebc7dd1d474ba527",
+      "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+      "heat": 1.21,
+      "source_count": 2,
       "sources": [
-        "人民网（官媒）",
-        "新华网（官媒）",
-        "科学网",
+        "中国新闻网（官媒）",
         "科技日报（官媒）"
       ],
       "languages": [
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-25T08:27:23.418676+00:00",
+      "latest_at": "2026-12-28T00:00:00+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [
-          "合成与制备"
-        ],
+        "mechanisms": [],
         "policies": [],
         "institutions": [
-          "人民日报"
+          "科技日报"
         ],
         "conferences": [],
         "cas": [],
@@ -700,61 +1380,330 @@
       },
       "items": [
         {
-          "id": "b031dd404b2cebd8090f63bec8797d53a7190fad",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1225/c1004-40857544.html",
-          "published_at": "2026-12-25T08:27:23.418676+00:00",
-          "score": 46.4,
-          "lang": "zh"
-        },
-        {
-          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "新华网（官媒）",
-          "source_id": "xinhua",
-          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
-          "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.4,
-          "lang": "zh"
-        },
-        {
-          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
-          "published_at": "2026-12-25T01:28:52.713720+00:00",
-          "score": 0,
-          "lang": "zh"
-        },
-        {
-          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
-          "title": "我国研发出己二酸绿色合成新技术",
-          "source": "科学网",
-          "source_id": "sciencenet",
-          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
-          "published_at": "2026-12-25T01:28:52.712250+00:00",
-          "score": 0,
-          "lang": "zh"
-        },
-        {
-          "id": "ed8ac25f7ad60c6781099b7da809b1de8ad10404",
-          "title": "我国研发出己二酸绿色合成新技术",
+          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
           "source": "科技日报（官媒）",
           "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/24/content_635669.html",
-          "published_at": "2026-12-24T00:00:00+00:00",
-          "score": 46.4,
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0,
           "lang": "zh"
+        },
+        {
+          "id": "f36230069e37dcaa87f336ac9105a99933d269d2",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/sh/2026/12-28/10755952.shtml",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6230443",
+      "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [
+          "中国科学院"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5,
+          "lang": "en"
+        },
+        {
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-2026-m1112044600",
+      "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+      "heat": 0.9,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-27T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "2b6848593d68f10a345dd3306c09c809b6b5b536",
+          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "71812a6ce421395f8833cc80ee50c6e06a2b3ed1",
+          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24612",
+      "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "76c0eb5d212200571cf048283bd2e2dab3428f70",
+          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24612",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "d68e684a97943451d21db923f1ed9f1cc2156f7d",
+          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed . 2026, e1888676 by Willem H. Koppenol",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24612",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.7408532",
+      "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "df5df48d9b31ba9f270a4b8957fb717cddbaa1ca",
+          "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.7408532",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "1288a034ee3eb4687d35df031b2fb121c8476527",
+          "title": "Near Infrared Light Photoemulsion Polymerization of (Meth)Acrylic Monomers",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7408532",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.2561054",
+      "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "钙钛矿"
+        ],
+        "mechanisms": [
+          "界面与表面"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c8bfff59e89e3191fb5107de6dd09b73cd587f4b",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9,
+          "lang": "en"
+        },
+        {
+          "id": "3f1f1ebf60d19dd6b3204b5699af918c4688d91a",
+          "title": "Synergistic Buried‐Interface Reinforcement and Crystallization Modulation Enabled by 4‐(Aminomethyl)benzenesulfonamide Acetate for Perovskite Solar Cells and Modules",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2561054",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 70.9,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3614045",
+      "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+      "heat": 0.45,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-26T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "催化机理",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "79d44a1172fc3e125afb0cb0462ff0e1b770684d",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        },
+        {
+          "id": "806cc1e25a29f1c64c791b71f73d5ccfb18ef53c",
+          "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3614045",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
         }
       ]
     },
     {
       "event_key": "item:e2383d1d1ace30231350994003ea47d3016e27fb",
       "title": "商务部回应美拟签署2026年出口管制现代化法案:坚决反对 坚决反制",
-      "heat": 0.5,
+      "heat": 0.26,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -764,7 +1713,7 @@
         "zh"
       ],
       "selected": false,
-      "latest_at": "2026-12-26T02:10:34.227566+00:00",
+      "latest_at": "2026-12-26T02:45:49.660479+00:00",
       "entities": {
         "elements": [],
         "groups": [],
@@ -788,7 +1737,7 @@
           "source": "人民网（官媒）",
           "source_id": "people_daily",
           "link": "http://world.people.com.cn/n1/2026/1226/c1002-40858201.html",
-          "published_at": "2026-12-26T02:10:34.227566+00:00",
+          "published_at": "2026-12-26T02:45:49.660479+00:00",
           "score": 44.1,
           "lang": "zh"
         },
@@ -805,9 +1754,71 @@
       ]
     },
     {
+      "event_key": "item:3df85ef026af0ea24b71fb14bac53d9f80985d97",
+      "title": "我国研发出己二酸绿色合成新技术",
+      "heat": 0.18,
+      "source_count": 2,
+      "sources": [
+        "新华网（官媒）",
+        "科学网"
+      ],
+      "languages": [
+        "zh"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-25T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [
+          "新华社"
+        ],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "3df85ef026af0ea24b71fb14bac53d9f80985d97",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "新华网（官媒）",
+          "source_id": "xinhua",
+          "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "score": 46.3,
+          "lang": "zh"
+        },
+        {
+          "id": "1fbe21116ee8e7c7272a9b0bb67b9292e832efae",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-24T15:20:06.929893+00:00",
+          "score": 0,
+          "lang": "zh"
+        },
+        {
+          "id": "877af9f20e18fcadaea364323df4e076164bb57d",
+          "title": "我国研发出己二酸绿色合成新技术",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/576864.shtm",
+          "published_at": "2026-12-24T15:20:06.929494+00:00",
+          "score": 0,
+          "lang": "zh"
+        }
+      ]
+    },
+    {
       "event_key": "doi:10.1002/anie-26-24818",
       "title": "Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites",
-      "heat": 0.11,
+      "heat": 0.06,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -840,7 +1851,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0,
+          "score": 64.1,
           "lang": "en"
         },
         {
@@ -850,7 +1861,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24818",
           "published_at": "2026-12-23T00:00:00+00:00",
-          "score": 64.0,
+          "score": 64.1,
           "lang": "en"
         }
       ]
@@ -858,7 +1869,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26605",
       "title": "Chemoenzymatic Synthesis of a DSGb5 Glycosphingolipid–Protein Conjugate Reveals Synergistic Immunomodulatory Role of Ceramide in Glycan‐Directed Cancer Vaccine",
-      "heat": 0.11,
+      "heat": 0.06,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
