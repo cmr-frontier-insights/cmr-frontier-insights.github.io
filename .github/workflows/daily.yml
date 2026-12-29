@@ -19,6 +19,8 @@ jobs:
       CMR_LLM_KEY: ${{ secrets.CMR_LLM_KEY }}
       CMR_LLM_MODEL: ${{ secrets.CMR_LLM_MODEL }}
       CMR_LLM_SECOND_MODEL: ${{ secrets.CMR_LLM_SECOND_MODEL }}
+      CMR_LLM_TIMEOUT: ${{ secrets.CMR_LLM_TIMEOUT }}
+      CMR_LLM_MAX_ITEMS: ${{ secrets.CMR_LLM_MAX_ITEMS }}
       CMR_X_BEARER_TOKEN: ${{ secrets.CMR_X_BEARER_TOKEN }}
       CMR_YOUTUBE_API_KEY: ${{ secrets.CMR_YOUTUBE_API_KEY }}
       CMR_SOCIAL_RSS_URLS: ${{ secrets.CMR_SOCIAL_RSS_URLS }}
@@ -41,6 +43,8 @@ jobs:
           path: data/cmr.sqlite3
           key: cmr-db-${{ runner.os }}-${{ github.run_id }}
           restore-keys: cmr-db-${{ runner.os }}-
+      - name: Diagnose LLM scoring (non-blocking)
+        run: python -m src llm-check || true
       - name: Score and render daily report
         run: python -m src pipeline --hours 168
       - name: Commit daily report and accumulated database

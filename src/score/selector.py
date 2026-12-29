@@ -5,8 +5,10 @@ import json
 import logging
 import os
 import re
+import time
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 from ..models import Item
 from ..util import http_get, load_dotenv, load_yaml
@@ -101,6 +103,34 @@ def llm_enabled() -> bool:
     return bool(os.getenv("CMR_LLM_URL") and os.getenv("CMR_LLM_KEY"))
 
 
+# 已成功的模型评分方法：保留原评分，不再被启发式降级覆盖
+LLM_METHODS = ("llm_dual", "llm_dual_arbitrated", "llm_single")
+_LLM_BUDGET = -1      # <0 不限；>0 为本进程剩余 LLM 请求数
+_LLM_FAIL_STREAK = 0  # 连续失败计数，达到阈值后熔断本次运行
+
+
+def reset_llm_state(budget: int | None = None) -> None:
+    """每次批量评分开始前重置预算与熔断状态；budget 为允许的 LLM 请求次数。"""
+    global _LLM_BUDGET, _LLM_FAIL_STREAK
+    _LLM_BUDGET = -1 if budget is None else int(budget)
+    _LLM_FAIL_STREAK = 0
+
+
+def llm_fail_threshold() -> int:
+    try:
+        return max(1, int(os.getenv("CMR_LLM_FAIL_THRESHOLD", "3")))
+    except ValueError:
+        return 3
+
+
+def llm_circuit_open() -> bool:
+    return _LLM_FAIL_STREAK >= llm_fail_threshold()
+
+
+def llm_known_method(method: str) -> bool:
+    return method in LLM_METHODS
+
+
 def _extract_json(text: str) -> dict | None:
     text = text.strip()
     if text.startswith("```"):
@@ -121,10 +151,18 @@ def _extract_json(text: str) -> dict | None:
 
 def _llm_call(system: str, user: str, temperature: float,
               model: str | None = None) -> dict | None:
+    global _LLM_BUDGET, _LLM_FAIL_STREAK
     url = os.getenv("CMR_LLM_URL", "")
     key = os.getenv("CMR_LLM_KEY", "")
     if not url or not key:
         return None
+    if llm_circuit_open():
+        log.warning("LLM 连续失败 %d 次，本次运行已熔断降级", _LLM_FAIL_STREAK)
+        return None
+    if _LLM_BUDGET == 0:
+        return None
+    if _LLM_BUDGET > 0:
+        _LLM_BUDGET -= 1
     use_model = model or os.getenv("CMR_LLM_MODEL", "gpt-4o-mini")
     timeout = int(os.getenv("CMR_LLM_TIMEOUT", "60"))
     body = json.dumps({
@@ -137,10 +175,44 @@ def _llm_call(system: str, user: str, temperature: float,
         resp = http_get(url, data=body, timeout=timeout,
                         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         content = json.loads(resp.decode("utf-8"))["choices"][0]["message"]["content"]
-        return _extract_json(content)
+        parsed = _extract_json(content)
+        if parsed is None:
+            _LLM_FAIL_STREAK += 1
+            log.warning("LLM 输出无法解析为 JSON (%s)", use_model)
+            return None
+        _LLM_FAIL_STREAK = 0
+        return parsed
     except Exception as exc:
+        _LLM_FAIL_STREAK += 1
         log.warning("LLM 调用失败 (%s): %s", use_model, exc)
         return None
+
+
+def llm_diagnose() -> dict[str, Any]:
+    """诊断 LLM 配置与连通性；不返回密钥内容，仅返回可用性与耗时。"""
+    url = os.getenv("CMR_LLM_URL", "")
+    key = os.getenv("CMR_LLM_KEY", "")
+    u = urlparse(url)
+    info: dict[str, Any] = {
+        "enabled": llm_enabled(),
+        "url_set": bool(url),
+        "url_endpoint": f"{u.scheme}://{u.netloc}{u.path}" if url else "",
+        "key_set": bool(key),
+        "model": os.getenv("CMR_LLM_MODEL", "gpt-4o-mini"),
+        "second_model": os.getenv("CMR_LLM_SECOND_MODEL", "") or os.getenv("CMR_LLM_MODEL", "gpt-4o-mini"),
+        "timeout": int(os.getenv("CMR_LLM_TIMEOUT", "60")),
+    }
+    if not llm_enabled():
+        info.update({"ok": False, "error": "未配置 CMR_LLM_URL / CMR_LLM_KEY（当前全部为启发式降级评分）"})
+        return info
+    reset_llm_state()
+    t0 = time.time()
+    raw = _llm_call(PROMPT, "标题：LLM 连通性诊断\n摘要：请返回符合要求的 JSON 评分对象。", 0.0)
+    info["latency_ms"] = int((time.time() - t0) * 1000)
+    info["ok"] = raw is not None
+    if not info["ok"]:
+        info["error"] = "LLM 调用失败（网络/鉴权/模型名/超时/输出格式），本次运行将降级启发式"
+    return info
 
 
 def _normalize_score(raw: dict, fallback: dict[str, Any]) -> dict[str, Any]:
@@ -210,7 +282,11 @@ def _payload(item: Item) -> str:
     )
 
 
-def score_item(item: Item) -> Item:
+def score_item(item: Item, force: bool = False) -> Item:
+    # 已有成功的模型评分：默认保留，避免模型偶发不可用或重新部署时被启发式分数降级覆盖
+    prev_method = str((item.score_details or {}).get("method", ""))
+    if not force and llm_known_method(prev_method):
+        return item
     ok, reason = prefilter(item)
     if not ok:
         item.selected = False
@@ -221,7 +297,7 @@ def score_item(item: Item) -> Item:
     base = heuristic_score(item)
     primary = base
     details: dict[str, Any] = {"method": "heuristic", "dimensions": base["dimensions"]}
-    if llm_enabled():
+    if llm_enabled() and not llm_circuit_open():
         payload = _payload(item)
         model_a = os.getenv("CMR_LLM_MODEL", "gpt-4o-mini")
         model_b = os.getenv("CMR_LLM_SECOND_MODEL") or model_a

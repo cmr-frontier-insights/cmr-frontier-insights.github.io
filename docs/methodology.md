@@ -38,6 +38,8 @@
 
 **双次独立打分与仲裁**：配置 `CMR_LLM_URL` / `CMR_LLM_KEY` 后，以「严谨审稿人」与「产业分析员」两个视角分别独立打分（支持 `CMR_LLM_SECOND_MODEL` 指定不同模型）；总分按配置权重重算以防算术偏差；分差 > `arbitration_delta`（默认 15）时调用 `prompts/arbitration.md` 只复核分歧最大的两个维度，并强制标注 `needs_verification: true`。LLM 不可用时自动降级启发式评分，全链路不中断。评分审计信息存于 `score_details`。
 
+**容错与恢复**：① 已有成功模型评分（`llm_dual` / `llm_dual_arbitrated` / `llm_single`）的条目默认保留原分数，模型故障、未配置或重新部署都不会把它降级覆盖；② 连续调用失败达到 `CMR_LLM_FAIL_THRESHOLD`（默认 3）时本次运行熔断，避免坏配置拖慢整条流水线，失败条目记为 `llm_fallback_heuristic`；③ 每次批量评分有 `CMR_LLM_MAX_ITEMS`（默认 150 条）预算，模型恢复/配置好后后续运行自动把启发式与失败降级条目升级为模型评分；④ 日报与前端 bundle 的 `scoring` 字段记录 `llm_enabled / llm_scored / heuristic / llm_fallback` 状态，`python -m src llm-check` 可做连通性诊断。
+
 硬性规则：阴性结果与失败试验照常评价；无数据的扩产、签约、战略合作、营销稿总分不高于 45；政策文号、总量指标、出口管制清单、价格指数异动属事实性事件，按来源权威性评价。
 
 ## 4. 热度与成刊（Heat & Publish）

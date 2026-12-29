@@ -17,11 +17,21 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # 与每日出刊保持一致，避免部署重建时把已有模型评分降级为启发式
+      CMR_LLM_URL: ${{ secrets.CMR_LLM_URL }}
+      CMR_LLM_KEY: ${{ secrets.CMR_LLM_KEY }}
+      CMR_LLM_MODEL: ${{ secrets.CMR_LLM_MODEL }}
+      CMR_LLM_SECOND_MODEL: ${{ secrets.CMR_LLM_SECOND_MODEL }}
+      CMR_LLM_TIMEOUT: ${{ secrets.CMR_LLM_TIMEOUT }}
+      CMR_LLM_MAX_ITEMS: ${{ secrets.CMR_LLM_MAX_ITEMS }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Diagnose LLM scoring (non-blocking)
+        run: python -m src llm-check || true
       - name: Generate data bundle (live with offline fallback)
         run: python -m src pipeline --hours 168 || python -m src pipeline --offline
       - uses: actions/configure-pages@v5

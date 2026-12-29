@@ -627,6 +627,12 @@
     const scoreBuckets = [[0, 50, "<50"], [50, 60, "50–59"], [60, 70, "60–69"], [70, 80, "70–79"], [80, 999, "≥80"]]
       .map(([lo, hi, label]) => ({ key: label, n: ITEMS.filter(i => (i.score || 0) >= lo && (i.score || 0) < hi).length }));
     const kws = kwFreq(ITEMS);
+    const S = D.scoring || {};
+    const engineLine = S.llm_scored > 0
+      ? `<span class="chip teal">LLM 双评已生效</span> 模型 ${esc((S.models || []).join(" / "))} · 模型评分 ${S.llm_scored} 条${S.heuristic ? ` · 启发式待升级 ${S.heuristic} 条` : ""}${S.llm_fallback ? ` · 调用失败降级 ${S.llm_fallback} 条` : ""}`
+      : S.llm_enabled
+        ? `<span class="chip amber">已配置 LLM，但暂无模型评分</span> 当前 ${Number(S.heuristic || 0)} 条为启发式评分（可能调用失败或超出单次预算，可在运行日志执行 llm-check 诊断）`
+        : `<span class="chip amber">未配置 LLM · 当前全部为启发式降级评分</span> 在仓库 Secrets 配置 CMR_LLM_URL / CMR_LLM_KEY 后，下次出刊自动升级为模型评分（已有模型评分不会被降级覆盖）`;
     const entityCols = ["element", "material", "mechanism"].map(cat =>
       `<div class="ana-col"><div class="mini-title">${esc(CUM_LABELS[cat] || cat)} TOP 8</div>` +
       (hBars((CUM[cat] || []).slice(0, 8).map(r => ({ key: r.name, n: r.reports })), 0, "data-ana-cum") ||
@@ -653,7 +659,8 @@
     $("#analysis-body").innerHTML = `
       <div class="ana-card"><div class="ana-head"><h3>评分口径 · 分数是怎么来的</h3>
         <button class="link-btn" data-scoring-guide>查看五维评分与热度公式说明 →</button></div>
-        <p class="muted">精选分 = 实质份量 25% + 信息增量 20% + 证据强度 25% + 机制信息量 15% + 可迁移性 15%（≥58 且相关性 ≥45 入选）；热度榜另按多源扩散与时间衰减计算。</p></div>
+        <p class="muted">精选分 = 实质份量 25% + 信息增量 20% + 证据强度 25% + 机制信息量 15% + 可迁移性 15%（≥58 且相关性 ≥45 入选）；热度榜另按多源扩散与时间衰减计算。</p>
+        <div class="engine-line">${engineLine}</div></div>
       <div class="kpi-row">${kpis.map(([n, l]) => `<div class="stat-card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
       <div class="ana-card"><div class="ana-head"><h3>近 14 天收录与精选趋势</h3><span class="muted">浅色=收录 · 深色=精选 · 悬停查看当日</span></div>
         ${trendSvg(dc.tot, dc.sel, days)}</div>

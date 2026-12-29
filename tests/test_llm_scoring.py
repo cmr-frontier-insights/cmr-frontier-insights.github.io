@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from src.fixture import sample_items
-from src.score.selector import score_item
+from src.score.selector import reset_llm_state, score_item
 from src.store import Store
 
 DIMS_A = {"substance": 90, "novelty": 88, "evidence": 92, "mechanism": 85, "transferability": 80}
@@ -70,12 +70,14 @@ class TestLLMScoring(unittest.TestCase):
     def setUp(self):
         _Handler.calls.clear()
         _Handler.mode = "dual"
+        reset_llm_state()
         os.environ["CMR_LLM_URL"] = f"http://127.0.0.1:{self.port}/v1/chat/completions"
         os.environ["CMR_LLM_KEY"] = "test-key"
         os.environ["CMR_LLM_MODEL"] = "model-a"
         os.environ["CMR_LLM_SECOND_MODEL"] = "model-b"
 
     def tearDown(self):
+        reset_llm_state()
         for k in ("CMR_LLM_URL", "CMR_LLM_KEY", "CMR_LLM_MODEL", "CMR_LLM_SECOND_MODEL"):
             os.environ.pop(k, None)
 

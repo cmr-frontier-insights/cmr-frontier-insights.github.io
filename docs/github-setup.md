@@ -113,13 +113,21 @@ git config --global core.sshCommand "C:/Windows/System32/OpenSSH/ssh.exe"
 | Secret 名称 | 用途 | 是否必需 |
 |---|---|---|
 | `OPENALEX_API_KEY` / `OPENALEX_EMAIL` | 提升 OpenAlex 检索额度 | 否 |
-| `CMR_LLM_URL` / `CMR_LLM_KEY` / `CMR_LLM_MODEL` / `CMR_LLM_SECOND_MODEL` | 启用 LLM 双次独立打分与分歧仲裁 | 否（不填用启发式） |
+| `CMR_LLM_URL` / `CMR_LLM_KEY` / `CMR_LLM_MODEL` / `CMR_LLM_SECOND_MODEL` | 启用 LLM 双次独立打分与分歧仲裁（OpenAI 兼容 `/chat/completions` 地址与 Key） | 否（不填用启发式） |
+| `CMR_LLM_TIMEOUT` / `CMR_LLM_MAX_ITEMS` | 单次模型调用超时秒数（默认 60）；单次运行最多升级多少条为模型评分（默认 150，约 300 次请求） | 否 |
+| `CMR_LLM_FAIL_THRESHOLD` | 连续失败多少次后本次运行熔断降级（默认 3） | 否 |
 | `CMR_WECHAT_BRIDGE_URLS` / `CMR_WECHAT_BRIDGE_TOKEN` | 已授权微信公众号 RSS 桥 | 否 |
 | `CMR_X_BRIDGE_URLS` / `CMR_X_BRIDGE_TOKEN` | X 白名单 List 桥 | 否 |
 | `FEISHU_WEBHOOK` | 每日 Top5 热点推送到飞书群 | 否 |
 
 3. 启用静态站：仓库 **Settings** → **Pages** → **Build and deployment** → Source 选择 **GitHub Actions**。之后 `pages.yml` 会自动发布 `web/`。
 4. 手动触发一次：仓库 **Actions** 标签 → 选 **Daily report** 或 **Deploy static site to GitHub Pages** → **Run workflow**，可立刻验证配置是否正确。
+
+**模型评分核验与恢复**：
+- 运行日志里的 `Diagnose LLM scoring` 步骤会输出 `llm-check` 结果（`ok: true/false` 与失败原因，不含密钥）；也可本地执行 `python -m src llm-check`。
+- 站点「数据分析 → 评分口径」会显示评分引擎状态：`LLM 双评已生效` 或 `未配置 LLM · 当前为启发式降级评分`。
+- 模型恢复/配置完成后无需手工改库：后续出刊与部署会自动把启发式条目升级为模型评分（单次预算 `CMR_LLM_MAX_ITEMS` 条）；**已有成功的模型评分会保留，不会被模型故障或重新部署降级覆盖**。
+- 如需强制全部重评：`python -m src score --rescore`（受同一预算限制，可临时调大 `CMR_LLM_MAX_ITEMS`）。
 
 ## 常见报错速查
 

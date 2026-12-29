@@ -111,6 +111,7 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         "reports": reports,
         "briefs": briefs_by_date,
         "briefs_recent": briefs_recent,
+        "scoring": scoring_status(items),
         "conferences": _conference_summary(),
     }
     js = "window.CMR_DATA = " + json.dumps(bundle, ensure_ascii=False, separators=(",", ":")) + ";\n"
@@ -126,7 +127,28 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         (web_data / "bundle.js").write_text(js, encoding="utf-8")
         (web_data / "registry.js").write_text(registry_js, encoding="utf-8")
     return {"items": len(items), "selected": len(selected), "hot": len(boards["realtime"]),
+            "scoring": scoring_status(items),
             "report": str(out / f"daily-{date.isoformat()}.md")}
+
+
+def scoring_status(items: list[Item]) -> dict:
+    """评分引擎状态：LLM 是否生效、各评分方法分布、降级/待升级数量。"""
+    import os
+    from collections import Counter
+    from ..score.selector import LLM_METHODS, llm_enabled
+
+    methods = Counter(str((i.score_details or {}).get("method") or "unknown") for i in items)
+    llm_scored = sum(methods.get(m, 0) for m in LLM_METHODS)
+    return {
+        "llm_enabled": llm_enabled(),
+        "llm_scored": llm_scored,
+        "heuristic": methods.get("heuristic", 0),
+        "llm_fallback": methods.get("llm_fallback_heuristic", 0),
+        "prefilter_rejected": methods.get("prefilter_rejected", 0),
+        "methods": dict(methods),
+        "models": [os.getenv("CMR_LLM_MODEL", "gpt-4o-mini"),
+                   os.getenv("CMR_LLM_SECOND_MODEL", "") or os.getenv("CMR_LLM_MODEL", "gpt-4o-mini")],
+    }
 
 
 def _conference_summary() -> list[dict]:

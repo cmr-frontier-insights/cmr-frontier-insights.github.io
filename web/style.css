@@ -483,3 +483,6 @@ pre { background: var(--surface-2); border-radius: 7px; padding: 9px 11px; overf
 .brief-table .bt-source small { display: block; opacity: .8; }
 .md-rich table { width: 100%; table-layout: fixed; }
 .md-rich table td { overflow-wrap: anywhere; }
+
+/* ---------- 评分引擎状态 ---------- */
+.engine-line { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 7px; font-size: 12px; color: var(--muted); }
