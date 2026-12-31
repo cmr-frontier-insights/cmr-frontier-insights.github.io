@@ -70,19 +70,6 @@ jobs:
             data/monthly-*.md
             data/*.json
             data/bundle.js
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: web
-  deploy:
-    needs: daily
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
       - name: Push top items to Feishu
         if: env.FEISHU_WEBHOOK != ''
         run: |
@@ -96,3 +83,16 @@ jobs:
                                        headers={"Content-Type": "application/json"})
           urllib.request.urlopen(req, timeout=15)
           PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+  deploy:
+    needs: daily
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
