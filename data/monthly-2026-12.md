@@ -1,6 +1,6 @@
 # 化学·材料·稀土前沿月报 · 2026-12
 
-> 统计窗口：2026-12-01 ~ 2026-12-31 · 收录 1004 条 · 精选 141 条 · 月榜热点 20 个 · 独立信源 23 个
+> 统计窗口：2026-12-01 ~ 2026-12-31 · 收录 1038 条 · 精选 145 条 · 月榜热点 20 个 · 独立信源 23 个
 
 ## 一、本月脉络（按自然周）
 
@@ -10,25 +10,25 @@
 | 12-07 ~ 12-13 | 4 | 4 | YS/T 1840.1-2026 钠离子电池正极材料前驱体化学分析方法 第1部分：镍、铜、铁、锰和锌含量的测定EDTA滴 |
 | 12-14 ~ 12-20 | 3 | 0 | — |
 | 12-21 ~ 12-27 | 520 | 78 | Spin‐Controlled Enantioselective Adsorption of [2.2]Paracycl |
-| 12-28 ~ 12-31 | 477 | 59 | Lattice Rigidification Enables Operationally Stable Perovski |
+| 12-28 ~ 12-31 | 511 | 63 | Lattice Rigidification Enables Operationally Stable Perovski |
 
 ## 二、本月热度榜（近 30 天独立窗口 · 半衰期 288h）
 
-01. 工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研 — 热度 5.52 · 2 个来源 · [原文](http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html)
-02. 锂电池储能柜铁路试运在渝开启 — 热度 4.83 · 3 个来源 · [原文](http://finance.people.com.cn/n1/2026/1228/c1004-40858785.html)
-03. 三维全镍普鲁士蓝类似物首次合成 — 热度 3.41 · 2 个来源 · [原文](http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html)
-04. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles — 热度 3.26 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-27377)
-05. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification — 热度 3.26 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-25457)
-06. Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution — 热度 3.26 · 2 个来源 · [原文](https://doi.org/10.1002/anie.8119849)
-07. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-24635)
-08. Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-24362)
-09. Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412033000)
-10. Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412033500)
-11. Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412035000)
-12. Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412034000)
-13. Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-26374)
-14. Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412030900)
-15. Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction — 热度 3.08 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412033300)
+01. 工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研 — 热度 5.51 · 2 个来源 · [原文](http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html)
+02. 锂电池储能柜铁路试运在渝开启 — 热度 4.82 · 3 个来源 · [原文](http://finance.people.com.cn/n1/2026/1228/c1004-40858785.html)
+03. 三维全镍普鲁士蓝类似物首次合成 — 热度 3.4 · 2 个来源 · [原文](http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html)
+04. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles — 热度 3.25 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-27377)
+05. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification — 热度 3.25 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-25457)
+06. Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution — 热度 3.25 · 2 个来源 · [原文](https://doi.org/10.1002/anie.8119849)
+07. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-24635)
+08. Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-24362)
+09. Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412033000)
+10. Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412033500)
+11. Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412035000)
+12. Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412034000)
+13. Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-26-26374)
+14. Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412030900)
+15. Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction — 热度 3.07 · 2 个来源 · [原文](https://doi.org/10.1002/anie-2026-m2412033300)
 
 ## 三、本月十大进展
 
@@ -106,7 +106,7 @@ The transition toward a a a a a a a clean energy future requires materials capab
 
 ### 10. Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 70.5 · 元素:La · 材料:电池正极
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 70.6 · 元素:La · 材料:电池正极
 
 The The surface surface structural structural instability and and and and and and and and and detrimental parasitic reactions reactions at at at the the the the the the the the the the the the the the the cathode/electrolyte interface interface interface severely impede commercial application of of of of of of ultrahig
 
@@ -117,19 +117,19 @@ The The surface surface structural structural instability and and and and and an
 
 | 类别 | 收录 | 精选 |
 | --- | --- | --- |
-| 预印本 | 407 | 22 |
-| 论文 | 385 | 101 |
-| 科研与社区 | 159 | 0 |
-| 政策与标准 | 45 | 18 |
+| 预印本 | 411 | 22 |
+| 论文 | 409 | 101 |
+| 科研与社区 | 160 | 0 |
+| 政策与标准 | 50 | 22 |
 | 产业与行情 | 8 | 0 |
 
 ## 五、本月累积热度维度
 
 | 维度 | Top 5 | 热度合计 |
 | --- | --- | --- |
-| 元素 | Er / Y / Ce / La / Tm | 10.5 |
-| 材料 | 高分子 / 合金与钢 / 框架材料 / 钙钛矿 / 电池正极 | 13.2 |
-| 机构 | 工信部 / 商务部 / 中国新闻网 / 人民日报 / 市场监管总局 | 57.5 |
+| 元素 | Y / Er / Ce / La / Tm | 10.9 |
+| 材料 | 高分子 / 合金与钢 / 框架材料 / 钙钛矿 / 电池正极 | 12.9 |
+| 机构 | 工信部 / 商务部 / 中国新闻网 / 人民日报 / 市场监管总局 | 76.5 |
 
 ## 六、下阶段顶会日历
 

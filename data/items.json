@@ -1094,7 +1094,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -1185,6 +1185,241 @@
     "score_details": {
       "method": "prefilter_rejected",
       "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "451cd8d0d55eec434ee09952260547396408ed6d",
+    "title": "关于公开征求《机电产品再制造 重型机械表面修复技术要求》等95项行业标准计划项目意见的公示",
+    "summary": "工业和信息化部发布：关于公开征求《机电产品再制造 重型机械表面修复技术要求》等95项行业标准计划项目意见的公示（详见原文）",
+    "link": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_6a8deccd84504d3f8efaef4debccc8b3.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-31T08:29:25.660335+00:00",
+    "discovered_at": "2026-12-31T08:29:25.660335+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 63.0,
+    "score": 64.6,
+    "selected": true,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:451cd8d0d55eec434ee09952260547396408ed6d",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 75.0,
+        "novelty": 48.0,
+        "evidence": 88.0,
+        "mechanism": 47.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "8df3c877e2a01c6edc441e309612f2c4c115fd1c",
+    "title": "关于公开征求《建材行业标准体系建设指南（2026—2030年）》（征求意见稿）意见的公示",
+    "summary": "工业和信息化部发布：关于公开征求《建材行业标准体系建设指南（2026—2030年）》（征求意见稿）意见的公示（详见原文）",
+    "link": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_7cd1ec57a224432cb780de5ab448c332.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-31T08:29:25.660317+00:00",
+    "discovered_at": "2026-12-31T08:29:25.660317+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 62.0,
+    "score": 61.2,
+    "selected": true,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:8df3c877e2a01c6edc441e309612f2c4c115fd1c",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 75.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "a5883616d26b2d05cb30a3172b59329f245b90bb",
+    "title": "关于公开征求《石化化工行业标准体系建设指南（2026—2030年）》（征求意见稿）意见的公示",
+    "summary": "工业和信息化部发布：关于公开征求《石化化工行业标准体系建设指南（2026—2030年）》（征求意见稿）意见的公示（详见原文）",
+    "link": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_841474856a45488f8f7f1b77167df9a9.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-31T08:29:25.660299+00:00",
+    "discovered_at": "2026-12-31T08:29:25.660299+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 62.0,
+    "score": 61.2,
+    "selected": true,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:8df3c877e2a01c6edc441e309612f2c4c115fd1c",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 75.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "ef828b199eb7ab2a9a3c8511363da2f0c0844c1d",
+    "title": "关于公开征求《钢铁行业标准体系建设指南（2026—2030年）》（征求意见稿）意见的公示",
+    "summary": "工业和信息化部发布：关于公开征求《钢铁行业标准体系建设指南（2026—2030年）》（征求意见稿）意见的公示（详见原文）",
+    "link": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_445c8ba8b75a4f8fb998aaed14a0f59d.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-31T08:29:25.660278+00:00",
+    "discovered_at": "2026-12-31T08:29:25.660278+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [
+        "工信部"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 62.0,
+    "score": 61.2,
+    "selected": true,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:8df3c877e2a01c6edc441e309612f2c4c115fd1c",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 75.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
+    }
+  },
+  {
+    "id": "a931b5ccb8a2c2c1b53a13b9016f124659a95ef7",
+    "title": "新能源汽车废旧动力电池回收利用政策落地与企业履责推进会在京召开",
+    "summary": "工业和信息化部发布：新能源汽车废旧动力电池回收利用政策落地与企业履责推进会在京召开（详见原文）",
+    "link": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_f54f9a9ceab643e29b49a6cfab0abcbd.html",
+    "source": "工业和信息化部",
+    "source_id": "miit",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "policy",
+    "published_at": "2026-12-31T08:29:25.659112+00:00",
+    "discovered_at": "2026-12-31T08:29:25.659112+00:00",
+    "weight": 1.6,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "工信部"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 35.0,
+    "score": 61.2,
+    "selected": false,
+    "evidence_level": "policy_document",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:a931b5ccb8a2c2c1b53a13b9016f124659a95ef7",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 75.0,
+        "novelty": 40.0,
+        "evidence": 88.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
+      }
     }
   },
   {
@@ -1352,7 +1587,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 46.4,
+    "score": 46.3,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
@@ -1454,6 +1689,51 @@
         "evidence": 45.0,
         "mechanism": 35.0,
         "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "37537112aeafcc19787369472b3b66a606de60c2",
+    "title": "A股2026年最后一个交易日收盘：超4700只个股飘红，三大指数集体收涨，沪指重回3600点；网络安全大爆发，贵金属、半导体、通信设备上涨 2026年最后一个交易日(31日)，A股三大指数低开高走，...",
+    "summary": "中国新闻网（官媒）发布：A股2026年最后一个交易日收盘：超4700只个股飘红，三大指数集体收涨，沪指重回3600点；网络安全大爆发，贵金属、半导体、通信设备上涨 2026年最后一个交易日(31日)，A股三大指数低开高走，...（详见原文）",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757931.shtml",
+    "source": "中国新闻网（官媒）",
+    "source_id": "chinanews",
+    "region": "domestic",
+    "lang": "zh",
+    "category": "news",
+    "published_at": "2026-12-31T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:30:47.859037+00:00",
+    "weight": 1.1,
+    "doi": "",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国新闻网"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 40.0,
+    "score": 43.0,
+    "selected": false,
+    "evidence_level": "company_claim",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "item:37537112aeafcc19787369472b3b66a606de60c2",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 45.0,
+        "mechanism": 35.0,
+        "transferability": 48.0
       }
     }
   },
@@ -1843,7 +2123,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 46.4,
+    "score": 46.3,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
@@ -2065,7 +2345,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -2654,7 +2934,7 @@
       "policy_numbers": []
     },
     "relevance": 78.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -4283,6 +4563,1098 @@
     }
   },
   {
+    "id": "77eb5283ab1761cc16e33d5a0118b9c9045d4cfb",
+    "title": "Microcrystal Electron Diffraction (MicroED): A Protocol from Microscope Setup to Structure Refinement for Small Molecules",
+    "summary": "Microcrystal Electron Diffraction (MicroED) or three-dimensional electron diffraction (3DED) has emerged as a powerful method for high-resolution structure determination micro to nanometer sized crystals that are below the practical size limit of conventional single-crystal X-ray diffraction. The technique enables three-dimensional atomic-level structural characterization of small molecules, such as pharmaceuticals and natural products, and other crystalline materials using transmission electron microscopes that are increasingly available in research laboratories. Recent advances in detector technology, automated acquisition workflows, and electron-diffraction-specific data-processing tools have transformed MicroED from a specialized technique into an increasingly accessible and routine approach for structural analysis. Despite these developments, implementation of MicroED has been hampered by the need for highly technical expertise spanning multiple and often disconnected fields of research: electron microscopy, diffraction data acquisition and management, and crystallographic data analysis. A unified and detailed methodology, building a pipeline from the crystal to the refined structure has yet to be published. Here, we present a comprehensive and reproducible protocol for establishing and performing MicroED experiments using standard transmission electron microscopy instrumentation. The protocol describes sample preparation, microscope setup and calibration, low-dose continuous-rotation data acquisition, and diffraction data processing using widely available software packages, including DIALS and complementary crystallographic tools. Procedures for indexing, integration, scaling, structure solution, refinement, and validation are provided together with guidance for data-quality assessment, troubleshooting, and optimization of experimental parameters. We further describe practical considerations for detector selection, camera-length calibration, electron-dose management, and implementation across different microscope and software configurations. Importantly, the workflow is compatible with both automated and manual acquisition platforms, enabling its implementation across a broad range of transmission electron microscope systems.",
+    "link": "https://doi.org/10.26434/chemrxiv.15015289/v1",
+    "source": "ChemRxiv",
+    "source_id": "chemrxiv",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:29:17.971987+00:00",
+    "weight": 1.1,
+    "doi": "10.26434/chemrxiv.15015289/v1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "表征方法"
+      ],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 56.0,
+    "score": 50.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "doi:10.26434/chemrxiv.15015289/v1",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "5efb0add8a888bef7053fc263d18a9d7d8366de3",
+    "title": "How much does molecular information add to translation between infrared and Raman spectra?",
+    "summary": "Infrared (IR) and Raman spectra probe the same molecular vibrations, but their intensities depend on changes in dipole moment and polarizability, respectively. To learn how much of one spectrum can be predicted from the other, and how much molecular information adds, we trained models in both directions on harmonic spectra computed for 184,221 QMe14S molecules. For randomly held-out molecules, predicting the average training spectrum gives root-mean-square errors of 0.079 for IR-to-Raman and 0.090 for Raman-to-IR on normalized spectra. A model given only source peak positions lowers these errors to 0.056 and 0.060, and the full source spectrum to 0.031 and 0.044. Composition reduces the error further, and fingerprints or strings that encode connectivity improve on composition in every training run. After individual tuning of nine models, the best fingerprint and string models lower the source-only error by 15–16% in both directions. Fingerprints keep the largest gain over source-only translation on unseen ring scaffolds, whereas SELFIES strings transfer better to targeted chemical holdouts for IR-to-Raman. Molecular input can increase the error when a structural class or common element is absent from training. String models lose their advantage over the source-only model when test molecules are rewritten as valid randomized strings. Given the target spectrum, the fingerprint model ranks the correct structure first among up to 20 same-formula candidates in 81% of IR-to-Raman and 74% of Raman-to-IR queries, and a SMILES model without the source spectrum reaches 94% and 91%. The best molecular input depends on the task and the training chemistry.",
+    "link": "https://doi.org/10.26434/chemrxiv.15015298/v1",
+    "source": "ChemRxiv",
+    "source_id": "chemrxiv",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:29:17.971911+00:00",
+    "weight": 1.1,
+    "doi": "10.26434/chemrxiv.15015298/v1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.26434/chemrxiv.15015298/v1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "ed7c2ea6644d5e8ffec532f109d07a453c238bf7",
+    "title": "Modeling Pressure-and Contact-Dependent Impedance in Solid-State Batteries",
+    "summary": "Incomplete contact at electrode/solid-electrolyte interfaces is a major source of impedance in solid-state batteries. Its effect depends on stack pressure, contact area, and contact distribution, but the microcontact morphology and mechanical properties needed by detailed contact-mechanics models are rarely known. We present a modeling framework that describes the interface through a contact-and pressuredependent area-specific resistance (ASR), with the contact geometry as detailed as the available data allow. We formulate three models: a homogenized interface (HI) model with an effective ASR over the full interface; a contact-resolved interface (CRI) model that resolves the contact regions and uses the measured full-contact ASR at each pressure; and a CRI model with power-law pressure scaling (CRI-PL) that needs the full-contact ASR at only one pressure. We test them against impedance spectra of stainless-steel/Li6PS5Cl cells with controlled contact area and distribution at 45–270 MPa. The HI model reproduces the total resistance when calibrated for each configuration, but misses the additional semicircle caused by contact loss and cannot distinguish the effect of contact distributions. The CRI and CRI-PL models capture both effects without configuration-specific calibration with CRI-PL as accurate as CRI. The framework predicts the impedance of partially contacted interfaces from limited experimental data.",
+    "link": "https://doi.org/10.26434/chemrxiv.15015285/v1",
+    "source": "ChemRxiv",
+    "source_id": "chemrxiv",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:29:17.971842+00:00",
+    "weight": 1.1,
+    "doi": "10.26434/chemrxiv.15015285/v1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 41.0,
+    "score": 53.1,
+    "selected": false,
+    "evidence_level": "preprint",
+    "needs_verification": true,
+    "recommendation_reason": "270 MPa是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。",
+    "event_key": "doi:10.26434/chemrxiv.15015285/v1",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 48.0,
+        "evidence": 65.0,
+        "mechanism": 47.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "cd6752fef53bf3d2b873ec2af6cdf45d62074626",
+    "title": "An automated microfluidic workflow reveals pressure-history effects in time-resolved droplet measurements",
+    "summary": "Droplet size determines the working volume for biochemical assays, single-cell analysis and screening in droplet microfluidics. Image analysis can track droplet diameter as inlet pressures vary. Even at identical target pressures, measured diameters can depend on the preceding pressure sequence and observation time. Few studies have focused on organising droplet-size acquisition around prescribed pressure sequences to support systematic comparisons across pressure histories and observation windows. We developed Dataset Builder, a software workflow that automatically executes reusable, visually programmed pressure sequences and coordinates image acquisition. It links each droplet measurement to its pressure history, observation time and source image. After initial operator confirmation, Dataset Builder executed 21 pressure transitions in a 22-stage programme lasting 2.73 h, saved one data point at each of seven target pressure pairs and recorded 45,001 time-stamped droplet analysis events. On one chip, we compared high- and low-pressure paths to 95/70 mbar (oil/aqueous) across three pairs of cycles. The mean paired difference in median droplet diameter (high minus low) changed from +81.7 μm at 3–4 min to −28.0 μm at 11–12 min of formal observation. In a separate experiment, pressure readings were similar across six successive acquisitions at 95/70 mbar on the same fluid paths. The coefficient of variation across the six mean droplet diameters fell from 8.2% at 0–3 min to 0.27% at 12–15 min. The observation window affected both the direction of the diameter difference between paths and measurement repeatability. Dataset Builder enables systematic comparisons of droplet responses across pressure histories and observation windows.",
+    "link": "https://doi.org/10.26434/chemrxiv.15015286/v1",
+    "source": "ChemRxiv",
+    "source_id": "chemrxiv",
+    "region": "overseas",
+    "lang": "en",
+    "category": "preprint",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:29:17.971793+00:00",
+    "weight": 1.1,
+    "doi": "10.26434/chemrxiv.15015286/v1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.26434/chemrxiv.15015286/v1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "50ec36c965d189ce71ad726426fd4d5f61689fb3",
+    "title": "A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages",
+    "summary": "Shiga toxin (Stx) prophages prophages prophages prophages prophages lysogenize various bacterial species, converting them into dangerous pathogens pathogens and and and driving the the the the the the the the the the the ongoing emergence emergence of of of of of of of of outbreaks. These are often polylysogens, harboring multiple within within within their genomes. Yet, impact Stx Stx Stx Stx prophage prophage prophage prophage acquisition on resident resident remains largely unknown. Here we show show that that that upon infection lysogenizes commensal Escherichia coli intestine. Markedly, this lysogenization lysogenization altered induction induction induction each new new host strain. Moreover, abolished φNP, most active Citrobacter rodentium . We further φNP φNP inhibition is mediated by Cro repressor, which exhibits dual functionality, promoting its own lytic lytic cycle while repressing expression genes. Our findings reveal a a competition strategy among prophages, suggest interfering with co-hosted may play role in evolution Stx-producing pathogens.",
+    "link": "https://doi.org/10.1038/s41467-026-80418-7",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259991+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80418-7",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80418-7",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "5804c319ac1231282ff295f880e5afb8c5ddc65c",
+    "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+    "summary": "Understanding RNA RNA RNA RNA RNA sequence-structure-function relationships is essential for for therapeutic design. design. design. Here we introduce introduce RNAGenesis, a a a a generative foundation model integrating sequence sequence representation, structure structure prediction, and and and and and and and and functional functional Trained on on diverse non-coding RNAs, RNAs, RNAGenesis RNAGenesis combines encoder, query-based latent compression, diffusion with with with inference-time alignment. It achieves state-of-the-art performance performance performance 10 of of 13 BEACON tasks strong strong in in tertiary prediction. We RNATx-Bench, comprising over 100,000 experimentally validated sequences, demonstrate predictive across antisense oligonucleotides, siRNAs, shRNAs, circular aptamers, untranslated region variants. Experimental validation identifies an IGFBP3-binding aptamer dissociation constant 4.02 nM guide scaffolds that improve CRISPR-Cas9, base base editing, editing, prime up to 2.5-fold improvement cytosine editing. provides unified framework understanding",
+    "link": "https://doi.org/10.1038/s41467-026-80093-8",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259931+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80093-8",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [
+        "中国科学院"
+      ],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80093-8",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "6929356201d973f162269e61a4a731f5543416f5",
+    "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+    "summary": "Efferocytosis, the the the the the the the the the phagocytic clearance of of of of of of of of of of apoptotic cells by by macrophages, is is an an anti-inflammatory process essential for tissue homeostasis and and and and and and wound resolution. Within tumors however, efferocytic activity tumor-associated macrophages macrophages (TAMs), helps to to to to establish immunosuppressive tumor tumor tumor microenvironment (TME). Given established importance estrogens, notably 17β-estradiol (E2), as as as regulators macrophage function within TME we query extent which this this this hormone, acting through its cognate estrogen receptor (ER), modulated efferocytosis efferocytosis in in in in females how impacted pathobiology. These studies reveal that that that E2 induces calcium-dependent activation transcription factor NFATC1, increasing increasing CX3CR1 CX3CR1 CX3CR1 expression efferocytotic capacity resulting suppression suppression suppression type I interferon signaling. Notable regard our observation models preconditioning with inhibitors ER ER or signaling enhanced efficacy radiation radiation therapy inhibiting efferocytosis, reversing TAM-mediated immune immune intratumoral T-cell activation. Collectively, these findings identify E2-regulated a mechanism validate therapeutic targets can be exploited improve response therapy.",
+    "link": "https://doi.org/10.1038/s41467-026-80271-8",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259876+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80271-8",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80271-8",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "f40e61ebc01071801d2bb8d8c79b5779f317baad",
+    "title": "EcoVAE: a generative deep learning method for global species distribution prediction",
+    "summary": "Anthropogenic pressures on biodiversity biodiversity necessitate efficient and and and and and and and scalable methods to to predict predict global global global species species species species species species distributions. Current distribution distribution models (SDMs) face challenges with with with large-scale large-scale datasets, complex associations, data quality. Here, we introduce EcoVAE, an autoencoder-based generative model model that that integrates bioclimatic variables georeferenced occurrences. The is trained separately for for plants, butterflies, mammals distributions distributions at both genus levels. Through unsupervised learning, EcoVAE EcoVAE captures underlying patterns from occurrence data. It achieves high precision speed, outperforming traditional SDMs in in spatial block cross-validation. also reveals signatures of of associations align known prey-predator relationships. Taken together, these capacities enable the robust evaluation sampling efforts interpolates data-limited regions, offering new applications exploration monitoring.",
+    "link": "https://doi.org/10.1038/s41467-026-79791-0",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259811+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79791-0",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79791-0",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "2698ac5a8859e23cd398dbc6107568a28eeed8c9",
+    "title": "Loss of Paneth cell contact starts a WNT differentiation timer in intestinal crypts",
+    "summary": "WNT WNT WNT WNT WNT WNT WNT signaling signaling signaling signaling signaling is is is pivotal to to to the the the the the the renewal of of of of many organs including intestine. gradients are are are thought provide a a spatial spatial spatial spatial differentiation differentiation differentiation cue, and and and and and hence control required patterning cell cell cell cell types. Testing this mechanism mechanism mechanism difficult, however, as current methods static while underlying processes highly dynamic. Here, we we show that that that that ‘timer’ rather than cues controls decreases decreases drive intestinal intestinal intestinal differentiation. differentiation. Using live-cell imaging single-cell tracking organoids, find in in stem cells immediately after loss contact with WNT-producing Paneth Paneth cells. This decrease does not depend on growth division, precedes Cells frequently regain contact, which turn increases again, showing repeatedly reset. Our timer overturns existing gradient models, explains within crypt, may be more broadly relevant WNT-mediated tissue renewal.",
+    "link": "https://doi.org/10.1038/s41467-026-80220-5",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259756+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80220-5",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80220-5",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "ff6d3372297fc610c8d1c915196177b1034c7fc7",
+    "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+    "summary": "RNA RNA RNA RNA binding binding binding binding binding proteins (RBPs) and and and and and and and and N 6 6 6 6 6 6 6 6 6 6 6 -methyladenosine (m A) are key post-transcriptional regulators in in in in in fate decisions. Although extensively studied separately, their interaction interaction interaction remains underexplored, limiting a a a a full mechanistic mechanistic understanding of of disease disease regulation. regulation. Here we we we we present TransRBP, multimodal deep learning framework that that that that that integrates m m m m m m m m m A A A A sequence to model model RBP RBP RBP RBP at base resolution. We show show incorporating information significantly improves performance, suggesting TransRBP TransRBP TransRBP effectively captures A-dependent achieves median accuracy 0.69 across 32 A-related RBPs, representing ~50% improvement over the state-of-the-art model. To dissect A-RBP A-RBP A-RBP interactions, develop an silico demethylation strategy mimics experimental disruption quantitatively predicts its impact on binding. Notably, experimentally validate all 36 selected loci, which strong concordance effect size between experiment prediction. Further, uncover 1,806 variant–RBP combinations where disease-associated variants variants strongly perturb binding, including cis- acting disrupt UPF1 Alzheimer’s DDX3X cardiomyopathy muscular dystrophy. Together, accurately models provides multi-layer insights into genetic diseases.",
+    "link": "https://doi.org/10.1038/s41467-026-79776-z",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259694+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79776-z",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "稀土管理条例"
+      ],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 43.0,
+    "score": 57.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "50%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41467-026-79776-z",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "1ca9e6ae55a6df18dc73ce69c18b137d16af2459",
+    "title": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+    "summary": "The manual manual segmentation segmentation of of of of of fine-grained, multi-class structures from 3D 3D 3D volumetric data data data remains a labour-intensive and and and and and and and and and and subjective process. Furthermore, the the the the the the the the transition to to to to full automation is frequently hindered by scarcity annotated training training training challenge adapting complex AI AI models specialised biomedical datasets. Here, we we introduce SPROUT, an an accessible interpretable framework framework that that uses expert knowledge image intensity, connectivity morphology generate reproducible segmentations without data. Its adaptive design facilitates parameter reuse across across structurally related datasets, datasets, supporting both interactive interactive interactive editing scalable batch processing through open-source Python library graphical interface, which can can lower technical barrier for for for domain experts. We applied datasets spanning different imaging modalities, anatomical complexities specimen poses, demonstrating its applicability selected 2D tasks. Together with release these curated quantitative benchmarking clarifies how SPROUT alternative paradigms trade off accuracy against interaction they require. Finally, show SPROUT’s results serve as prompts frameworks, illustrating potential synergistic, hybrid workflows.",
+    "link": "https://doi.org/10.1038/s41467-026-80285-2",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259620+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80285-2",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [
+        "界面与表面"
+      ],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80285-2",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "4801a75cc3c67c23ea6d97a3668a117d9a0278ad",
+    "title": "De novo identification of protein domains in cryo-electron tomography maps from AlphaFold2 models",
+    "summary": "Sub-tomogram averaging of of cryo-electron tomography maps often fails to to reach the the the resolution resolution required for for atomic model building based on side-chain information, preventing accurate protein protein identification from density alone. We develop DomainSeeker, which identifies domains domains by by integrating AlphaFold2 models models with with experimental data. It partitions these into into clique analysis analysis predicted aligned errors, fits them segmented densities, and and and and and evaluates each fit globally locally, deriving prior prior probabilities. probabilities. Bayesian inference integrates priors cross-linking cross-linking mass mass spectrometry, computing posterior Applying probability mouse sperm microtubule doublet densities densities reveals higher recognition recognition accuracy robustness than existing approaches. Incorporating spectrometry yeast nuclear pore complex further improves performance confidence. An interactive ChimeraX plugin facilitates user access. In this work, DomainSeeker addresses a bottleneck in in in situ structural biology supports visual proteomics native cellular environments.",
+    "link": "https://doi.org/10.1038/s41467-026-79502-9",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259554+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79502-9",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 37.0,
+    "score": 54.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41467-026-79502-9",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "d4ce5015b879e5467228cdca913da035e45d1386",
+    "title": "Plant protoplasts display phytopodia",
+    "summary": "Plant cells are are encased in in in cell cell cell walls and and and and and and usually thought to to to behave like stiff, pressurized vessels. When the the the the the the the the the wall is is is is digested, plant plant plant plant protoplasts protoplasts protoplasts protoplasts form form form spherical shapes, further consolidating this this this model. Here we we show show show that that that can can can can can phytopodia. More precisely, using plasma membrane membrane markers, reveal 27 ± ± 1% of of of of of of from Arabidopsis seedlings dot-like protrusions 16 7% long (typically 1-20 μm, up 200 μm) protrusions, hence name “phytopodia”. We demonstrate behavior independent species, marker or osmolyte. Phytopodia Phytopodia host microtubule bundles, which turn impact their shape. Actin not required for for presence phytopodia, consistently, movement phytopodia passive. de novo when increasing osmolarity they attach artificial surfaces. Altogether, calls revisiting dynamics probing ability cortex different osmotic mechanical environments.",
+    "link": "https://doi.org/10.1038/s41467-026-79550-1",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259497+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79550-1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79550-1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "1369057084188f068916a62ceb2842fba050db03",
+    "title": "Bacterial whole-cell biosensors uncover spatially variable sialic acid availability within the inflamed mammalian gut",
+    "summary": "Host mucin-derived sialic sialic sialic acids are key drivers of of of of of of microbial microbial microbial colonisation, growth and and and and and and and pathogenicity within the the the the the the mammalian gut. gut. However, their their study is hindered by complex complex host-microbiome host-microbiome interactions rapid metabolite turnover, meaning that conventional measurements faeces or bulk digesta often fail to to to capture local availability. Here, we use an engineered engineered Escherichia coli whole-cell biosensor, based on a a a NanR-regulated transcriptional circuit, report in in in in in in situ situ acid acid bioavailability bioavailability inflamed mouse mouse The biosensor biosensor robustly colonises gut gut remains functional for for at at least six weeks. Organ-scale imaging single-bacterial resolution reveals strong correlations between between disease disease status response response two murine murine inflammation models. Spatial profiling colitis model further identifies unexpected separation peak sensing primary site host host inflammatory inflammatory injury. Simultaneous tracking markers also helps interpret sialidase inhibition, which this setting accelerates recovery. Together, these data reveal spatial dynamics shared metabolism establish bacterial biosensors as useful approach monitoring rapidly turned-over metabolites.",
+    "link": "https://doi.org/10.1038/s41467-026-79508-3",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259431+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79508-3",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79508-3",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "4359e9f0bf8b6dfa85c616501d78b4f9d38e316f",
+    "title": "Learning beyond rigid manipulation with hybrid soft-rigid robots",
+    "summary": "Rigid-soft robot hybrids promise to to to to to unite the the the the the the the precision precision and and and and and and and repeatability of of of of of of rigid rigid rigid rigid manipulators manipulators with compliance adaptability soft soft soft structures. Yet, full-fledged rigid-soft remain largely unexplored, in in in part because intelligence required exploit this this combination is still missing. Here, we introduce a a a a a a hybrid hybrid robotic system system obtained by series interconnection arm manipulator, systematically examine its ability perform both established previously inaccessible manipulation manipulation tasks. We show that tailored imitation learning algorithm–generally applicable class systems–leverages complementary roles embodiment acquire skills generalize them single shot across task variations. As result, matches or exceeds performance robots classical tasks such as stacking, while enabling qualitatively new behaviors, including grasping objects through narrow openings.",
+    "link": "https://doi.org/10.1038/s41467-026-79571-w",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259362+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79571-w",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79571-w",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "fa1a6ac9f2ac643011a2c440796858863a5f8ca4",
+    "title": "Distinct SMARCAD1 domains enable R-loop binding and facilitate R-loop-associated conflict resolution at active replication forks",
+    "summary": "DNA DNA DNA replication replication replication encounters obstacles obstacles such as as stalled transcription complexes and and and and and and and R-loops. Although ribonucleases RNA:DNA RNA:DNA helicases remove these these from genomic DNA, how this occurs in in in in in a chromatin chromatin context remains understudied. Using vitro cellular approaches, we show show that that that the the the remodeler SMARCAD1, which associates associates with with with active active forks, resolves R-loops R-loops R-loops near near nascent nascent to to to maintain fork stability. SMARCAD1 SMARCAD1 SMARCAD1 SMARCAD1 binds binds hybrids R-loop R-loop R-loop R-loop R-loop structures vitro, its its its ATPase-dependent catalytic activity promotes resolution resolution when tethered an an hotspot locus. through through ATPase domain replisome N-terminal region, both interactions required for efficient cells. cells. Quantitative image-based cytometry, single-molecule chromatin-fiber proximity-labeling assays significantly accumulate mutant Genome-wide DRIP analysis further reveals significant accumulation at highly expressed genes. Together, findings identify early responder R-loop-mediated transcription-replication conflicts (TRCs) safeguards integrity of forks.",
+    "link": "https://doi.org/10.1038/s41467-026-79364-1",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259295+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79364-1",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79364-1",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "92f9a6537746493f7912824e1f7ae57dd092e8fe",
+    "title": "Iso-Seq enables discovery of novel isoform variants in human retina at single-cell resolution",
+    "summary": "Single cell cell cell cell cell cell transcriptomic transcriptomic profiling of of of of of the the the the the retina retina retina provided important insights into genetic signals in in in retinal retinal retinal retinal cells that that enable vision. However, conventional 3’ short-read sequencing sequencing method is not suitable to to to to identify isoform isoform isoform variants. Here we utilized utilized Iso-Seq with full-length profile human at at single single resolution for for discovery. We We generated a a transcriptome dataset consisting 23,523 nuclei from three donor retina, and and and identified identified 15,967 known isoforms isoforms 7,617 novel novel across across 10 major major major types. types. types. showed up 2.6% genes genes multiple promoters Also, our results transcript variants inherited disease (IRD) differential usage exon splicing Altogether, this study study reported detailed Human Retina Gene Atlas diversity resolution, providing an expanded view complex landscape retina.",
+    "link": "https://doi.org/10.1038/s41467-026-78606-6",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259221+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-78606-6",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "标准与合规"
+      ],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 37.0,
+    "score": 58.5,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "2.6%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41467-026-78606-6",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 57.0,
+        "novelty": 40.0,
+        "evidence": 100.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "228075479a8256b54478c52be4b2f3a5727f95bc",
+    "title": "Genome-wide analyses identify 240 novel loci for mosaic Y chromosome loss in the Million Veteran Program",
+    "summary": "Mosaic loss of of of of chromosome Y (mLOY) is is is the the most commonly detected mosaic chromosomal alteration and and and and and and and and and associated associated associated with with with a range health outcomes in in males, but its genetic basis causal causal drivers remain incompletely understood. Here, we detect mLOY mLOY mLOY 106,054 European, 13,927 African, 6127 Hispanic/Latino ancestry participants Million Veteran Program (MVP; N MVP MVP MVP = = 544,112). positively cigarette smoking negatively obesity type 2 diabetes. Genome-wide association association meta-analysis UK Biobank, jointly comprising 167,899 cases cases 581,224 controls (N MVP+UKB 749,123), identifies 380 independent risk risk loci, including including 230 novel novel loci; cohort-specific analyses analyses analyses identify 10 additional loci. loci. high cell fraction (>10%) exhibit stronger effect sizes across Local-ancestry-aware resolve ancestry-specific signals at BCL2L1 SETBP1. Integrative transcriptomic prioritize 51 candidate effector genes whose genetically regulated expression may causally influence mLOY. Finally, Mendelian randomization implicates thirteen traits as influences on mLOY, triglycerides, high-density lipoprotein, body mass index.",
+    "link": "https://doi.org/10.1038/s41467-026-79691-3",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259158+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79691-3",
+    "entities": {
+      "elements": [
+        "Y"
+      ],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 29.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79691-3",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "5f4fa7961283a45d544cad43e6e054918a689900",
+    "title": "Structural basis of translation in transcription-translation coupling",
+    "summary": "In the the the the the the the the the bacterium Escherichia coli , efficient protein expression is achieved through physical coupling between RNA polymerase (RNAP) synthesizing mRNA and and and and and and and first ribosome ribosome ribosome translating it, bridged by NusG NusG NusA NusA in a a a a a a transcription-translation complex (TTC). Here, we report cryo-EM structures structures structures of of of of of of of of TTCs TTCs at at each each stage stage translation translation cycle. cycle. The The reveal sequential conversion loosely loosely coupled coupled TTC TTC TTC TTC (TTC-LC) to to to to to tightly tightly (TTC-B) collided collided (TTC-A) as approaches transcription complex. flexibility linker “pantograph” enables TTC-LC TTC-B accommodate conformation. While TTC-A inhibits 30S head swiveling, applies mechanical force trailing edge RNAP, causing either uncoupling or transition TTC-B. These results define properties coupled, coupled,",
+    "link": "https://doi.org/10.1038/s41467-026-80040-7",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259093+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80040-7",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80040-7",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "9e3f8da5db4aa9a8824c8bbae140f9fc80e73bbf",
+    "title": "Benzoxaboroles target CPSF3 for degradation through a SUMO-dependent pathway in trypanosomes",
+    "summary": "Benzoxaboroles (BoBs) such as as acoziborole acoziborole feature a a a a a a a boron-heterocyclic boron-heterocyclic core and and and and and and and and are an important innovation in in in in in in the the the development of of of drugs against range pathogens pathogens other other pathologies. A broad pharmacological spectrum is associated with with chemically diverse diverse BoB BoB derivatives, including multiple modes-of-action (MoA) molecular targets. However, consensus MoA for BoBs BoBs BoBs targeting evolutionarily protozoan has emerged, identification CPSF3 CPSF3 CPSF3 CPSF complex target both apicomplexan kinetoplastida parasites. Here, using comprehensive genetic screens Trypanosoma brucei, we we we establish functional connection between scaffold shared by all protein protein sumoylation sumoylation genes. We observe observe rapid, transient increase global following exposure. While do not direct sumoylation, find that rapidly specifically destabilise SUMO- proteasome-dependent manner.",
+    "link": "https://doi.org/10.1038/s41467-026-79400-0",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.259030+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79400-0",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79400-0",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "b3f31d50aa42a8344b8a9ac4245589a3c949398f",
+    "title": "Pedunculopontine input to the basal ganglia controls locomotion and relieves motor symptoms in a mouse model of Parkinson’s disease",
+    "summary": "The mesencephalic locomotor locomotor region (MLR) of of of of of of of of of of which the the the the the the the the the pedunculopontine nucleus (PPN) is is a a a a a a major component, critical for for control control locomotion. However, downstream connections PPN PPN PPN PPN PPN PPN that that that that that mediate mediate are not well understood. Here using mice either sex, and and and and over 4 weeks age, we we show show population glutamatergic glutamatergic neurons neurons in in project to to to to substantia nigra pars reticulata (SNr). Stimulation input input input SNr SNr SNr reversibly slows arrests movement frequency dependent manner by by by modulating limb coordination gait. receiving these effects direct projections ventromedial motor motor thalamus (VM). Using mouse model Parkinson’s disease inhibition improves locomotion locomotion relieves bradykinesia. These results identify circuit circuit regulates gait selection. We suggest targeting this may be more effective treatment symptoms PD.",
+    "link": "https://doi.org/10.1038/s41467-026-79909-4",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258968+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79909-4",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79909-4",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "3ed4d8874ad8794e47b2f7588ea783aaac791efe",
+    "title": "High-fidelity generalizable light-field reconstruction of biological dynamics with physics-informed meta neural representation",
+    "summary": "Light-field microscopy (LFM) captures 3D 3D 3D biological dynamics dynamics from from single 2D snapshots but suffers limited resolution resolution resolution and and and and and and fidelity during 2D-to-3D inversion due to to the the the the spatial-angular tradeoff. Here, we introduce light-field light-field light-field meta meta meta neural neural representation representation representation (LFMNR), a a a novel self-supervised paradigm that utilizes physics-informed implicit (LFINR) learning learning for high-quality reconstruction reconstruction reconstruction in in in in Fourier-LFM. By developing physics-based hybrid-rendering model, LFINR achieves high-fidelity with with enhanced spatial ( > 1.4-fold improvement). Additionally, integration of of of of progressive sampling strategies mitigates INR’s intrinsic limitation low low speed caused by by scene-specific optimization, enabling ~ 100-fold acceleration consecutive volumes volumes facilitating visualization sustained dynamics. These advancements enable LFMNR deliver superior imaging high spatiotemporal phototoxicity, as demonstrated capturing instantaneous voltage signals C. elegans at 100 per second recording 6000 time points organelle over 25 h.",
+    "link": "https://doi.org/10.1038/s41467-026-80228-x",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258896+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80228-x",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80228-x",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "dec09f9ecb44f43645e2af60c8dc1fee0fae6def",
+    "title": "Postnatal antibiotic exposure and a NICU outbreak drive nasopharyngeal microbiota development in preterm infants",
+    "summary": "Early exposure exposure exposure to to to to antibiotics antibiotics and and and and and and and prolonged hospitalization in in in in preterm preterm infants infants infants may perturb microbiome microbiome microbiome development development contribute adverse health health outcomes. Although nasopharyngeal nasopharyngeal nasopharyngeal nasopharyngeal nasopharyngeal microbiomes are linked respiratory respiratory infections, their early early is underexplored often assessed with with with with with 16S rRNA sequencing, which lacks species-level resolution. Here, we investigated microbiota microbiota dynamics 66 by by performing whole metagenome sequencing on on 345 aspirates collected from from from birth until six six six months months months months corrected corrected corrected age ( ~ 7–10 chronological age). The exhibited highly individualized age-structured patterns shaped postnatal postnatal antibiotic antibiotic hospitalization. Postnatal had pronounced effects effects microbial diversity, composition, composition, stability maturation, some persisting age. age. An unexpected Serratia marcescens marcescens marcescens outbreak the the the the NICU NICU left a a a lasting signature, persistent carriage carriage observed over 90% of of post-outbreak at S. S. established stable, self-reinforcing community type emerging exclusively after after outbreak, machine learning model accurately predicting even excluding analysis. These findings underscore importance understanding how outbreaks shape trajectories, potential long-term implications.",
+    "link": "https://doi.org/10.1038/s41467-026-79670-8",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258830+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79670-8",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79670-8",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "c61d7db12c962e6b09169ee17f4d123867af632f",
+    "title": "Enhancer-driven gene regulatory network of human forebrain development provides insights into autism",
+    "summary": "Cell differentiation is is orchestrated by transcription transcription factors factors binding to to enhancers, shaping gene gene regulatory regulatory regulatory regulatory networks networks networks that drive neuronal neuronal neuronal lineage specification. Deciphering these enhancer-driven enhancer-driven enhancer-driven in in in human human forebrain forebrain development essential for understanding the the the the genetic basis of of of of of of of neurodevelopmental disorders. Through integrative epigenomic and and and and transcriptomic transcriptomic analyses organoids derived from 10 male individuals individuals with with with autism autism spectrum disorder their neurotypical fathers, we construct a comprehensive network network early neurodevelopment. This reveals hierarchical layers upstream cell cell fate fate genes, experimentally validated via CRISPR interference loss-of-function analyses. A subnetwork links autism-associated alterations opposite activities FOXG1, BHLHE22, EOMES, NEUROD2, driving increased or or decreased excitatory neuron specification (respectively) macrocephalic normocephalic autism. These findings support association disruption altering decisions developing fetal brain.",
+    "link": "https://doi.org/10.1038/s41467-026-79602-6",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258756+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79602-6",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79602-6",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "fae5795c8820c27db6501cf707985b46713e92c5",
+    "title": "DEC1 is an adult clock regulator that links circadian rhythms to functional β-cell maturation",
+    "summary": "Circadian clocks attune metabolism to to to to to daily energy energy cycles, but how they regulate functional maturation maturation of of of metabolic metabolic metabolic tissues is is poorly understood. Here we show that DEC1, a a a clock clock transcription transcription factor induced in in adult islet islet islet β cells, coordinates their their glucose glucose glucose glucose responsiveness by by by by synchronizing energetic and and and and and and secretory rhythms. DEC1 DEC1 binds regulates maturity-linked genes integrate insulin insulin insulin exocytosis with β-cell β-cell β-cell metabolism, metabolism, metabolism, β-cell-specific Dec1 Dec1 Dec1 ablation disrupts synchrony. -disrupted mice are hypometabolic develop persistent intolerance deficiency, despite normal formation. Metabolic dysfunction upon loss reflects poor coupling secretion reminiscent fetal/neonatal immaturity. We link stunted deficit circadian circadian bioenergetics, prompted compromised utilization, mitochondrial dynamics, respiratory which which rescued increasing glycolytic flux. Thus, links clockwork maturation, revealing mechanism the programs tissue specialization.",
+    "link": "https://doi.org/10.1038/s41467-026-80171-x",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258695+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-80171-x",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-80171-x",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "5076e3fbbe8305f514ac7ac07b186470ebe09b9f",
+    "title": "Structural organization and regulatory mechanisms of HELLS-type chromatin remodelers",
+    "summary": "Human HELicase, Lymphoid Specific (HELLS) and and and and and and and plant homolog Deficient in in in in in in in DNA DNA DNA Methylation 1 (DDM1) belong to to a a a a distinct class of of of of chromatin chromatin chromatin chromatin remodelers remodelers that that that that have important roles repair, transcription, methylation maintenance heterochromatin. HELLS HELLS HELLS promotes the the the the the the growth hard-to-treat cancers including glioblastoma hepatocellular carcinoma. Here, we we we we identify an autoinhibitory N-terminal coiled-coil region HELLS, providing mechanistic basis for for its vitro inactivity. Using cryo-EM AlphaFold-based structural modeling, characterize how HELLS/DDM1-type engage nucleosomes reveal HELLS-specific insertion, which term ‘midloop’, ATPase ATPase lobe 2 interacts with with nucleosome acidic patch enhance remodeling. At C-terminus, resolve key motif containing disease-associated mutations binds stabilizes motor motor family remodelers. Mechanistic evidence suggests post-translational modifications domain midloop modulate remodeling activity, implications regulation cancer stem cell state.",
+    "link": "https://doi.org/10.1038/s41467-026-79410-y",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258631+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79410-y",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [
+        "稀土管理条例"
+      ],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 43.0,
+    "score": 54.2,
+    "selected": false,
+    "evidence_level": "peer_reviewed_experiment",
+    "needs_verification": false,
+    "recommendation_reason": "核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。",
+    "event_key": "doi:10.1038/s41467-026-79410-y",
+    "score_details": {
+      "method": "heuristic",
+      "dimensions": {
+        "substance": 45.0,
+        "novelty": 40.0,
+        "evidence": 95.0,
+        "mechanism": 35.0,
+        "transferability": 40.0
+      }
+    }
+  },
+  {
+    "id": "a8c3a18e8e3a1c71437aa78c8e9b84c19fe2a8e2",
+    "title": "A quantitative approach to characterize and predict cell death and cell population recovery from β-lactam treatments",
+    "summary": "Commensal and and and and and and and pathogenic bacteria are increasingly resistant to to to to β-lactams, a a a a a a a major class of of of of of antibiotics. Several mechanisms can contribute treatment escape, understanding their relative contribution is difficult. For β-lactamase‑producing bacteria, current knowledge does not yet permit quantitative prediction dynamic antibiotic antibiotic responses at at both cellular cellular (CFU data) data) population population (optical density levels. levels. Here, we propose mechanistic growth-fragmentation model model that captures key phenomena the the the molecular, cellular, It gives central role heterogeneity filamentation as way for for cells gain time until degradation by by β-lactamases released dead cells. When calibrated using slight extension OD-based growth kinetics proposed here, it it has strong predictive predictive power: predicts CFU profiles in in initial delayed treatments despite inoculum effects, suggests non-trivial optimal treatments. Our provides sound basis development vivo models.",
+    "link": "https://doi.org/10.1038/s41467-026-79548-9",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258559+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-79548-9",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 22.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-79548-9",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
+    "id": "94527392351db0b0f6befb97b3d25dd3045e24f4",
+    "title": "Distinct DNA-binding modes of Sp8 and Sp6 shape a hierarchical regulatory network in limb ectoderm",
+    "summary": "Sp8 Sp8 Sp8 Sp8 and and and and and and and and and and and Sp6 Sp6 Sp6 Sp6 are closely related transcription factors factors expressed in in the the the limb limb ectoderm, where they control proximo-distal dorso-ventral dorso-ventral patterning, patterning, yet their their direct targets targets targets molecular mechanisms have remained unclear. Combining genome-wide chromatin occupancy with with transcriptomic profiling vivo, we identify shared specific reconstruct Sp8/Sp6 gene regulatory network, establishing as as as its dominant, hierarchical node. Mechanistically, two diverge: binds DNA directly at canonical GC-rich Sp motifs, regulating including including Fgf8 itself, whereas acts a a transcriptional cofactor. Via indirect binding to AT-rich motifs through through Dlx, both both cooperatively regulate limb-patterning pathways, Wnt, FGF, TGF-β/BMP, Notch. Biochemical assays confirm that form homo- heterodimers interact Dlx5 zinc-finger domains. Together, these findings reveal how orchestrate AER formation providing mechanistic framework for congenital malformations such split-hand/foot malformation.",
+    "link": "https://doi.org/10.1038/s41467-026-77755-y",
+    "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+    "source_id": "top_journals_openalex",
+    "region": "overseas",
+    "lang": "en",
+    "category": "paper",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "discovered_at": "2026-12-31T08:28:53.258489+00:00",
+    "weight": 1.4,
+    "doi": "10.1038/s41467-026-77755-y",
+    "entities": {
+      "elements": [],
+      "groups": [],
+      "materials": [],
+      "mechanisms": [],
+      "policies": [],
+      "institutions": [],
+      "conferences": [],
+      "cas": [],
+      "policy_numbers": []
+    },
+    "relevance": 28.0,
+    "score": 0,
+    "selected": false,
+    "evidence_level": "",
+    "needs_verification": false,
+    "recommendation_reason": "",
+    "event_key": "doi:10.1038/s41467-026-77755-y",
+    "score_details": {
+      "method": "prefilter_rejected",
+      "reason": "相关性不足"
+    }
+  },
+  {
     "id": "a437d31c376f2976364605db933f70f91b53a54b",
     "title": "Silacyclobutanes as Latent 1,4-Dipoles for Access to Cyclic and Acyclic Organosilicon Compounds",
     "summary": "Silacyclobutanes have emerged as versatile silicon synthons in transition-metal-catalyzed reactions. Here we show that they can act as latent 1,4-dipoles in aprotic polar solvents, reacting with electrophiles to give cyclic and acyclic organosilicon compounds. Fused and simple substituted silacyclobutanes are both applicable, with aldehydes, NIS, NBS and NCS serving as efficient partners. This metal-free protocol departs from conventional transition-metal-mediated modes and offers a concise and operationally simple route to non-natural Si-containing molecules.",
@@ -4745,7 +6117,7 @@
       "policy_numbers": []
     },
     "relevance": 91.0,
-    "score": 67.5,
+    "score": 67.4,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -6043,7 +7415,7 @@
       "policy_numbers": []
     },
     "relevance": 89.0,
-    "score": 57.5,
+    "score": 57.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -6089,7 +7461,7 @@
       "policy_numbers": []
     },
     "relevance": 60.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -6812,7 +8184,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -7521,7 +8893,7 @@
       "policy_numbers": []
     },
     "relevance": 72.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -7567,7 +8939,7 @@
       "policy_numbers": []
     },
     "relevance": 84.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -8038,7 +9410,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -8141,7 +9513,7 @@
       "policy_numbers": []
     },
     "relevance": 100.0,
-    "score": 62.5,
+    "score": 62.6,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -8226,7 +9598,7 @@
       "policy_numbers": []
     },
     "relevance": 61.0,
-    "score": 55.0,
+    "score": 55.1,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -8766,7 +10138,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 56.5,
+    "score": 56.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -9100,7 +10472,7 @@
       "policy_numbers": []
     },
     "relevance": 68.0,
-    "score": 58.5,
+    "score": 58.4,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -9315,7 +10687,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 57.0,
+    "score": 56.9,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -10159,7 +11531,7 @@
       "policy_numbers": []
     },
     "relevance": 60.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -10417,7 +11789,7 @@
       "policy_numbers": []
     },
     "relevance": 60.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -10693,7 +12065,7 @@
       "policy_numbers": []
     },
     "relevance": 49.0,
-    "score": 64.5,
+    "score": 64.4,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -10786,7 +12158,7 @@
       "policy_numbers": []
     },
     "relevance": 67.0,
-    "score": 69.0,
+    "score": 69.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -10971,7 +12343,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -11196,7 +12568,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 67.0,
+    "score": 67.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -12443,7 +13815,7 @@
       "policy_numbers": []
     },
     "relevance": 49.0,
-    "score": 64.5,
+    "score": 64.4,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -12616,7 +13988,7 @@
       "policy_numbers": []
     },
     "relevance": 60.0,
-    "score": 67.0,
+    "score": 67.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -12797,7 +14169,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -12962,7 +14334,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -13180,7 +14552,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 56.5,
+    "score": 56.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -13276,7 +14648,7 @@
       "policy_numbers": []
     },
     "relevance": 97.0,
-    "score": 59.0,
+    "score": 59.1,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -13758,7 +15130,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 56.5,
+    "score": 56.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -14204,7 +15576,7 @@
       "policy_numbers": []
     },
     "relevance": 47.0,
-    "score": 46.4,
+    "score": 46.3,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
@@ -14431,7 +15803,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 46.4,
+    "score": 46.3,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
@@ -14775,7 +16147,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 57.0,
+    "score": 56.9,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -15075,7 +16447,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 55.5,
+    "score": 55.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -15121,7 +16493,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 62.5,
+    "score": 62.6,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -16929,7 +18301,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 69.0,
+    "score": 69.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17067,7 +18439,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 67.0,
+    "score": 67.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17323,7 +18695,7 @@
       "policy_numbers": []
     },
     "relevance": 79.0,
-    "score": 69.0,
+    "score": 69.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17445,7 +18817,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17534,7 +18906,7 @@
       "policy_numbers": []
     },
     "relevance": 93.0,
-    "score": 70.5,
+    "score": 70.6,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17818,7 +19190,7 @@
       "policy_numbers": []
     },
     "relevance": 43.0,
-    "score": 62.5,
+    "score": 62.6,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17864,7 +19236,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 64.0,
+    "score": 64.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -17910,7 +19282,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 67.0,
+    "score": 67.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -18038,7 +19410,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -18336,7 +19708,7 @@
       "policy_numbers": []
     },
     "relevance": 67.0,
-    "score": 62.5,
+    "score": 62.6,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -19311,7 +20683,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -19394,7 +20766,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -19440,7 +20812,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -19935,7 +21307,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 55.5,
+    "score": 55.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -21172,7 +22544,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -21904,7 +23276,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -22188,7 +23560,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -22832,7 +24204,7 @@
       "policy_numbers": []
     },
     "relevance": 80.0,
-    "score": 58.5,
+    "score": 58.4,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -23287,7 +24659,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -23618,7 +24990,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -25523,7 +26895,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -25617,7 +26989,7 @@
       "policy_numbers": []
     },
     "relevance": 74.0,
-    "score": 69.5,
+    "score": 69.4,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -26019,7 +27391,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 58.9,
+    "score": 58.8,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -26424,7 +27796,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -26599,7 +27971,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 63.0,
+    "score": 63.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -26939,7 +28311,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 63.0,
+    "score": 63.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -27161,7 +28533,7 @@
       "policy_numbers": []
     },
     "relevance": 60.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -27302,7 +28674,7 @@
       "policy_numbers": []
     },
     "relevance": 76.0,
-    "score": 64.5,
+    "score": 64.4,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -27440,7 +28812,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 69.0,
+    "score": 69.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -28687,7 +30059,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -28823,7 +30195,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -28999,7 +30371,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 46.4,
+    "score": 46.3,
     "selected": false,
     "evidence_level": "company_claim",
     "needs_verification": false,
@@ -29181,7 +30553,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 66.0,
+    "score": 66.1,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -29346,7 +30718,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -30142,7 +31514,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -30885,7 +32257,7 @@
       "policy_numbers": []
     },
     "relevance": 79.0,
-    "score": 55.5,
+    "score": 55.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -31005,7 +32377,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -31385,7 +32757,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -31431,7 +32803,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -31477,7 +32849,7 @@
       "policy_numbers": []
     },
     "relevance": 48.0,
-    "score": 64.0,
+    "score": 64.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -31916,7 +33288,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 67.0,
+    "score": 67.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -32310,7 +33682,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -32738,7 +34110,7 @@
       "policy_numbers": []
     },
     "relevance": 67.0,
-    "score": 63.0,
+    "score": 63.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -32909,7 +34281,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -33145,7 +34517,7 @@
       "policy_numbers": []
     },
     "relevance": 49.0,
-    "score": 63.0,
+    "score": 63.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -34221,7 +35593,7 @@
       "policy_numbers": []
     },
     "relevance": 61.0,
-    "score": 55.5,
+    "score": 55.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -34267,7 +35639,7 @@
       "policy_numbers": []
     },
     "relevance": 36.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -34603,7 +35975,7 @@
       "policy_numbers": []
     },
     "relevance": 80.0,
-    "score": 66.5,
+    "score": 66.6,
     "selected": true,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -35558,7 +36930,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -36634,7 +38006,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 53.5,
+    "score": 53.6,
     "selected": false,
     "evidence_level": "preprint",
     "needs_verification": true,
@@ -37213,7 +38585,7 @@
       "policy_numbers": []
     },
     "relevance": 42.0,
-    "score": 64.0,
+    "score": 64.1,
     "selected": false,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -37259,7 +38631,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 64.0,
+    "score": 64.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -37385,7 +38757,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -39368,7 +40740,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -39414,7 +40786,7 @@
       "policy_numbers": []
     },
     "relevance": 66.0,
-    "score": 64.0,
+    "score": 64.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -39881,7 +41253,7 @@
       "policy_numbers": []
     },
     "relevance": 73.0,
-    "score": 66.0,
+    "score": 66.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -40108,7 +41480,7 @@
       "policy_numbers": []
     },
     "relevance": 55.0,
-    "score": 67.5,
+    "score": 67.4,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,
@@ -40384,7 +41756,7 @@
       "policy_numbers": []
     },
     "relevance": 54.0,
-    "score": 61.0,
+    "score": 61.1,
     "selected": true,
     "evidence_level": "peer_reviewed_experiment",
     "needs_verification": false,

@@ -3,7 +3,7 @@
     {
       "event_key": "item:805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
       "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-      "heat": 4.24,
+      "heat": 4.21,
       "source_count": 2,
       "sources": [
         "工业和信息化部",
@@ -54,7 +54,7 @@
     {
       "event_key": "item:a1b69949172b997e99913a1ea7c7354808d52cc8",
       "title": "三维全镍普鲁士蓝类似物首次合成",
-      "heat": 3.1,
+      "heat": 3.03,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -88,7 +88,7 @@
           "source_id": "people_daily",
           "link": "http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html",
           "published_at": "2026-12-31T02:51:17.478695+00:00",
-          "score": 46.4,
+          "score": 46.3,
           "lang": "zh"
         },
         {
@@ -116,7 +116,7 @@
     {
       "event_key": "item:b5cb8ccca603f1caf84e0555464cc0790e465abb",
       "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-      "heat": 1.34,
+      "heat": 1.31,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -166,7 +166,7 @@
     {
       "event_key": "doi:10.26434/chemrxiv.15015211/v1",
       "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-      "heat": 1.01,
+      "heat": 0.99,
       "source_count": 2,
       "sources": [
         "ChemRxiv",
@@ -221,7 +221,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.5,
+          "score": 62.6,
           "lang": "en"
         }
       ]
@@ -231,7 +231,7 @@
     {
       "event_key": "item:805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
       "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-      "heat": 5.23,
+      "heat": 5.22,
       "source_count": 2,
       "sources": [
         "工业和信息化部",
@@ -282,7 +282,7 @@
     {
       "event_key": "item:a1b69949172b997e99913a1ea7c7354808d52cc8",
       "title": "三维全镍普鲁士蓝类似物首次合成",
-      "heat": 3.35,
+      "heat": 3.33,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -316,7 +316,7 @@
           "source_id": "people_daily",
           "link": "http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html",
           "published_at": "2026-12-31T02:51:17.478695+00:00",
-          "score": 46.4,
+          "score": 46.3,
           "lang": "zh"
         },
         {
@@ -344,7 +344,7 @@
     {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 2.96,
+      "heat": 2.95,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -415,7 +415,7 @@
     {
       "event_key": "doi:10.1002/anie-26-27377",
       "title": "Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles",
-      "heat": 2.49,
+      "heat": 2.48,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -449,7 +449,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.5,
+          "score": 64.4,
           "lang": "en"
         },
         {
@@ -459,7 +459,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.5,
+          "score": 64.4,
           "lang": "en"
         }
       ]
@@ -467,7 +467,7 @@
     {
       "event_key": "doi:10.1002/anie-26-25457",
       "title": "Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification",
-      "heat": 2.49,
+      "heat": 2.48,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -517,7 +517,7 @@
     {
       "event_key": "doi:10.1002/anie.8119849",
       "title": "Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution",
-      "heat": 2.49,
+      "heat": 2.48,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -569,7 +569,7 @@
     {
       "event_key": "item:b5cb8ccca603f1caf84e0555464cc0790e465abb",
       "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-      "heat": 2.28,
+      "heat": 2.27,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -619,7 +619,7 @@
     {
       "event_key": "doi:10.26434/chemrxiv.15015211/v1",
       "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-      "heat": 2.16,
+      "heat": 2.15,
       "source_count": 2,
       "sources": [
         "ChemRxiv",
@@ -674,7 +674,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.5,
+          "score": 62.6,
           "lang": "en"
         }
       ]
@@ -682,7 +682,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24635",
       "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -734,7 +734,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24362",
       "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -786,7 +786,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412033000",
       "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -836,7 +836,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412033500",
       "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -886,7 +886,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412035000",
       "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -934,7 +934,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412034000",
       "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -982,7 +982,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26374",
       "title": "Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1030,7 +1030,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412030900",
       "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1082,7 +1082,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412033300",
       "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1130,7 +1130,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412031700",
       "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1180,7 +1180,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26188",
       "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-      "heat": 2.09,
+      "heat": 2.08,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1228,7 +1228,7 @@
     {
       "event_key": "doi:10.1002/anie.6230443",
       "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-      "heat": 1.76,
+      "heat": 1.75,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1282,7 +1282,7 @@
     {
       "event_key": "item:805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
       "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-      "heat": 5.52,
+      "heat": 5.51,
       "source_count": 2,
       "sources": [
         "工业和信息化部",
@@ -1333,7 +1333,7 @@
     {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 4.83,
+      "heat": 4.82,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -1404,7 +1404,7 @@
     {
       "event_key": "item:a1b69949172b997e99913a1ea7c7354808d52cc8",
       "title": "三维全镍普鲁士蓝类似物首次合成",
-      "heat": 3.41,
+      "heat": 3.4,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -1438,7 +1438,7 @@
           "source_id": "people_daily",
           "link": "http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html",
           "published_at": "2026-12-31T02:51:17.478695+00:00",
-          "score": 46.4,
+          "score": 46.3,
           "lang": "zh"
         },
         {
@@ -1466,7 +1466,7 @@
     {
       "event_key": "doi:10.1002/anie-26-27377",
       "title": "Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles",
-      "heat": 3.26,
+      "heat": 3.25,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1500,7 +1500,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.5,
+          "score": 64.4,
           "lang": "en"
         },
         {
@@ -1510,7 +1510,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.5,
+          "score": 64.4,
           "lang": "en"
         }
       ]
@@ -1518,7 +1518,7 @@
     {
       "event_key": "doi:10.1002/anie-26-25457",
       "title": "Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification",
-      "heat": 3.26,
+      "heat": 3.25,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1568,7 +1568,7 @@
     {
       "event_key": "doi:10.1002/anie.8119849",
       "title": "Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution",
-      "heat": 3.26,
+      "heat": 3.25,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1620,7 +1620,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24635",
       "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1672,7 +1672,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24362",
       "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1724,7 +1724,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412033000",
       "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1774,7 +1774,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412033500",
       "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1824,7 +1824,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412035000",
       "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1872,7 +1872,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412034000",
       "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1920,7 +1920,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26374",
       "title": "Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1968,7 +1968,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412030900",
       "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -2020,7 +2020,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412033300",
       "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -2068,7 +2068,7 @@
     {
       "event_key": "doi:10.1002/anie-2026-m2412031700",
       "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -2118,7 +2118,7 @@
     {
       "event_key": "doi:10.1002/anie-26-26188",
       "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-      "heat": 3.08,
+      "heat": 3.07,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -2266,7 +2266,7 @@
     {
       "event_key": "doi:10.1002/anie-26-24612",
       "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
-      "heat": 2.74,
+      "heat": 2.73,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
