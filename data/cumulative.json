@@ -1,18 +1,79 @@
 {
   "element": [
     {
-      "name": "Y",
-      "heat": 3.84,
-      "reports": 10,
+      "name": "Er",
+      "heat": 2.94,
+      "reports": 6,
       "items": [
         {
-          "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
-          "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.15407/ufm.27.04.673",
-          "published_at": "2027-11-01T00:00:00+00:00",
-          "score": 59.1
+          "id": "5c62d5e08866cd390cffade19ad11e18d425358d",
+          "title": "Interfacial‐Chirality‐Induced Upconverted Circularly Polarized Luminescence From Lanthanide‐Doped Nanoparticles",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-25280",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 60.6
+        },
+        {
+          "id": "2c92d30bbadc64f8e661255d9347247d78eb4720",
+          "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47541v1",
+          "published_at": "2026-12-30T01:10:11+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
+          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 53.2
+        },
+        {
+          "id": "f82075d0a98a85afde7bf4a571e81fb768e5debd",
+          "title": "An Energy–Order Diagram for Desorption from Heterogeneous Surfaces",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015189/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 51.6
+        },
+        {
+          "id": "4e9e95693ab3538e9c3f60fc4a0350e300eac485",
+          "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47413v1",
+          "published_at": "2026-12-29T22:12:35+00:00",
+          "score": 52.8
+        },
+        {
+          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
+          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.46942v1",
+          "published_at": "2026-12-29T16:59:02+00:00",
+          "score": 62.5
+        }
+      ]
+    },
+    {
+      "name": "Y",
+      "heat": 2.61,
+      "reports": 11,
+      "items": [
+        {
+          "id": "4e9e95693ab3538e9c3f60fc4a0350e300eac485",
+          "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47413v1",
+          "published_at": "2026-12-29T22:12:35+00:00",
+          "score": 52.8
         },
         {
           "id": "7cdf8ffdd9fad02d3f69bd45057f7e00f690b224",
@@ -30,7 +91,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "717663dbaa33430169ee61d5b50490c09721989d",
@@ -39,7 +100,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46898v1",
           "published_at": "2026-12-29T16:31:55+00:00",
-          "score": 55.1
+          "score": 55.0
         },
         {
           "id": "adc3e3c665fda1a68c409d229d0ee314a5449e70",
@@ -57,7 +118,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20881",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "5c81e803f2c1f5b052c0bd7fc39d730e94f7ef04",
@@ -94,91 +155,32 @@
           "link": "https://doi.org/10.26434/chemrxiv.15014910/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
           "score": 55.6
-        }
-      ]
-    },
-    {
-      "name": "Er",
-      "heat": 2.44,
-      "reports": 4,
-      "items": [
-        {
-          "id": "5c62d5e08866cd390cffade19ad11e18d425358d",
-          "title": "Interfacial‐Chirality‐Induced Upconverted Circularly Polarized Luminescence From Lanthanide‐Doped Nanoparticles",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-25280",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 60.6
         },
         {
-          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
-          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.2
-        },
-        {
-          "id": "f82075d0a98a85afde7bf4a571e81fb768e5debd",
-          "title": "An Energy–Order Diagram for Desorption from Heterogeneous Surfaces",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015189/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 51.6
-        },
-        {
-          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
-          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46942v1",
-          "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
-        }
-      ]
-    },
-    {
-      "name": "Gd",
-      "heat": 1.98,
-      "reports": 3,
-      "items": [
-        {
-          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
-          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
+          "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
           "source": "Crossref + OpenAlex 关键词流",
           "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 58.8
-        },
-        {
-          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
-          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46942v1",
-          "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
-        },
-        {
-          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
-          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 58.4
+          "link": "https://doi.org/10.15407/ufm.27.04.673",
+          "published_at": "2026-12-24T15:19:56.648894+00:00",
+          "score": 59.1
         }
       ]
     },
     {
       "name": "Ce",
-      "heat": 1.75,
-      "reports": 5,
+      "heat": 2.23,
+      "reports": 6,
       "items": [
+        {
+          "id": "c5f76c329864a83fd0bde74e458d2919c0243750",
+          "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48995v1",
+          "published_at": "2026-12-30T17:58:47+00:00",
+          "score": 54.6
+        },
         {
           "id": "e95d91d6e3f03662d8415420f163fd44c8e0a227",
           "title": "Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis",
@@ -213,7 +215,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3593858",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "a55f32411ab6548dd9a952c71f8867edd6226d12",
@@ -227,76 +229,8 @@
       ]
     },
     {
-      "name": "Eu",
-      "heat": 1.69,
-      "reports": 3,
-      "items": [
-        {
-          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
-          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 58.8
-        },
-        {
-          "id": "bda7d5c51d2595518309dc3bf72870a868c01b6b",
-          "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46440v1",
-          "published_at": "2026-12-29T11:43:20+00:00",
-          "score": 58.4
-        },
-        {
-          "id": "6d4be346d01fdef6e7c2019fe56f6dfeb1c0b708",
-          "title": "Surface-Induced Structural Rearrangement and Charge Transfer in a Molecular Europium Adsorbate",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 58.4
-        }
-      ]
-    },
-    {
-      "name": "Sm",
-      "heat": 1.65,
-      "reports": 3,
-      "items": [
-        {
-          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
-          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 58.8
-        },
-        {
-          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
-          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 58.4
-        },
-        {
-          "id": "59c868e6b6c385ae47a6a45fbe2debf3b1a17d7a",
-          "title": "Turning a Non-Mesomorphic Fluorenone into a Liquid-Crystalline Ion Conductor by Crown Ether Salt Complexation",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014921/v1",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 51.6
-        }
-      ]
-    },
-    {
       "name": "La",
-      "heat": 1.57,
+      "heat": 1.28,
       "reports": 6,
       "items": [
         {
@@ -315,7 +249,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014806/v2",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 59.1
+          "score": 59.0
         },
         {
           "id": "d555caba9f2d15078c15121a261dcebf223dd764",
@@ -342,7 +276,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17847",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 70.6
+          "score": 70.5
         },
         {
           "id": "f23f35c76816d295f77d9edd2eee8db7b97fb38a",
@@ -357,7 +291,7 @@
     },
     {
       "name": "Tm",
-      "heat": 1.25,
+      "heat": 1.02,
       "reports": 2,
       "items": [
         {
@@ -376,13 +310,38 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
+        }
+      ]
+    },
+    {
+      "name": "Yb",
+      "heat": 0.98,
+      "reports": 2,
+      "items": [
+        {
+          "id": "2c92d30bbadc64f8e661255d9347247d78eb4720",
+          "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47541v1",
+          "published_at": "2026-12-30T01:10:11+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
+          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 53.2
         }
       ]
     },
     {
       "name": "Ho",
-      "heat": 1.08,
+      "heat": 0.88,
       "reports": 2,
       "items": [
         {
@@ -401,13 +360,13 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         }
       ]
     },
     {
       "name": "Sc",
-      "heat": 0.95,
+      "heat": 0.77,
       "reports": 3,
       "items": [
         {
@@ -417,7 +376,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "cccd93b36ce590b5ae4a647404cef176bcfc82e1",
@@ -441,7 +400,7 @@
     },
     {
       "name": "Lu",
-      "heat": 0.9,
+      "heat": 0.73,
       "reports": 2,
       "items": [
         {
@@ -451,7 +410,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "387079254aaee8d6c3cadedda4185b8fa516c2d2",
@@ -466,7 +425,7 @@
     },
     {
       "name": "Dy",
-      "heat": 0.88,
+      "heat": 0.72,
       "reports": 3,
       "items": [
         {
@@ -476,7 +435,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "9037dcf067243d74f678f19df7f4eba196af9ccd",
@@ -499,8 +458,42 @@
       ]
     },
     {
+      "name": "Gd",
+      "heat": 0.65,
+      "reports": 3,
+      "items": [
+        {
+          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
+          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.46942v1",
+          "published_at": "2026-12-29T16:59:02+00:00",
+          "score": 62.5
+        },
+        {
+          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
+          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 58.4
+        },
+        {
+          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+          "published_at": "2026-12-24T15:19:56.649571+00:00",
+          "score": 58.8
+        }
+      ]
+    },
+    {
       "name": "Pr",
-      "heat": 0.78,
+      "heat": 0.64,
       "reports": 2,
       "items": [
         {
@@ -510,7 +503,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "d731c56a41f5b28e5e5f5a300ee54866342673c4",
@@ -524,24 +517,8 @@
       ]
     },
     {
-      "name": "Yb",
-      "heat": 0.59,
-      "reports": 1,
-      "items": [
-        {
-          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
-          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.2
-        }
-      ]
-    },
-    {
       "name": "Nd",
-      "heat": 0.59,
+      "heat": 0.48,
       "reports": 2,
       "items": [
         {
@@ -565,8 +542,42 @@
       ]
     },
     {
+      "name": "Eu",
+      "heat": 0.41,
+      "reports": 3,
+      "items": [
+        {
+          "id": "bda7d5c51d2595518309dc3bf72870a868c01b6b",
+          "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.46440v1",
+          "published_at": "2026-12-29T11:43:20+00:00",
+          "score": 58.5
+        },
+        {
+          "id": "6d4be346d01fdef6e7c2019fe56f6dfeb1c0b708",
+          "title": "Surface-Induced Structural Rearrangement and Charge Transfer in a Molecular Europium Adsorbate",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 58.5
+        },
+        {
+          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+          "published_at": "2026-12-24T15:19:56.649571+00:00",
+          "score": 58.8
+        }
+      ]
+    },
+    {
       "name": "Tb",
-      "heat": 0.47,
+      "heat": 0.38,
       "reports": 1,
       "items": [
         {
@@ -579,23 +590,48 @@
           "score": 49.0
         }
       ]
+    },
+    {
+      "name": "Sm",
+      "heat": 0.37,
+      "reports": 3,
+      "items": [
+        {
+          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
+          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 58.4
+        },
+        {
+          "id": "59c868e6b6c385ae47a6a45fbe2debf3b1a17d7a",
+          "title": "Turning a Non-Mesomorphic Fluorenone into a Liquid-Crystalline Ion Conductor by Crown Ether Salt Complexation",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014921/v1",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 51.6
+        },
+        {
+          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+          "published_at": "2026-12-24T15:19:56.649571+00:00",
+          "score": 58.8
+        }
+      ]
     }
   ],
   "material": [
     {
       "name": "高分子",
-      "heat": 5.45,
-      "reports": 23,
+      "heat": 3.74,
+      "reports": 21,
       "items": [
-        {
-          "id": "3ad326dbd4cdf21b7b4fb7e1f00fc9855acb4706",
-          "title": "Advanced technologies and materials for water, energy, and green sustainability: A comprehensive review",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.14295/bjs.v6i3.954",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 56.2
-        },
         {
           "id": "f6b7a171f4a4c889b487ca7eaa3a80295d82a759",
           "title": "A Robust Cyano‑Based Hydrogen‑Bonded Organic Framework With Dual‑End Shape and Electrostatic Recognition for One‑Step Propylene Purification",
@@ -621,6 +657,15 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c19035",
           "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 56.2
+        },
+        {
+          "id": "3ad326dbd4cdf21b7b4fb7e1f00fc9855acb4706",
+          "title": "Advanced technologies and materials for water, energy, and green sustainability: A comprehensive review",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.14295/bjs.v6i3.954",
+          "published_at": "2026-12-29T08:54:35.166539+00:00",
           "score": 56.2
         },
         {
@@ -675,7 +720,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.44959v1",
           "published_at": "2026-12-28T14:52:48+00:00",
-          "score": 55.6
+          "score": 55.5
         },
         {
           "id": "b215d5a44189a74237b73d2a52baf201487d2680",
@@ -720,7 +765,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20475",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
+          "score": 63.0
         },
         {
           "id": "2991b2be5d0b9fe3a87f859efe690d8237e50697",
@@ -775,31 +820,13 @@
           "link": "http://arxiv.org/abs/2612.40736v1",
           "published_at": "2026-12-24T10:38:01+00:00",
           "score": 52.1
-        },
-        {
-          "id": "e3e52cf8aff4a96dc9e4bcf0afebbd015315f837",
-          "title": "Commutative algebra decodes the structural origins of gas adsorption and diffusion in porous materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40482v1",
-          "published_at": "2026-12-24T07:29:49+00:00",
-          "score": 52.1
-        },
-        {
-          "id": "a90f2a15b6e548a0d1619b386503a2481b1c5fe9",
-          "title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40237v1",
-          "published_at": "2026-12-24T03:26:56+00:00",
-          "score": 55.6
         }
       ]
     },
     {
       "name": "合金与钢",
-      "heat": 3.35,
-      "reports": 12,
+      "heat": 2.71,
+      "reports": 11,
       "items": [
         {
           "id": "7ed7f26fe1aa94191626a815a8519fe5b3de8a23",
@@ -835,7 +862,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c08163",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "240d40bbf3b26fb684e78e814b7f5de949cef9c8",
@@ -889,7 +916,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.7411477",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.4
+          "score": 69.5
         },
         {
           "id": "7345bead484eb68ea5ff426a2c13139fb515958c",
@@ -899,21 +926,12 @@
           "link": "http://arxiv.org/abs/2612.40667v1",
           "published_at": "2026-12-24T09:34:38+00:00",
           "score": 63.4
-        },
-        {
-          "id": "aec819bf03edef0fcd1492c094dd27959bedfe27",
-          "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40392v1",
-          "published_at": "2026-12-24T06:03:18+00:00",
-          "score": 52.0
         }
       ]
     },
     {
       "name": "框架材料",
-      "heat": 3.09,
+      "heat": 2.51,
       "reports": 11,
       "items": [
         {
@@ -1019,7 +1037,7 @@
     },
     {
       "name": "钙钛矿",
-      "heat": 2.51,
+      "heat": 2.04,
       "reports": 13,
       "items": [
         {
@@ -1065,7 +1083,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014806/v2",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 59.1
+          "score": 59.0
         },
         {
           "id": "00292c19531e2dc0d1f29dce1ddbe2c353523a0a",
@@ -1074,7 +1092,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/adma.76305",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "09132a9e669f20d35a26362867e65b388e17d2d4",
@@ -1143,7 +1161,7 @@
     },
     {
       "name": "电池正极",
-      "heat": 2.19,
+      "heat": 1.78,
       "reports": 12,
       "items": [
         {
@@ -1180,7 +1198,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c19542",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "5dcadac4be9729fa7247af439ae4380c26d18b7d",
@@ -1189,7 +1207,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17847",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 70.6
+          "score": 70.5
         },
         {
           "id": "2b5e64bf21596688efb5ac0b1fe1e566e156986f",
@@ -1243,7 +1261,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24458",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
+          "score": 63.0
         },
         {
           "id": "fd08ab7ab289212869046d4d00f4e8acf473d7e3",
@@ -1257,8 +1275,60 @@
       ]
     },
     {
+      "name": "稀土矿物",
+      "heat": 1.58,
+      "reports": 5,
+      "items": [
+        {
+          "id": "9e421f8d24c80e9b1c0d62235db256a67e733092",
+          "title": "Cubanite CuFe₂S₃: An earth-abundant altermagnet candidate with magnetic order at room temperature",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47669v1",
+          "published_at": "2026-12-30T03:32:01+00:00",
+          "score": 0
+        },
+        {
+          "id": "a2cb07393e060b84cd186469c2d69abb90a41a53",
+          "title": "Inorganic-Modified Fruit Peel Biochar and Mineral-Doped Sorbents for Industrial Wastewater Remediation: Mechanistic Structure-Property Synthesis, Fixed-Bed Scaling, and Commodity Standardization",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015199/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 57.5
+        },
+        {
+          "id": "d555caba9f2d15078c15121a261dcebf223dd764",
+          "title": "Thermodynamic modelling of rare-earth element segregation and monazite precipitation during slag cooling",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15010066/v2",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 57.4
+        },
+        {
+          "id": "e28a25bb4a78dbb6f47454edf177b2d6e5c28443",
+          "title": "Did China’s mineral dominance play a role in Trump’s Cuba strikes?",
+          "source": "南华早报 (South China Morning Post)",
+          "source_id": "scmp",
+          "link": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes",
+          "published_at": "2026-12-28T20:57:02+00:00",
+          "score": 43.8
+        },
+        {
+          "id": "27005022662d0a4b6b26cbcd775427ebd3f40d8f",
+          "title": "Physical Origins, Chemical Amplification, and Prebiotic Fixation of Biological Homochirality",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014920/v1",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 48.8
+        }
+      ]
+    },
+    {
       "name": "分子筛",
-      "heat": 1.9,
+      "heat": 1.54,
       "reports": 9,
       "items": [
         {
@@ -1277,7 +1347,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015199/v1",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 57.6
+          "score": 57.5
         },
         {
           "id": "344371ef66ae3f314eb23c68c13422b945c4ebb9",
@@ -1345,51 +1415,51 @@
       ]
     },
     {
-      "name": "稀土矿物",
-      "heat": 1.28,
+      "name": "二维材料",
+      "heat": 1.21,
       "reports": 4,
       "items": [
         {
-          "id": "a2cb07393e060b84cd186469c2d69abb90a41a53",
-          "title": "Inorganic-Modified Fruit Peel Biochar and Mineral-Doped Sorbents for Industrial Wastewater Remediation: Mechanistic Structure-Property Synthesis, Fixed-Bed Scaling, and Commodity Standardization",
+          "id": "9e8812263cf2342838408fbfe320bd8f940e3c32",
+          "title": "Two-stage spectral stabilization of hybrid-functional spinor Hamiltonians for relaxed moire semiconductors",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47630v1",
+          "published_at": "2026-12-30T03:00:46+00:00",
+          "score": 51.8
+        },
+        {
+          "id": "4f770d11952c6646b8b453fa7b17c17342a347f2",
+          "title": "Generative screening, symmetry-aware membership, and device-level evaluation of six-member-ring MoS2 polytypes",
           "source": "ChemRxiv",
           "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015199/v1",
+          "link": "https://doi.org/10.26434/chemrxiv.15010769/v2",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 57.6
+          "score": 55.1
         },
         {
-          "id": "d555caba9f2d15078c15121a261dcebf223dd764",
-          "title": "Thermodynamic modelling of rare-earth element segregation and monazite precipitation during slag cooling",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15010066/v2",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 57.4
+          "id": "6d3bf288475aa771b4b68655dbeb9ff311eff4ed",
+          "title": "I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.44573v1",
+          "published_at": "2026-12-28T10:01:00+00:00",
+          "score": 52.1
         },
         {
-          "id": "e28a25bb4a78dbb6f47454edf177b2d6e5c28443",
-          "title": "Did China’s mineral dominance play a role in Trump’s Cuba strikes?",
-          "source": "南华早报 (South China Morning Post)",
-          "source_id": "scmp",
-          "link": "https://www.scmp.com/news/us/article/3379604/did-chinas-mineral-dominance-play-role-trumps-cuba-strikes",
-          "published_at": "2026-12-28T20:57:02+00:00",
-          "score": 43.8
-        },
-        {
-          "id": "27005022662d0a4b6b26cbcd775427ebd3f40d8f",
-          "title": "Physical Origins, Chemical Amplification, and Prebiotic Fixation of Biological Homochirality",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014920/v1",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 48.8
+          "id": "410e3035748559c4a5360f6260bc85bb319189f4",
+          "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c17511",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 56.2
         }
       ]
     },
     {
       "name": "稀土储氢",
-      "heat": 0.8,
+      "heat": 0.65,
       "reports": 2,
       "items": [
         {
@@ -1414,7 +1484,7 @@
     },
     {
       "name": "固态电解质",
-      "heat": 0.61,
+      "heat": 0.5,
       "reports": 4,
       "items": [
         {
@@ -1424,7 +1494,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014806/v2",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 59.1
+          "score": 59.0
         },
         {
           "id": "6788629ec097cb0db3619c07e33ea7b46056d0d5",
@@ -1457,7 +1527,7 @@
     },
     {
       "name": "先进陶瓷",
-      "heat": 0.48,
+      "heat": 0.39,
       "reports": 3,
       "items": [
         {
@@ -1476,7 +1546,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014939/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 55.6
+          "score": 55.5
         },
         {
           "id": "105df680f77fc7630a54a8cac4312043e438f1e9",
@@ -1485,48 +1555,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c22089",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.1
-        }
-      ]
-    },
-    {
-      "name": "二维材料",
-      "heat": 0.25,
-      "reports": 2,
-      "items": [
-        {
-          "id": "6d3bf288475aa771b4b68655dbeb9ff311eff4ed",
-          "title": "I2DM: A Monte Carlo framework for ion irradiation on two-dimensional materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.44573v1",
-          "published_at": "2026-12-28T10:01:00+00:00",
-          "score": 52.1
-        },
-        {
-          "id": "410e3035748559c4a5360f6260bc85bb319189f4",
-          "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c17511",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 56.2
-        }
-      ]
-    },
-    {
-      "name": "高熵材料",
-      "heat": 0.01,
-      "reports": 1,
-      "items": [
-        {
-          "id": "aec819bf03edef0fcd1492c094dd27959bedfe27",
-          "title": "Diversity-Aware Genetic Sampling with Machine Learned Interatomic Potential Aided Generative Low-Energy Structure Search of Chemically Disordered Alloy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40392v1",
-          "published_at": "2026-12-24T06:03:18+00:00",
-          "score": 52.0
+          "score": 69.0
         }
       ]
     }
@@ -1534,9 +1563,18 @@
   "mechanism": [
     {
       "name": "界面与表面",
-      "heat": 28.42,
-      "reports": 101,
+      "heat": 25.42,
+      "reports": 105,
       "items": [
+        {
+          "id": "5d2d4144f93e31db74b810c279fba5f44c794ddd",
+          "title": "Sulfur‐Induced ZnS‐Encapsulated Spinel Enabling Hydrogen Spillover for Nitrate Reduction to Ammonia",
+          "source": "Rare Metals",
+          "source_id": "rare_metals",
+          "link": "https://doi.org/10.1002/rar2.70801",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6
+        },
         {
           "id": "17d3fc33d5e5c7ec9ee997bd8d5e8038d5bb85e1",
           "title": "Investigation of Cu(II) Binding by Human Calprotectin Reveals an Unusual Fluxional Coordination Environment",
@@ -1547,40 +1585,13 @@
           "score": 57.6
         },
         {
-          "id": "e364fae2e16a3fc266fb39ce61810411705b3215",
-          "title": "Surface Hardening Technologies for Hot Forming Dies",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.15407/ufm.27.04.868",
-          "published_at": "2027-11-01T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "d7309109e0ac29bfa071e422deeac5d4b54f2908",
-          "title": "Mapping natural sinkhole susceptibility in Italy: integrating a national inventory with machine learning",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.3301/rol.2026.47",
-          "published_at": "2027-07-01T00:00:00+00:00",
-          "score": 0
-        },
-        {
-          "id": "5c5860b0ddb949bba6c1e386f94a1d02aef09ea6",
-          "title": "Time-Dependent Growth Behavior of Alumina Layers on Aluminum during plasma-Assisted Electrochemical Oxidation in a Plasma–Liquid Interface",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.22075/ppam.2026.41478.1236",
-          "published_at": "2027-05-01T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "5a0cab15201ceec607eb002476f249607b5da0a4",
-          "title": "Low cost photogrammetry as a tool to enhance and preserve fossil collections: an example applied to Pleistocene molluscs from Gravina in Puglia (MurGEopark - Southern Italy)",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.3301/rol.2026.37",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 0
+          "id": "3d3b5a3d489e2a3572a16b86a1044295c60d1bb8",
+          "title": "Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48980v1",
+          "published_at": "2026-12-30T17:54:39+00:00",
+          "score": 53.5
         },
         {
           "id": "8a6a175b19642d6e13daeae31b56d2e7302089b6",
@@ -1589,7 +1600,7 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70803",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 67.4
+          "score": 67.5
         },
         {
           "id": "3f54c2fa7b78caed68249a7071bf67238136a28b",
@@ -1598,7 +1609,52 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70893",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
+        },
+        {
+          "id": "dea3ae89101f80bc3df9ed82abc7eadbe09ae00c",
+          "title": "Theory of the triboelectric series and thermoelectric charging in conductors and insulators at a finite contact",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48383v1",
+          "published_at": "2026-12-30T12:50:03+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "c7c6e29bccab55112e7993bb2b6583fd3396d6f2",
+          "title": "Robust Lifshitz-Reconstructed Quantum Hall States in Bernal-Stacked Tetralayer Graphene",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48349v1",
+          "published_at": "2026-12-30T12:23:49+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "39b1a408f0818af73da80e5b014daba5d65178c0",
+          "title": "Surface Engineering of Layered Indium(I) Iodide for Enhanced Ambient Stability and Light Emission",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48315v1",
+          "published_at": "2026-12-30T12:02:47+00:00",
+          "score": 53.5
+        },
+        {
+          "id": "ba888d21d561ad9a2a42094cacdcdc584c84a42b",
+          "title": "Controlling disorder in monolayers of self-assembled block copolymer micelles",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48199v1",
+          "published_at": "2026-12-30T10:45:35+00:00",
+          "score": 50.1
+        },
+        {
+          "id": "40578f8ccf28bc948a95d7c544491d9a791c1a49",
+          "title": "Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48140v1",
+          "published_at": "2026-12-30T10:02:30+00:00",
+          "score": 64.8
         },
         {
           "id": "5c62d5e08866cd390cffade19ad11e18d425358d",
@@ -1608,6 +1664,15 @@
           "link": "https://doi.org/10.1002/anie-26-25280",
           "published_at": "2026-12-30T00:00:00+00:00",
           "score": 60.6
+        },
+        {
+          "id": "0be77bfd020fb7afcf1677cb1c47b5787003a37d",
+          "title": "Coupled Ballistic, Diffusive, and Viscoelastic Surface Transport under Low-Energy Noble-Gas Irradiation",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47895v1",
+          "published_at": "2026-12-30T07:12:22+00:00",
+          "score": 0
         },
         {
           "id": "97c10a4b477efd36923b192f1d55c2a02816fee2",
@@ -1625,7 +1690,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015199/v1",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 57.6
+          "score": 57.5
         },
         {
           "id": "0cd9f985156d5a46eacd31eb702c1289f61eb2d4",
@@ -1661,7 +1726,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46898v1",
           "published_at": "2026-12-29T16:31:55+00:00",
-          "score": 55.1
+          "score": 55.0
         },
         {
           "id": "48d0fd2014e52ca23f226b446fd2df2d4312cd1e",
@@ -1679,7 +1744,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46576v1",
           "published_at": "2026-12-29T13:22:57+00:00",
-          "score": 56.6
+          "score": 56.5
         },
         {
           "id": "f62b696a3e9a0c43027cebfcf687783d643dcaed",
@@ -1706,7 +1771,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c08163",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "72a8671fbb97bee1d3ba41d6e309c4e8ece5d309",
@@ -1733,7 +1798,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20512",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "0115f3ea78198f3d74f09ca760a07a1a14317a9e",
@@ -1742,7 +1807,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46342v1",
           "published_at": "2026-12-29T10:21:12+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "db9a7d1365ee68f03b1cad5df16d234bdebdaf1b",
@@ -1769,7 +1834,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24546",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "0e73d2aedc173a11fb5dadd2189bc06cef429520",
@@ -1787,7 +1852,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.45744v1",
           "published_at": "2026-12-29T01:26:31+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "9e16daec5f205cf6d20e906e5742f1c25ee2578b",
@@ -1886,7 +1951,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.45240v1",
           "published_at": "2026-12-28T17:47:58+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "0cc36cbd8a4f0e5c6684d1758a9e82c91e9f2846",
@@ -1895,7 +1960,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.44959v1",
           "published_at": "2026-12-28T14:52:48+00:00",
-          "score": 55.6
+          "score": 55.5
         },
         {
           "id": "16f470cb58fdeb3be6f3aeb9517fa33bc36b705d",
@@ -1922,7 +1987,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c19542",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "0fbc0d3d4fa84ea620666e23763a4c3e09c22044",
@@ -1940,7 +2005,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c16030",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "00292c19531e2dc0d1f29dce1ddbe2c353523a0a",
@@ -1949,7 +2014,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/adma.76305",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "6ffa35c8ca2705dd7f32be14d6718fad5bcaedbd",
@@ -1967,7 +2032,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c18852",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "5dcadac4be9729fa7247af439ae4380c26d18b7d",
@@ -1976,7 +2041,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17847",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 70.6
+          "score": 70.5
         },
         {
           "id": "53ba252e81d30c11452135ef61f4de4ab06b8f48",
@@ -2003,7 +2068,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27203",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 64.1
+          "score": 64.0
         },
         {
           "id": "edeca30db154e1667ff6c527f513cd9af588be1c",
@@ -2012,7 +2077,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3046108",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "951654a281af195ec12a0c77f2d76c1beb6a2c42",
@@ -2030,7 +2095,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.9388943",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "6788629ec097cb0db3619c07e33ea7b46056d0d5",
@@ -2048,7 +2113,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3593858",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "76216c1ed010ca3e2b3115446d57e17bafc58580",
@@ -2120,7 +2185,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014019/v3",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "344371ef66ae3f314eb23c68c13422b945c4ebb9",
@@ -2147,7 +2212,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014908/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "6fd31f2ba63ae825a46f93238e6a7ca3c6efbb65",
@@ -2183,7 +2248,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.43823v1",
           "published_at": "2026-12-27T17:32:03+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "19f3ed10549b6bda60a7702467ed49bd4398ec60",
@@ -2201,7 +2266,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 58.4
+          "score": 58.5
         },
         {
           "id": "bf1db0c8cee53641daa12722abcefe74dfe72fc8",
@@ -2237,7 +2302,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014907/v1",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "9616ce8cb8ee04da74494cbb082a9cb1db2cdd2e",
@@ -2273,7 +2338,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c19084",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "32ce3cc0ff549d762e61b8ac5e1bb9b57b6be000",
@@ -2291,7 +2356,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/adma.75979",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "105df680f77fc7630a54a8cac4312043e438f1e9",
@@ -2300,7 +2365,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c22089",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "15117d8023b4d86861a3317fa2bf3f35004c93d6",
@@ -2309,7 +2374,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.7411477",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.4
+          "score": 69.5
         },
         {
           "id": "d5eadc1e0f3d5860878de4623b74e5e020e6af06",
@@ -2318,7 +2383,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.4153690",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 58.8
+          "score": 58.9
         },
         {
           "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
@@ -2354,7 +2419,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24458",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
+          "score": 63.0
         },
         {
           "id": "57d59e2050d46438096c92ff2a0220f8784d605b",
@@ -2363,7 +2428,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c18971",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "25a9deb647922d9fbb75d93e9ce351bc616037c6",
@@ -2372,7 +2437,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.41290v1",
           "published_at": "2026-12-24T17:23:38+00:00",
-          "score": 66.1
+          "score": 66.0
         },
         {
           "id": "9a60a20ab0d969700cd6cbbe8a8846d85a472aae",
@@ -2381,7 +2446,43 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.41179v1",
           "published_at": "2026-12-24T16:01:25+00:00",
-          "score": 53.6
+          "score": 53.5
+        },
+        {
+          "id": "5a0cab15201ceec607eb002476f249607b5da0a4",
+          "title": "Low cost photogrammetry as a tool to enhance and preserve fossil collections: an example applied to Pleistocene molluscs from Gravina in Puglia (MurGEopark - Southern Italy)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.3301/rol.2026.37",
+          "published_at": "2026-12-24T15:19:56.649527+00:00",
+          "score": 0
+        },
+        {
+          "id": "5c5860b0ddb949bba6c1e386f94a1d02aef09ea6",
+          "title": "Time-Dependent Growth Behavior of Alumina Layers on Aluminum during plasma-Assisted Electrochemical Oxidation in a Plasma–Liquid Interface",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.22075/ppam.2026.41478.1236",
+          "published_at": "2026-12-24T15:19:56.649334+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "d7309109e0ac29bfa071e422deeac5d4b54f2908",
+          "title": "Mapping natural sinkhole susceptibility in Italy: integrating a national inventory with machine learning",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.3301/rol.2026.47",
+          "published_at": "2026-12-24T15:19:56.649127+00:00",
+          "score": 0
+        },
+        {
+          "id": "e364fae2e16a3fc266fb39ce61810411705b3215",
+          "title": "Surface Hardening Technologies for Hot Forming Dies",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.15407/ufm.27.04.868",
+          "published_at": "2026-12-24T15:19:56.648823+00:00",
+          "score": 57.6
         },
         {
           "id": "3645b0a2f99368cf66bdcbff20cd223131802f8d",
@@ -2390,7 +2491,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.40793v1",
           "published_at": "2026-12-24T11:14:42+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "852dfc3040c9ba938b70ac616a3b3da72f847a2d",
@@ -2409,76 +2510,22 @@
           "link": "http://arxiv.org/abs/2612.40667v1",
           "published_at": "2026-12-24T09:34:38+00:00",
           "score": 63.4
-        },
-        {
-          "id": "e3e52cf8aff4a96dc9e4bcf0afebbd015315f837",
-          "title": "Commutative algebra decodes the structural origins of gas adsorption and diffusion in porous materials",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40482v1",
-          "published_at": "2026-12-24T07:29:49+00:00",
-          "score": 52.1
-        },
-        {
-          "id": "5fc524c9ec48585a194229b200dd535cbe41bd03",
-          "title": "Site-Selective Spin Cancellation and Strain-Tunable Surface Spin Texture in ZrTe5",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40276v1",
-          "published_at": "2026-12-24T04:09:26+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "a90f2a15b6e548a0d1619b386503a2481b1c5fe9",
-          "title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40237v1",
-          "published_at": "2026-12-24T03:26:56+00:00",
-          "score": 55.6
-        },
-        {
-          "id": "1380c7f9eb27bf8535e763f6b566255607e5dbf6",
-          "title": "Electrostatic magic for flat-band regeneration in rhombohedral graphene",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40179v1",
-          "published_at": "2026-12-24T02:11:49+00:00",
-          "score": 53.6
         }
       ]
     },
     {
       "name": "合成与制备",
-      "heat": 22.44,
-      "reports": 74,
+      "heat": 19.62,
+      "reports": 79,
       "items": [
         {
-          "id": "55a8c6e6dfac3c0b571e98c4658d0a422fdbcb33",
-          "title": "Synthesis of noncanonical PtdInsP3 by Streptomyces inositol phosphate kinase triggers cell death",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.1042/bcj20260590",
-          "published_at": "2027-12-10T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "6b3ce57b57d69fa2b6b6de6cc9d2b0bdcd45ef58",
-          "title": "Synergistic integration of nanostructured catalysts and MXene membranes for the energy-water nexus: a critical review of engineering scalability and circular economy pathways",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.14295/bjs.v6i3.962",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
-          "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 61.1
+          "id": "7b4a6990004e5f4c63e46eb0f65dc8222f2d50d2",
+          "title": "三维全镍普鲁士蓝类似物首次合成",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html",
+          "published_at": "2026-12-31T02:51:17.478695+00:00",
+          "score": 46.4
         },
         {
           "id": "cfa56bb4231298fa6c125e6741ff42b0e772df7a",
@@ -2487,7 +2534,34 @@
           "source_id": "stdaily",
           "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html",
           "published_at": "2026-12-31T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
+        },
+        {
+          "id": "a1b69949172b997e99913a1ea7c7354808d52cc8",
+          "title": "三维全镍普鲁士蓝类似物首次合成",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "http://news.sciencenet.cn/htmlnews/2026/12/577166.shtm",
+          "published_at": "2026-12-31T07:03:55.687960+00:00",
+          "score": 45.1
+        },
+        {
+          "id": "c5f76c329864a83fd0bde74e458d2919c0243750",
+          "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48995v1",
+          "published_at": "2026-12-30T17:58:47+00:00",
+          "score": 54.6
+        },
+        {
+          "id": "b5f719ea6f7fb18a5627d03f05b07a70e1b2c7cb",
+          "title": "三维全镍普鲁士蓝类似物首次合成",
+          "source": "科学网",
+          "source_id": "sciencenet",
+          "link": "https://news.sciencenet.cn/htmlnews/2026/12/577166.shtm",
+          "published_at": "2026-12-31T02:50:02.034662+00:00",
+          "score": 45.1
         },
         {
           "id": "3f54c2fa7b78caed68249a7071bf67238136a28b",
@@ -2496,7 +2570,7 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70893",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "19414c437e5ffbe339b2e16881b849d097faf6a1",
@@ -2505,7 +2579,7 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70819",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "77e8b74670a83ced7ce9d567738db9c4d99e718f",
@@ -2544,6 +2618,15 @@
           "score": 68.2
         },
         {
+          "id": "4f770d11952c6646b8b453fa7b17c17342a347f2",
+          "title": "Generative screening, symmetry-aware membership, and device-level evaluation of six-member-ring MoS2 polytypes",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15010769/v2",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 55.1
+        },
+        {
           "id": "baaf9707b3613f062b33449106c4feecaf28b268",
           "title": "Thermodynamically Chirality-Switchable Macromolecular Phosphoramidite Ligands for Asymmetric Synthesis on the Basis of a 1,1′-Biaryl-2,2′diol Motif Fused with the Main Chain of Helical Poly(quinoxaline-2,3-diyl)",
           "source": "ChemRxiv",
@@ -2559,7 +2642,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015199/v1",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 57.6
+          "score": 57.5
         },
         {
           "id": "b12d735b216002b629a15079e00c2c09182bc987",
@@ -2568,7 +2651,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015204/v1",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "d0e549da8765e5eae669c57aba08519bae50250b",
@@ -2577,7 +2660,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15009069/v3",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "02524740a3fa4c723538943815bfde9d368cc17a",
@@ -2604,7 +2687,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "60bdd34ce488001395a836ef19e0bb800d0e9fa5",
@@ -2613,7 +2696,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c07710",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "a7a721d73135baa070153dc16c2e203448a10bb9",
@@ -2622,7 +2705,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20512",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "1972f13c9aebce5c40c1b044f5bd67526a815002",
@@ -2649,7 +2732,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "665b7e93b4929f18472ebe4b6f2462e157327243",
@@ -2659,6 +2742,15 @@
           "link": "https://doi.org/10.1002/anie.8259710",
           "published_at": "2026-12-29T00:00:00+00:00",
           "score": 60.6
+        },
+        {
+          "id": "6b3ce57b57d69fa2b6b6de6cc9d2b0bdcd45ef58",
+          "title": "Synergistic integration of nanostructured catalysts and MXene membranes for the energy-water nexus: a critical review of engineering scalability and circular economy pathways",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.14295/bjs.v6i3.962",
+          "published_at": "2026-12-29T08:54:35.166461+00:00",
+          "score": 57.6
         },
         {
           "id": "1e7b98a1ce8fe57cad2c342ca084fff0370d5025",
@@ -2685,7 +2777,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015090/v1",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "d8ff0b142f99661ffd344fea257484fae3b10003",
@@ -2703,7 +2795,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015098/v1",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 56.6
+          "score": 56.5
         },
         {
           "id": "873fe05d42302aca519015835532f48f9d95d1ea",
@@ -2721,7 +2813,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015093/v1",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 56.6
+          "score": 56.5
         },
         {
           "id": "5e2c2d260adcc5d394b13e382bb207a0e08a9aba",
@@ -2748,7 +2840,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.44959v1",
           "published_at": "2026-12-28T14:52:48+00:00",
-          "score": 55.6
+          "score": 55.5
         },
         {
           "id": "68d009ae196a08fe9b60234725e21aac134ad147",
@@ -2775,7 +2867,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3046108",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "39918e01d64d01c263964501445fac42fc5e3b77",
@@ -2847,7 +2939,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014931/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "3a85e9446ffc0340f26e7cf3b624d7285a95dcb5",
@@ -2928,7 +3020,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014907/v1",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "79d44a1172fc3e125afb0cb0462ff0e1b770684d",
@@ -2937,7 +3029,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "a575b8d563f4c7e307fe3d742df9ee1ebee8f783",
@@ -2955,7 +3047,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20475",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
+          "score": 63.0
         },
         {
           "id": "26c9fb72088b9e6479902050ae595a7d4239429a",
@@ -2973,7 +3065,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/adma.75979",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "105df680f77fc7630a54a8cac4312043e438f1e9",
@@ -2982,7 +3074,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c22089",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "6969e2fe75150fbd8c4294f53d674b834534d990",
@@ -3036,7 +3128,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "b995ffca87c7c72fa7d58f9e59155e48d45c99be",
@@ -3063,7 +3155,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17593",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "0773cdcb6a354257b634f648e586f9c991595d77",
@@ -3081,7 +3173,25 @@
           "source_id": "xinhua",
           "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
+        },
+        {
+          "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
+          "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
+          "published_at": "2026-12-24T15:19:56.649550+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "55a8c6e6dfac3c0b571e98c4658d0a422fdbcb33",
+          "title": "Synthesis of noncanonical PtdInsP3 by Streptomyces inositol phosphate kinase triggers cell death",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.1042/bcj20260590",
+          "published_at": "2026-12-24T15:19:56.648520+00:00",
+          "score": 57.6
         },
         {
           "id": "28208cdafcc013146dd0ee3494b245ad378ef456",
@@ -3123,35 +3233,26 @@
     },
     {
       "name": "表征方法",
-      "heat": 20.84,
-      "reports": 70,
+      "heat": 17.67,
+      "reports": 73,
       "items": [
         {
-          "id": "dbdffe1a995eeda3d87a7b10ef783bf2fb99bb4f",
-          "title": "Electrochemical Performance of Electrodeposited Carbon at various Current Densities as Anode Material for Lithium-ion Batteries (LIBs)",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.66514/ssst35-1-11-28",
-          "published_at": "2027-06-01T00:00:00+00:00",
-          "score": 60.6
+          "id": "050e3277302ae9d35fcb3129c0c29cad8e003933",
+          "title": "Tip-enhanced vibrational and electronic coupling in a twisted ReS2/ReSe2 heterostructure",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48767v1",
+          "published_at": "2026-12-30T16:19:19+00:00",
+          "score": 50.1
         },
         {
-          "id": "cfa1bc8e5e5adfed59973026e18bbf029267b9e9",
-          "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.22075/ppam.2026.41152.1226",
-          "published_at": "2027-05-01T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
-          "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 61.1
+          "id": "e2bc785c6d05c0575cfc220067f9a9269f366900",
+          "title": "RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48708v1",
+          "published_at": "2026-12-30T15:57:39+00:00",
+          "score": 0
         },
         {
           "id": "8a6a175b19642d6e13daeae31b56d2e7302089b6",
@@ -3160,7 +3261,7 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70803",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 67.4
+          "score": 67.5
         },
         {
           "id": "19414c437e5ffbe339b2e16881b849d097faf6a1",
@@ -3169,7 +3270,34 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70819",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
+        },
+        {
+          "id": "8af2b1c1db9406c8c0847f8f1e845556828758a0",
+          "title": "Ultrafast all-optical chiral control of an atomically thin lens",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48400v1",
+          "published_at": "2026-12-30T13:05:21+00:00",
+          "score": 0
+        },
+        {
+          "id": "39b1a408f0818af73da80e5b014daba5d65178c0",
+          "title": "Surface Engineering of Layered Indium(I) Iodide for Enhanced Ambient Stability and Light Emission",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48315v1",
+          "published_at": "2026-12-30T12:02:47+00:00",
+          "score": 53.5
+        },
+        {
+          "id": "a81d3dc75d38de9f56b28b72290ee2efb66e826d",
+          "title": "Pauli blockade as an optical selection rule: Shift-current spectroscopy of the valley phase in silicon quantum dots",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48166v1",
+          "published_at": "2026-12-30T10:19:47+00:00",
+          "score": 50.1
         },
         {
           "id": "b12d735b216002b629a15079e00c2c09182bc987",
@@ -3178,7 +3306,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015204/v1",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "aa424f1afdd32853b97b3a4f2e7ad1105da04880",
@@ -3196,7 +3324,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15009069/v3",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "89fff0043d4c52a3f74bae697270843dd14b654f",
@@ -3205,7 +3333,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.47057v1",
           "published_at": "2026-12-29T17:56:20+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "cc2fd6168fd9753f8467705e30ac9e39427918f7",
@@ -3223,7 +3351,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "717663dbaa33430169ee61d5b50490c09721989d",
@@ -3232,7 +3360,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46898v1",
           "published_at": "2026-12-29T16:31:55+00:00",
-          "score": 55.1
+          "score": 55.0
         },
         {
           "id": "bda7d5c51d2595518309dc3bf72870a868c01b6b",
@@ -3241,7 +3369,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46440v1",
           "published_at": "2026-12-29T11:43:20+00:00",
-          "score": 58.4
+          "score": 58.5
         },
         {
           "id": "58a667cc2d0d366aea4fb599365139ad38024e3a",
@@ -3250,7 +3378,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c08642",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "a0f9b087eb337317c740afc11ce71ec9670cd7e7",
@@ -3259,7 +3387,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "c853dcf625b6134fb879221d5bb4ef4ff1c2c8a3",
@@ -3295,7 +3423,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46342v1",
           "published_at": "2026-12-29T10:21:12+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "afd70da574c0028d5396a853bb2642222d05b515",
@@ -3322,7 +3450,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "d7d64f62792444d0f50cdb5755fbdd1c8ecaf565",
@@ -3340,7 +3468,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24236",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "b09426b1e2d6bd27e1b397fa16a029033caef60d",
@@ -3358,7 +3486,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.45744v1",
           "published_at": "2026-12-29T01:26:31+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "7f21f61fed0a0aa657a9a0982f34f21b736526b6",
@@ -3394,7 +3522,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015090/v1",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "62ea438e846078b424528f00dbfbbe110424d8d7",
@@ -3403,7 +3531,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014806/v2",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 59.1
+          "score": 59.0
         },
         {
           "id": "d555caba9f2d15078c15121a261dcebf223dd764",
@@ -3430,7 +3558,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015093/v1",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 56.6
+          "score": 56.5
         },
         {
           "id": "e568550b13bee37661adfbce2c86c86272c84e7b",
@@ -3448,7 +3576,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.45240v1",
           "published_at": "2026-12-28T17:47:58+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "519a39ba4ef90c93468c40dc4a0632721da110f6",
@@ -3457,7 +3585,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.44932v1",
           "published_at": "2026-12-28T14:38:11+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "198141b39c9eb34ac785cd0d47972e4747667b25",
@@ -3475,7 +3603,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c16030",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "9abf5b594a66540c6bc9e5835812fd0af1275bd1",
@@ -3484,7 +3612,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c18852",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "07cfcb0018049251e62342b17110544bb648b4a5",
@@ -3493,7 +3621,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27203",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 64.1
+          "score": 64.0
         },
         {
           "id": "a55f32411ab6548dd9a952c71f8867edd6226d12",
@@ -3520,7 +3648,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014931/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "71170a263cc546427294c28d1747f977e0f63f2d",
@@ -3538,7 +3666,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014939/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 55.6
+          "score": 55.5
         },
         {
           "id": "ba16828acb1a5054c4cc2a294c7062053b485887",
@@ -3565,7 +3693,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014908/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "b768de8164176fb744956243fdd2d6be68bd2532",
@@ -3592,7 +3720,16 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.43466v1",
           "published_at": "2026-12-27T11:34:38+00:00",
-          "score": 53.6
+          "score": 53.5
+        },
+        {
+          "id": "dbdffe1a995eeda3d87a7b10ef783bf2fb99bb4f",
+          "title": "Electrochemical Performance of Electrodeposited Carbon at various Current Densities as Anode Material for Lithium-ion Batteries (LIBs)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.66514/ssst35-1-11-28",
+          "published_at": "2026-12-27T08:42:08.786751+00:00",
+          "score": 60.6
         },
         {
           "id": "cc9e7b6afad4072604fb06bb7016b77287e07422",
@@ -3610,7 +3747,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 58.4
+          "score": 58.5
         },
         {
           "id": "3411cf4b66e0e216c758b76a1d065fa8ec97a52f",
@@ -3619,7 +3756,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014896/v1",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "ac45632062a0c4fd10aa10497b06c6cfd88d877c",
@@ -3655,7 +3792,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.7411477",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.4
+          "score": 69.5
         },
         {
           "id": "1c0c7939a4db4d3f6b6ae86e352bf0613a5a97b6",
@@ -3691,7 +3828,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.41290v1",
           "published_at": "2026-12-24T17:23:38+00:00",
-          "score": 66.1
+          "score": 66.0
         },
         {
           "id": "af60d7b8b08feb7afa3eb1be055c08de5d4ea2ae",
@@ -3701,6 +3838,24 @@
           "link": "http://arxiv.org/abs/2612.41265v1",
           "published_at": "2026-12-24T17:06:58+00:00",
           "score": 50.1
+        },
+        {
+          "id": "f8ac3657b7f57a1677c98db264184edbc91b81fb",
+          "title": "Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.22034/jeecp.2026.2090185.1036",
+          "published_at": "2026-12-24T15:19:56.649550+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "cfa1bc8e5e5adfed59973026e18bbf029267b9e9",
+          "title": "Characterization of Tungsten Carbide and Bismuth Tungstate Nanostructured Composites for High-Energy Photon Attenuation",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.22075/ppam.2026.41152.1226",
+          "published_at": "2026-12-24T15:19:56.649380+00:00",
+          "score": 57.6
         },
         {
           "id": "fd08ab7ab289212869046d4d00f4e8acf473d7e3",
@@ -3727,7 +3882,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.40793v1",
           "published_at": "2026-12-24T11:14:42+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "7df760404860a72955b27a03c1371f0866050bf1",
@@ -3737,31 +3892,13 @@
           "link": "http://arxiv.org/abs/2612.40736v1",
           "published_at": "2026-12-24T10:38:01+00:00",
           "score": 52.1
-        },
-        {
-          "id": "40c41ecb2b052dd25a953c8b1afa770ad0ebcc67",
-          "title": "Laser Spot Geometry Engineering for In-Situ Stoichiometry Tuning in Pulsed Laser Deposition",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40238v1",
-          "published_at": "2026-12-24T03:27:42+00:00",
-          "score": 50.1
-        },
-        {
-          "id": "1380c7f9eb27bf8535e763f6b566255607e5dbf6",
-          "title": "Electrostatic magic for flat-band regeneration in rhombohedral graphene",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40179v1",
-          "published_at": "2026-12-24T02:11:49+00:00",
-          "score": 53.6
         }
       ]
     },
     {
       "name": "催化机理",
-      "heat": 16.23,
-      "reports": 36,
+      "heat": 15.47,
+      "reports": 37,
       "items": [
         {
           "id": "d0ce9f361e8952766d12d00610fb547f69a36bdc",
@@ -3800,6 +3937,15 @@
           "score": 63.4
         },
         {
+          "id": "3d3b5a3d489e2a3572a16b86a1044295c60d1bb8",
+          "title": "Slender Diffusion Theory for Reactive Fibres I: Generalisation to Complex Reaction Kinetics",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48980v1",
+          "published_at": "2026-12-30T17:54:39+00:00",
+          "score": 53.5
+        },
+        {
           "id": "1eba197f089d433b7f8cc2ff10c79e98bdc982f1",
           "title": "The baseline problem in programmable catalysis: a review of reporting practice.",
           "source": "ChemRxiv",
@@ -3815,7 +3961,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c08642",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "a0f9b087eb337317c740afc11ce71ec9670cd7e7",
@@ -3824,7 +3970,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "006b0689bd4dbedaab4be80759a4f2617095c890",
@@ -3833,7 +3979,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c08163",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "60bdd34ce488001395a836ef19e0bb800d0e9fa5",
@@ -3842,7 +3988,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/acscatal.6c07710",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "afd70da574c0028d5396a853bb2642222d05b515",
@@ -3860,7 +4006,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-27377",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "bce556dc514b244850b08d0f608e8f22e714cbdd",
@@ -3869,7 +4015,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24236",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 67.1
+          "score": 67.0
         },
         {
           "id": "699d3e3d3b0de5abf3e2ddd7d03f149ab73ec5dd",
@@ -3878,7 +4024,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015098/v1",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 56.6
+          "score": 56.5
         },
         {
           "id": "0acf5ef13156a77dd0caef4211514af24def1678",
@@ -3896,7 +4042,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20881",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "a55f32411ab6548dd9a952c71f8867edd6226d12",
@@ -3923,7 +4069,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014955/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "f1781300259ad547552df28cbb32af82b848d8c9",
@@ -3941,7 +4087,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014896/v1",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "8a04cc96b60d04dac9e60801dc735ea72de558e8",
@@ -3968,7 +4114,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
@@ -3977,7 +4123,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20475",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
+          "score": 63.0
         },
         {
           "id": "33ca72a6dac51ca2f7e7c2132683bdc29a43b18a",
@@ -3986,7 +4132,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c19084",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "3c7a1df92778b5905d7cf130cae999a78a2543f8",
@@ -4004,7 +4150,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.7411477",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 69.4
+          "score": 69.5
         },
         {
           "id": "806cc1e25a29f1c64c791b71f73d5ccfb18ef53c",
@@ -4013,7 +4159,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3614045",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "1b8198b74b1d1af1422dd4abc7052499c5b07ddb",
@@ -4031,7 +4177,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c18971",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "e2f364dd85d053f52fb2b2cf5b1dff79cd899b2f",
@@ -4040,7 +4186,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17593",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "a10a26aa32243f4cd48f82376fc0c802309ef5cf",
@@ -4067,7 +4213,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.41179v1",
           "published_at": "2026-12-24T16:01:25+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "972e52c4bcdd330572c1dc2962863307f75a0499",
@@ -4091,17 +4237,35 @@
     },
     {
       "name": "缺陷与掺杂",
-      "heat": 10.3,
-      "reports": 34,
+      "heat": 10.0,
+      "reports": 36,
       "items": [
         {
-          "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
-          "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.15407/ufm.27.04.673",
-          "published_at": "2027-11-01T00:00:00+00:00",
-          "score": 59.1
+          "id": "f9ba625dec36feee62516c2cc3b0f4b7d5f56ad2",
+          "title": "Electronic Modulation of Ni(OH)₂ Nanosheets via Fe, S co‐Doping to Enable High Efficiency for Oxygen Evolution and Electrochemical Water Splitting",
+          "source": "Rare Metals",
+          "source_id": "rare_metals",
+          "link": "https://doi.org/10.1002/rar2.70840",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "40578f8ccf28bc948a95d7c544491d9a791c1a49",
+          "title": "Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48140v1",
+          "published_at": "2026-12-30T10:02:30+00:00",
+          "score": 64.8
+        },
+        {
+          "id": "5982ea1b46156202ffadc3ff9bd1b5c5ba9c88df",
+          "title": "Temperature-Dependent Conductivity and Activation Energies of Charged Domain Walls in Lithium Niobate Thin Films",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47600v1",
+          "published_at": "2026-12-30T02:28:12+00:00",
+          "score": 53.1
         },
         {
           "id": "66c45971a3e5b035f4a6158d1aa22f64a9cba7f0",
@@ -4137,7 +4301,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.47057v1",
           "published_at": "2026-12-29T17:56:20+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "39871a4fc12197f6ca2108746eeb5bb3de63846c",
@@ -4164,7 +4328,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46576v1",
           "published_at": "2026-12-29T13:22:57+00:00",
-          "score": 56.6
+          "score": 56.5
         },
         {
           "id": "64a68f327daac10707f3963f51938cbdf2950a3d",
@@ -4209,7 +4373,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46342v1",
           "published_at": "2026-12-29T10:21:12+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "c69c7c54c9304613440bf5895d74442ea69a0ffc",
@@ -4254,7 +4418,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.45240v1",
           "published_at": "2026-12-28T17:47:58+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "00292c19531e2dc0d1f29dce1ddbe2c353523a0a",
@@ -4263,7 +4427,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/adma.76305",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "6d3bf288475aa771b4b68655dbeb9ff311eff4ed",
@@ -4290,7 +4454,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.9388943",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "a55f32411ab6548dd9a952c71f8867edd6226d12",
@@ -4308,7 +4472,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014939/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 55.6
+          "score": 55.5
         },
         {
           "id": "bbf9a3e65d441500267b803e52e6dfee3ccc2ffd",
@@ -4326,7 +4490,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.43823v1",
           "published_at": "2026-12-27T17:32:03+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "5e99aa88cde9509f02a7614053a7c72ded4a283c",
@@ -4335,7 +4499,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.43466v1",
           "published_at": "2026-12-27T11:34:38+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "a79e4d2779ebf6c9abe8b07105f4eb0a86db9484",
@@ -4392,30 +4556,21 @@
           "score": 50.1
         },
         {
-          "id": "a90f2a15b6e548a0d1619b386503a2481b1c5fe9",
-          "title": "Surface Doping Driven Electronic Modulation and Charge Transfer in P3HT/Biphenylene Hybrid Heterostructures",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40237v1",
-          "published_at": "2026-12-24T03:26:56+00:00",
-          "score": 55.6
+          "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
+          "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.15407/ufm.27.04.673",
+          "published_at": "2026-12-24T15:19:56.648894+00:00",
+          "score": 59.1
         }
       ]
     },
     {
       "name": "离子输运",
-      "heat": 5.96,
+      "heat": 3.88,
       "reports": 19,
       "items": [
-        {
-          "id": "f9ad7293762928774a3832fbaac1fbe0957d0daa",
-          "title": "Population Growth and Urban Expansion in Noida City",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.5281/zenodo.21477882",
-          "published_at": "2027-07-15T00:00:00+00:00",
-          "score": 0
-        },
         {
           "id": "8a6a175b19642d6e13daeae31b56d2e7302089b6",
           "title": "Synergistic Electronic Transport, Orbital Coupling, and Interfacial Stabilization in MoS₂ /MoO₃ /MXene Ternary Heterostructures for Enhanced Lithium‐Ion Storage",
@@ -4423,7 +4578,7 @@
           "source_id": "rare_metals",
           "link": "https://doi.org/10.1002/rar2.70803",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 67.4
+          "score": 67.5
         },
         {
           "id": "387079254aaee8d6c3cadedda4185b8fa516c2d2",
@@ -4459,7 +4614,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24546",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 61.1
+          "score": 61.0
         },
         {
           "id": "0caa37e79625efced5bc87f89ea437069c0aab63",
@@ -4477,7 +4632,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014806/v2",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 59.1
+          "score": 59.0
         },
         {
           "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
@@ -4504,7 +4659,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c19542",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 69.1
+          "score": 69.0
         },
         {
           "id": "f0eddb845c7944b9bc57932af5b391306417b7b5",
@@ -4522,7 +4677,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3593858",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "7165ae7ba389fc2af4f7d575c5c5f1feb4c3a346",
@@ -4531,7 +4686,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014955/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "84d9c3b4326798dc3e17eec1ecd17d042e3ab2b1",
@@ -4540,7 +4695,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014019/v3",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 53.6
+          "score": 53.5
         },
         {
           "id": "b7422e6086c9ed0c152e7b8e8d870ea5194d2d32",
@@ -4567,7 +4722,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1002/adma.75979",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 64.4
+          "score": 64.5
         },
         {
           "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
@@ -4576,13 +4731,22 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie-26-24458",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
+          "score": 63.0
+        },
+        {
+          "id": "f9ad7293762928774a3832fbaac1fbe0957d0daa",
+          "title": "Population Growth and Urban Expansion in Noida City",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.5281/zenodo.21477882",
+          "published_at": "2026-12-24T15:19:56.649002+00:00",
+          "score": 0
         }
       ]
     },
     {
       "name": "相变与结构演化",
-      "heat": 1.67,
+      "heat": 1.36,
       "reports": 7,
       "items": [
         {
@@ -4592,7 +4756,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46440v1",
           "published_at": "2026-12-29T11:43:20+00:00",
-          "score": 58.4
+          "score": 58.5
         },
         {
           "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
@@ -4601,7 +4765,7 @@
           "source_id": "stdaily",
           "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
         },
         {
           "id": "64e4abaa5c1e3b4b2bd2c600785bf4ef8273a98f",
@@ -4610,7 +4774,7 @@
           "source_id": "chinanews",
           "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
         },
         {
           "id": "519a39ba4ef90c93468c40dc4a0632721da110f6",
@@ -4619,7 +4783,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.44932v1",
           "published_at": "2026-12-28T14:38:11+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "7751c8ba37e31bbd44e5320ef9091100f8c96f75",
@@ -4637,7 +4801,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17847",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 70.6
+          "score": 70.5
         },
         {
           "id": "fc255b7dd3f6a807276e9eac21c00c3020f8d1f7",
@@ -4652,7 +4816,7 @@
     },
     {
       "name": "4f 电子与晶场",
-      "heat": 1.6,
+      "heat": 1.3,
       "reports": 5,
       "items": [
         {
@@ -4662,7 +4826,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "bda7d5c51d2595518309dc3bf72870a868c01b6b",
@@ -4671,7 +4835,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46440v1",
           "published_at": "2026-12-29T11:43:20+00:00",
-          "score": 58.4
+          "score": 58.5
         },
         {
           "id": "b96de57383039bc0a411b57a6c7c56ae205f7151",
@@ -4689,7 +4853,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20881",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "6d4be346d01fdef6e7c2019fe56f6dfeb1c0b708",
@@ -4698,7 +4862,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
           "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 58.4
+          "score": 58.5
         }
       ]
     }
@@ -4706,7 +4870,7 @@
   "institution": [
     {
       "name": "工信部",
-      "heat": 34.57,
+      "heat": 32.74,
       "reports": 18,
       "items": [
         {
@@ -4875,7 +5039,7 @@
     },
     {
       "name": "商务部",
-      "heat": 9.5,
+      "heat": 9.01,
       "reports": 8,
       "items": [
         {
@@ -4954,9 +5118,36 @@
     },
     {
       "name": "中国新闻网",
-      "heat": 6.3,
-      "reports": 31,
+      "heat": 7.49,
+      "reports": 34,
       "items": [
+        {
+          "id": "5c248cec124da50e4aaf6768e9e15b95ad7c948a",
+          "title": "美出口管制法案损人害己",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "d44d33078975ff91f512b7b70d5cc2cd605cec77",
+          "title": "废旧电池如何从千家万户回到生产线？",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757717.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "d95ed37a6190f35c7db6889e0fc29ca066b8ec98",
+          "title": "A股开盘：超3000只个股飘绿，三大指数集体低开；贵金属、半导体、通信设备下跌；软件、互联网飘红 2026年最后一个交易日(31日)，A股三大指数集体低开。Wind数据显示，沪指跌0.15%，深证成指...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757692.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 49.0
+        },
         {
           "id": "b511ca9e3d608dc25f4beb2ebd27fbebcd836a40",
           "title": "中新网南京12月30日电 (刘洋 徐珊珊)12月30日，中远海运特运5万吨级半潜船“祥瑞口”轮在太仓港国际集装箱码头完成储能柜、箱变柜等新能源设备装船，正式启航奔赴地中海。 电网“超级充...",
@@ -5036,7 +5227,7 @@
           "source_id": "chinanews",
           "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
         },
         {
           "id": "2e719584233e2eee7236aa0c6cb92078bd8e2dd8",
@@ -5239,114 +5430,28 @@
       ]
     },
     {
-      "name": "科技日报",
-      "heat": 4.16,
-      "reports": 8,
-      "items": [
-        {
-          "id": "cfa56bb4231298fa6c125e6741ff42b0e772df7a",
-          "title": "三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html",
-          "published_at": "2026-12-31T00:00:00+00:00",
-          "score": 46.3
-        },
-        {
-          "id": "a755806399ceb40d30d48493ea4f3c2ac9ed0932",
-          "title": "深瞳丨装机超煤电，光伏产业迎来转型拐点",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638813.html",
-          "published_at": "2026-12-31T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "bfce06fcfcb027b7d53449d291330ff345c1afde",
-          "title": "人工设计蛋白质能在原子层级引导矿物生长，为按需编程并搭建新材料提供可行路径",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gjxw/2026-12/30/content_637912.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 45.4
-        },
-        {
-          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
-          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 46.3
-        },
-        {
-          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
-          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "00ced3a2cac98ac8c5c05873af4bd0898bf5cf80",
-          "title": "《材料展望（英文）》：布局多元化前瞻性材料原创研究",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gjxw/2026-12/28/content_636150.html",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
-          "title": "锂电池储能柜铁路试运在渝开启",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 43.0
-        }
-      ]
-    },
-    {
-      "name": "市场监管总局",
-      "heat": 3.97,
-      "reports": 2,
-      "items": [
-        {
-          "id": "805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "工业和信息化部",
-          "source_id": "miit",
-          "link": "http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html",
-          "published_at": "2026-12-30T10:44:58.387220+00:00",
-          "score": 62.4
-        },
-        {
-          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 45.4
-        }
-      ]
-    },
-    {
       "name": "人民日报",
-      "heat": 2.72,
-      "reports": 9,
+      "heat": 4.27,
+      "reports": 11,
       "items": [
+        {
+          "id": "27d78bc1dabb1c99ed697ab8cd7999a3dfa82633",
+          "title": "国际舆论批评美国出口管制冲击全球产供链",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1231/c1002-40861173.html",
+          "published_at": "2026-12-31T02:51:17.479091+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "7b4a6990004e5f4c63e46eb0f65dc8222f2d50d2",
+          "title": "三维全镍普鲁士蓝类似物首次合成",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html",
+          "published_at": "2026-12-31T02:51:17.478695+00:00",
+          "score": 46.4
+        },
         {
           "id": "b5cb8ccca603f1caf84e0555464cc0790e465abb",
           "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
@@ -5431,8 +5536,112 @@
       ]
     },
     {
+      "name": "市场监管总局",
+      "heat": 3.69,
+      "reports": 2,
+      "items": [
+        {
+          "id": "805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
+          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
+          "source": "工业和信息化部",
+          "source_id": "miit",
+          "link": "http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html",
+          "published_at": "2026-12-30T10:44:58.387220+00:00",
+          "score": 62.4
+        },
+        {
+          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
+          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 45.4
+        }
+      ]
+    },
+    {
+      "name": "科技日报",
+      "heat": 3.38,
+      "reports": 8,
+      "items": [
+        {
+          "id": "cfa56bb4231298fa6c125e6741ff42b0e772df7a",
+          "title": "三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 46.4
+        },
+        {
+          "id": "a755806399ceb40d30d48493ea4f3c2ac9ed0932",
+          "title": "深瞳丨装机超煤电，光伏产业迎来转型拐点",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638813.html",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "bfce06fcfcb027b7d53449d291330ff345c1afde",
+          "title": "人工设计蛋白质能在原子层级引导矿物生长，为按需编程并搭建新材料提供可行路径",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gjxw/2026-12/30/content_637912.html",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
+          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 45.4
+        },
+        {
+          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4
+        },
+        {
+          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "00ced3a2cac98ac8c5c05873af4bd0898bf5cf80",
+          "title": "《材料展望（英文）》：布局多元化前瞻性材料原创研究",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gjxw/2026-12/28/content_636150.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        }
+      ]
+    },
+    {
       "name": "新华社",
-      "heat": 1.53,
+      "heat": 1.25,
       "reports": 7,
       "items": [
         {
@@ -5487,7 +5696,7 @@
           "source_id": "xinhua",
           "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
         },
         {
           "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
@@ -5502,7 +5711,7 @@
     },
     {
       "name": "北方稀土",
-      "heat": 1.03,
+      "heat": 0.93,
       "reports": 1,
       "items": [
         {
@@ -5518,7 +5727,7 @@
     },
     {
       "name": "中国科学院",
-      "heat": 0.93,
+      "heat": 0.75,
       "reports": 6,
       "items": [
         {
@@ -5564,7 +5773,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.4153690",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 58.8
+          "score": 58.9
         },
         {
           "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
@@ -5579,7 +5788,7 @@
     },
     {
       "name": "美国能源部",
-      "heat": 0.41,
+      "heat": 0.34,
       "reports": 1,
       "items": [
         {
@@ -5597,8 +5806,8 @@
   "policy": [
     {
       "name": "标准与合规",
-      "heat": 28.94,
-      "reports": 33,
+      "heat": 29.24,
+      "reports": 36,
       "items": [
         {
           "id": "e6d4ddbb01513ca185b4e09d0cf1b60c8e09522d",
@@ -5691,6 +5900,42 @@
           "score": 61.2
         },
         {
+          "id": "c5f76c329864a83fd0bde74e458d2919c0243750",
+          "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48995v1",
+          "published_at": "2026-12-30T17:58:47+00:00",
+          "score": 54.6
+        },
+        {
+          "id": "611bdee8ea30f2210ba6d5682ce58f6bc102c6c7",
+          "title": "How important are the numerical settings? Comparison of modern meta-GGAs for band gap, lattice constant and molecule energies under the same protocol",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48079v1",
+          "published_at": "2026-12-30T09:25:27+00:00",
+          "score": 49.8
+        },
+        {
+          "id": "24efdf42f5b365b03cb360548d95c523c190a3df",
+          "title": "Flow Distorted Plane Waves",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47930v1",
+          "published_at": "2026-12-30T07:38:12+00:00",
+          "score": 46.8
+        },
+        {
+          "id": "b247116ab96cb7dd95cc0feeb4b78a676a563a9d",
+          "title": "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47824v1",
+          "published_at": "2026-12-30T06:01:03+00:00",
+          "score": 58.0
+        },
+        {
           "id": "97c10a4b477efd36923b192f1d55c2a02816fee2",
           "title": "Light and the Cosmos: Unifying Ballistic Bi-Photonic Dissipation with Cosmological Concordance",
           "source": "ChemRxiv",
@@ -5715,7 +5960,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15015199/v1",
           "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 57.6
+          "score": 57.5
         },
         {
           "id": "02524740a3fa4c723538943815bfde9d368cc17a",
@@ -5787,7 +6032,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.45240v1",
           "published_at": "2026-12-28T17:47:58+00:00",
-          "score": 56.9
+          "score": 57.0
         },
         {
           "id": "8805673ed61313b2945bc2a8a6fa9964a9c65f80",
@@ -5887,200 +6132,13 @@
           "link": "http://arxiv.org/abs/2612.40667v1",
           "published_at": "2026-12-24T09:34:38+00:00",
           "score": 63.4
-        },
-        {
-          "id": "183f99287235bedd2d4771a2df2554ab74a1a75d",
-          "title": "One quantum contact law unifies lattice and plasma fusion",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.40280v1",
-          "published_at": "2026-12-24T04:13:04+00:00",
-          "score": 49.8
-        }
-      ]
-    },
-    {
-      "name": "稀土管理条例",
-      "heat": 5.54,
-      "reports": 19,
-      "items": [
-        {
-          "id": "d1519d8d95189bc07fa8f1aefcc264568790889c",
-          "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
-          "source": "工业和信息化部",
-          "source_id": "miit",
-          "link": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
-          "published_at": "2026-12-24T15:20:02.488813+00:00",
-          "score": 61.2
-        },
-        {
-          "id": "a95d0bcf56ff211a4877d6c6cea822b6f8ec3d40",
-          "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
-          "source": "工业和信息化部",
-          "source_id": "miit",
-          "link": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
-          "published_at": "2026-12-24T15:20:02.488452+00:00",
-          "score": 61.2
-        },
-        {
-          "id": "24d5be640b65e52e9534a0529b84203f8f8ca998",
-          "title": "V₈ C₇ Derived High Density V–C Architecture With Highly Dispersed V Sites Enables V 3d–S 3p Orbital Coupling for Accelerated Sulfur Redox",
-          "source": "Rare Metals",
-          "source_id": "rare_metals",
-          "link": "https://doi.org/10.1002/rar2.70815",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 54.2
-        },
-        {
-          "id": "64a68f327daac10707f3963f51938cbdf2950a3d",
-          "title": "Halide‐Driven Kinetic Phase Engineering Enables Shell‐Free AgInS 2 Quantum Dots for Efficient Near‐Infrared Electroluminescence",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/adma.76293",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 73.5
-        },
-        {
-          "id": "b96de57383039bc0a411b57a6c7c56ae205f7151",
-          "title": "Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c22597",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 63.6
-        },
-        {
-          "id": "b225560f460ee241f6963a2e1033b70e3b74fd58",
-          "title": "Barrier-Restricted Buoyancy Cooling Versus Horizontal Fire-Spread Containment in Ventilated Perovskite-Silicon Tandem BIPV Façades Under German MVV TB Annex 6",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015139/v1",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 60.0
-        },
-        {
-          "id": "0fbc0d3d4fa84ea620666e23763a4c3e09c22044",
-          "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-24362",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "55b526708139a6078506afe7e2434b499d732b36",
-          "title": "Chiral Metallohelix for Photoreversible Regulation of Telomeric G-Quadruplexes and Cell Fate",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c20141",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 54.2
-        },
-        {
-          "id": "5dcadac4be9729fa7247af439ae4380c26d18b7d",
-          "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c17847",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 70.6
-        },
-        {
-          "id": "76216c1ed010ca3e2b3115446d57e17bafc58580",
-          "title": "Interstitial Carbon Engineering of IrO₂ Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24362",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "f5f1fd742a85fc989e755f2daa868220d8df1f6e",
-          "title": "Synthesis and Enantioseparation of Superatomic Cu₂₉ Nanocluster With Intrinsic Chirality Under Entirely Achiral Conditions",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.4342943",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6
-        },
-        {
-          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
-          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie.6230443",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 55.5
-        },
-        {
-          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
-          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.6230443",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 55.5
-        },
-        {
-          "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
-          "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c20475",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
-        },
-        {
-          "id": "b5353a55a89b1c558bd00acb2b3212fdce1d90f2",
-          "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/adma.75979",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 64.4
-        },
-        {
-          "id": "e799918dabcae6d716e393851915d89a748e948f",
-          "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1021/jacs.6c22224",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 54.2
-        },
-        {
-          "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
-          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.3143794",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 62.6
-        },
-        {
-          "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
-          "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24458",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.1
-        },
-        {
-          "id": "625641ab21be1ecdbfde618fb0f322322c22ef66",
-          "title": "Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.1618145",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 63.6
         }
       ]
     },
     {
       "name": "出口管制",
-      "heat": 3.89,
-      "reports": 15,
+      "heat": 5.17,
+      "reports": 17,
       "items": [
         {
           "id": "12917f4d61d34969e0082950514cbc3e8fb60046",
@@ -6090,6 +6148,24 @@
           "link": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_dc205f0daed2497db4e4028586707ee3.html",
           "published_at": "2026-12-25T01:30:46.439446+00:00",
           "score": 61.2
+        },
+        {
+          "id": "27d78bc1dabb1c99ed697ab8cd7999a3dfa82633",
+          "title": "国际舆论批评美国出口管制冲击全球产供链",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1231/c1002-40861173.html",
+          "published_at": "2026-12-31T02:51:17.479091+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "5c248cec124da50e4aaf6768e9e15b95ad7c948a",
+          "title": "美出口管制法案损人害己",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
         },
         {
           "id": "532a91ae8f0ad0ca728688d0e22c3f111db1848c",
@@ -6220,8 +6296,186 @@
       ]
     },
     {
+      "name": "稀土管理条例",
+      "heat": 4.84,
+      "reports": 19,
+      "items": [
+        {
+          "id": "d1519d8d95189bc07fa8f1aefcc264568790889c",
+          "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
+          "source": "工业和信息化部",
+          "source_id": "miit",
+          "link": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+          "published_at": "2026-12-24T15:20:02.488813+00:00",
+          "score": 61.2
+        },
+        {
+          "id": "a95d0bcf56ff211a4877d6c6cea822b6f8ec3d40",
+          "title": "工业和信息化部关于印发《〈稀土管理条例〉设定的相关行政处罚事项裁量权基准表》的通知",
+          "source": "工业和信息化部",
+          "source_id": "miit",
+          "link": "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_bdb7f75b810749e0915f1c12899f614b.html",
+          "published_at": "2026-12-24T15:20:02.488452+00:00",
+          "score": 61.2
+        },
+        {
+          "id": "24d5be640b65e52e9534a0529b84203f8f8ca998",
+          "title": "V₈ C₇ Derived High Density V–C Architecture With Highly Dispersed V Sites Enables V 3d–S 3p Orbital Coupling for Accelerated Sulfur Redox",
+          "source": "Rare Metals",
+          "source_id": "rare_metals",
+          "link": "https://doi.org/10.1002/rar2.70815",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 54.2
+        },
+        {
+          "id": "64a68f327daac10707f3963f51938cbdf2950a3d",
+          "title": "Halide‐Driven Kinetic Phase Engineering Enables Shell‐Free AgInS 2 Quantum Dots for Efficient Near‐Infrared Electroluminescence",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.76293",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 73.5
+        },
+        {
+          "id": "b96de57383039bc0a411b57a6c7c56ae205f7151",
+          "title": "Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c22597",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 63.6
+        },
+        {
+          "id": "b225560f460ee241f6963a2e1033b70e3b74fd58",
+          "title": "Barrier-Restricted Buoyancy Cooling Versus Horizontal Fire-Spread Containment in Ventilated Perovskite-Silicon Tandem BIPV Façades Under German MVV TB Annex 6",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015139/v1",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 60.0
+        },
+        {
+          "id": "0fbc0d3d4fa84ea620666e23763a4c3e09c22044",
+          "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24362",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "55b526708139a6078506afe7e2434b499d732b36",
+          "title": "Chiral Metallohelix for Photoreversible Regulation of Telomeric G-Quadruplexes and Cell Fate",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20141",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 54.2
+        },
+        {
+          "id": "5dcadac4be9729fa7247af439ae4380c26d18b7d",
+          "title": "Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c17847",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 70.5
+        },
+        {
+          "id": "76216c1ed010ca3e2b3115446d57e17bafc58580",
+          "title": "Interstitial Carbon Engineering of IrO₂ Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24362",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "f5f1fd742a85fc989e755f2daa868220d8df1f6e",
+          "title": "Synthesis and Enantioseparation of Superatomic Cu₂₉ Nanocluster With Intrinsic Chirality Under Entirely Achiral Conditions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4342943",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 57.6
+        },
+        {
+          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5
+        },
+        {
+          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
+          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6230443",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 55.5
+        },
+        {
+          "id": "13f76a5d1c5a2991abf9d6fe5dbf32c40d58dab9",
+          "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c20475",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "b5353a55a89b1c558bd00acb2b3212fdce1d90f2",
+          "title": "Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/adma.75979",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 64.5
+        },
+        {
+          "id": "e799918dabcae6d716e393851915d89a748e948f",
+          "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1021/jacs.6c22224",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 54.2
+        },
+        {
+          "id": "d9dc4d7432800fd440a4a70d24f0a41620976ba7",
+          "title": "Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3143794",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 62.6
+        },
+        {
+          "id": "4d8759aa75193ae17bdec2698899feaa59f84ee3",
+          "title": "Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24458",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.0
+        },
+        {
+          "id": "625641ab21be1ecdbfde618fb0f322322c22ef66",
+          "title": "Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1618145",
+          "published_at": "2026-12-26T00:00:00+00:00",
+          "score": 63.6
+        }
+      ]
+    },
+    {
       "name": "关键矿产清单",
-      "heat": 0.59,
+      "heat": 0.48,
       "reports": 1,
       "items": [
         {
@@ -6239,7 +6493,7 @@
   "company": [
     {
       "name": "工信部",
-      "heat": 34.57,
+      "heat": 32.74,
       "reports": 18,
       "items": [
         {
@@ -6408,7 +6662,7 @@
     },
     {
       "name": "商务部",
-      "heat": 9.5,
+      "heat": 9.01,
       "reports": 8,
       "items": [
         {
@@ -6487,9 +6741,36 @@
     },
     {
       "name": "中国新闻网",
-      "heat": 6.3,
-      "reports": 31,
+      "heat": 7.49,
+      "reports": 34,
       "items": [
+        {
+          "id": "5c248cec124da50e4aaf6768e9e15b95ad7c948a",
+          "title": "美出口管制法案损人害己",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "d44d33078975ff91f512b7b70d5cc2cd605cec77",
+          "title": "废旧电池如何从千家万户回到生产线？",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/sh/2026/12-31/10757717.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "d95ed37a6190f35c7db6889e0fc29ca066b8ec98",
+          "title": "A股开盘：超3000只个股飘绿，三大指数集体低开；贵金属、半导体、通信设备下跌；软件、互联网飘红 2026年最后一个交易日(31日)，A股三大指数集体低开。Wind数据显示，沪指跌0.15%，深证成指...",
+          "source": "中国新闻网（官媒）",
+          "source_id": "chinanews",
+          "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757692.shtml",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 49.0
+        },
         {
           "id": "b511ca9e3d608dc25f4beb2ebd27fbebcd836a40",
           "title": "中新网南京12月30日电 (刘洋 徐珊珊)12月30日，中远海运特运5万吨级半潜船“祥瑞口”轮在太仓港国际集装箱码头完成储能柜、箱变柜等新能源设备装船，正式启航奔赴地中海。 电网“超级充...",
@@ -6569,7 +6850,7 @@
           "source_id": "chinanews",
           "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
         },
         {
           "id": "2e719584233e2eee7236aa0c6cb92078bd8e2dd8",
@@ -6772,114 +7053,28 @@
       ]
     },
     {
-      "name": "科技日报",
-      "heat": 4.16,
-      "reports": 8,
-      "items": [
-        {
-          "id": "cfa56bb4231298fa6c125e6741ff42b0e772df7a",
-          "title": "三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html",
-          "published_at": "2026-12-31T00:00:00+00:00",
-          "score": 46.3
-        },
-        {
-          "id": "a755806399ceb40d30d48493ea4f3c2ac9ed0932",
-          "title": "深瞳丨装机超煤电，光伏产业迎来转型拐点",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638813.html",
-          "published_at": "2026-12-31T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "bfce06fcfcb027b7d53449d291330ff345c1afde",
-          "title": "人工设计蛋白质能在原子层级引导矿物生长，为按需编程并搭建新材料提供可行路径",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gjxw/2026-12/30/content_637912.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 45.4
-        },
-        {
-          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
-          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 46.3
-        },
-        {
-          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
-          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "00ced3a2cac98ac8c5c05873af4bd0898bf5cf80",
-          "title": "《材料展望（英文）》：布局多元化前瞻性材料原创研究",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gjxw/2026-12/28/content_636150.html",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 43.0
-        },
-        {
-          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
-          "title": "锂电池储能柜铁路试运在渝开启",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 43.0
-        }
-      ]
-    },
-    {
-      "name": "市场监管总局",
-      "heat": 3.97,
-      "reports": 2,
-      "items": [
-        {
-          "id": "805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "工业和信息化部",
-          "source_id": "miit",
-          "link": "http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html",
-          "published_at": "2026-12-30T10:44:58.387220+00:00",
-          "score": 62.4
-        },
-        {
-          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 45.4
-        }
-      ]
-    },
-    {
       "name": "人民日报",
-      "heat": 2.72,
-      "reports": 9,
+      "heat": 4.27,
+      "reports": 11,
       "items": [
+        {
+          "id": "27d78bc1dabb1c99ed697ab8cd7999a3dfa82633",
+          "title": "国际舆论批评美国出口管制冲击全球产供链",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://world.people.com.cn/n1/2026/1231/c1002-40861173.html",
+          "published_at": "2026-12-31T02:51:17.479091+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "7b4a6990004e5f4c63e46eb0f65dc8222f2d50d2",
+          "title": "三维全镍普鲁士蓝类似物首次合成",
+          "source": "人民网（官媒）",
+          "source_id": "people_daily",
+          "link": "http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html",
+          "published_at": "2026-12-31T02:51:17.478695+00:00",
+          "score": 46.4
+        },
         {
           "id": "b5cb8ccca603f1caf84e0555464cc0790e465abb",
           "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
@@ -6964,8 +7159,112 @@
       ]
     },
     {
+      "name": "市场监管总局",
+      "heat": 3.69,
+      "reports": 2,
+      "items": [
+        {
+          "id": "805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
+          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
+          "source": "工业和信息化部",
+          "source_id": "miit",
+          "link": "http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html",
+          "published_at": "2026-12-30T10:44:58.387220+00:00",
+          "score": 62.4
+        },
+        {
+          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
+          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 45.4
+        }
+      ]
+    },
+    {
+      "name": "科技日报",
+      "heat": 3.38,
+      "reports": 8,
+      "items": [
+        {
+          "id": "cfa56bb4231298fa6c125e6741ff42b0e772df7a",
+          "title": "三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 46.4
+        },
+        {
+          "id": "a755806399ceb40d30d48493ea4f3c2ac9ed0932",
+          "title": "深瞳丨装机超煤电，光伏产业迎来转型拐点",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638813.html",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "bfce06fcfcb027b7d53449d291330ff345c1afde",
+          "title": "人工设计蛋白质能在原子层级引导矿物生长，为按需编程并搭建新材料提供可行路径",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gjxw/2026-12/30/content_637912.html",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
+          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 45.4
+        },
+        {
+          "id": "6d39f53d3f08106b60cb3c6d09b533cc6a3dadb7",
+          "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/29/content_637527.html",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 46.4
+        },
+        {
+          "id": "c082038674c46f74fee7cf25ebc7dd1d474ba527",
+          "title": "快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/28/content_637350.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "00ced3a2cac98ac8c5c05873af4bd0898bf5cf80",
+          "title": "《材料展望（英文）》：布局多元化前瞻性材料原创研究",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gjxw/2026-12/28/content_636150.html",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 43.0
+        },
+        {
+          "id": "89fe49d273be3eaa50eac925510238b951f51e68",
+          "title": "锂电池储能柜铁路试运在渝开启",
+          "source": "科技日报（官媒）",
+          "source_id": "stdaily",
+          "link": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636766.html",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 43.0
+        }
+      ]
+    },
+    {
       "name": "新华社",
-      "heat": 1.53,
+      "heat": 1.25,
       "reports": 7,
       "items": [
         {
@@ -7020,7 +7319,7 @@
           "source_id": "xinhua",
           "link": "https://www.news.cn/sci-tech/20261225/d7f3abb1a30d4d7fbb5104f7478976e9/c.html",
           "published_at": "2026-12-25T00:00:00+00:00",
-          "score": 46.3
+          "score": 46.4
         },
         {
           "id": "503b693b3c54dc37ad2742e29a52f38155242a3d",
@@ -7035,7 +7334,7 @@
     },
     {
       "name": "北方稀土",
-      "heat": 1.03,
+      "heat": 0.93,
       "reports": 1,
       "items": [
         {
@@ -7051,7 +7350,7 @@
     },
     {
       "name": "中国科学院",
-      "heat": 0.93,
+      "heat": 0.75,
       "reports": 6,
       "items": [
         {
@@ -7097,7 +7396,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.4153690",
           "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 58.8
+          "score": 58.9
         },
         {
           "id": "e9647328c33fcf8eebdf4a54de109a07a2b97a70",
@@ -7112,7 +7411,7 @@
     },
     {
       "name": "美国能源部",
-      "heat": 0.41,
+      "heat": 0.34,
       "reports": 1,
       "items": [
         {
@@ -7129,18 +7428,79 @@
   ],
   "price_target": [
     {
-      "name": "Y",
-      "heat": 3.84,
-      "reports": 10,
+      "name": "Er",
+      "heat": 2.94,
+      "reports": 6,
       "items": [
         {
-          "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
-          "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.15407/ufm.27.04.673",
-          "published_at": "2027-11-01T00:00:00+00:00",
-          "score": 59.1
+          "id": "5c62d5e08866cd390cffade19ad11e18d425358d",
+          "title": "Interfacial‐Chirality‐Induced Upconverted Circularly Polarized Luminescence From Lanthanide‐Doped Nanoparticles",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-25280",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 60.6
+        },
+        {
+          "id": "2c92d30bbadc64f8e661255d9347247d78eb4720",
+          "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47541v1",
+          "published_at": "2026-12-30T01:10:11+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
+          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 53.2
+        },
+        {
+          "id": "f82075d0a98a85afde7bf4a571e81fb768e5debd",
+          "title": "An Energy–Order Diagram for Desorption from Heterogeneous Surfaces",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015189/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 51.6
+        },
+        {
+          "id": "4e9e95693ab3538e9c3f60fc4a0350e300eac485",
+          "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47413v1",
+          "published_at": "2026-12-29T22:12:35+00:00",
+          "score": 52.8
+        },
+        {
+          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
+          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.46942v1",
+          "published_at": "2026-12-29T16:59:02+00:00",
+          "score": 62.5
+        }
+      ]
+    },
+    {
+      "name": "Y",
+      "heat": 2.61,
+      "reports": 11,
+      "items": [
+        {
+          "id": "4e9e95693ab3538e9c3f60fc4a0350e300eac485",
+          "title": "Heteroepitaxial integration of erbium-doped calcium tungstate thin films on (001)-oriented silicon",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47413v1",
+          "published_at": "2026-12-29T22:12:35+00:00",
+          "score": 52.8
         },
         {
           "id": "7cdf8ffdd9fad02d3f69bd45057f7e00f690b224",
@@ -7158,7 +7518,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "717663dbaa33430169ee61d5b50490c09721989d",
@@ -7167,7 +7527,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46898v1",
           "published_at": "2026-12-29T16:31:55+00:00",
-          "score": 55.1
+          "score": 55.0
         },
         {
           "id": "adc3e3c665fda1a68c409d229d0ee314a5449e70",
@@ -7185,7 +7545,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c20881",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "5c81e803f2c1f5b052c0bd7fc39d730e94f7ef04",
@@ -7222,91 +7582,32 @@
           "link": "https://doi.org/10.26434/chemrxiv.15014910/v1",
           "published_at": "2026-12-28T00:00:00+00:00",
           "score": 55.6
-        }
-      ]
-    },
-    {
-      "name": "Er",
-      "heat": 2.44,
-      "reports": 4,
-      "items": [
-        {
-          "id": "5c62d5e08866cd390cffade19ad11e18d425358d",
-          "title": "Interfacial‐Chirality‐Induced Upconverted Circularly Polarized Luminescence From Lanthanide‐Doped Nanoparticles",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-25280",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 60.6
         },
         {
-          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
-          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.2
-        },
-        {
-          "id": "f82075d0a98a85afde7bf4a571e81fb768e5debd",
-          "title": "An Energy–Order Diagram for Desorption from Heterogeneous Surfaces",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015189/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 51.6
-        },
-        {
-          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
-          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46942v1",
-          "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
-        }
-      ]
-    },
-    {
-      "name": "Gd",
-      "heat": 1.98,
-      "reports": 3,
-      "items": [
-        {
-          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
-          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "id": "3f4cd7c65bfe4376f044838768061c9438cd4660",
+          "title": "Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice",
           "source": "Crossref + OpenAlex 关键词流",
           "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 58.8
-        },
-        {
-          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
-          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46942v1",
-          "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
-        },
-        {
-          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
-          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 58.4
+          "link": "https://doi.org/10.15407/ufm.27.04.673",
+          "published_at": "2026-12-24T15:19:56.648894+00:00",
+          "score": 59.1
         }
       ]
     },
     {
       "name": "Ce",
-      "heat": 1.75,
-      "reports": 5,
+      "heat": 2.23,
+      "reports": 6,
       "items": [
+        {
+          "id": "c5f76c329864a83fd0bde74e458d2919c0243750",
+          "title": "A generative language-model route from compositions to DFT-tested magnetic candidates in the Ce-Co-Fe-Cu system",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.48995v1",
+          "published_at": "2026-12-30T17:58:47+00:00",
+          "score": 54.6
+        },
         {
           "id": "e95d91d6e3f03662d8415420f163fd44c8e0a227",
           "title": "Dynamic Interfacial *CO Reservoir Enables Synchronized C─N Coupling for Efficient Urea Electrosynthesis",
@@ -7341,7 +7642,7 @@
           "source_id": "angew_chemie",
           "link": "https://doi.org/10.1002/anie.3593858",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "a55f32411ab6548dd9a952c71f8867edd6226d12",
@@ -7355,76 +7656,8 @@
       ]
     },
     {
-      "name": "Eu",
-      "heat": 1.69,
-      "reports": 3,
-      "items": [
-        {
-          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
-          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 58.8
-        },
-        {
-          "id": "bda7d5c51d2595518309dc3bf72870a868c01b6b",
-          "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46440v1",
-          "published_at": "2026-12-29T11:43:20+00:00",
-          "score": 58.4
-        },
-        {
-          "id": "6d4be346d01fdef6e7c2019fe56f6dfeb1c0b708",
-          "title": "Surface-Induced Structural Rearrangement and Charge Transfer in a Molecular Europium Adsorbate",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 58.4
-        }
-      ]
-    },
-    {
-      "name": "Sm",
-      "heat": 1.65,
-      "reports": 3,
-      "items": [
-        {
-          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
-          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
-          "source": "Crossref + OpenAlex 关键词流",
-          "source_id": "crossref_openalex",
-          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
-          "published_at": "2027-03-01T00:00:00+00:00",
-          "score": 58.8
-        },
-        {
-          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
-          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
-          "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 58.4
-        },
-        {
-          "id": "59c868e6b6c385ae47a6a45fbe2debf3b1a17d7a",
-          "title": "Turning a Non-Mesomorphic Fluorenone into a Liquid-Crystalline Ion Conductor by Crown Ether Salt Complexation",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15014921/v1",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 51.6
-        }
-      ]
-    },
-    {
       "name": "La",
-      "heat": 1.57,
+      "heat": 1.28,
       "reports": 6,
       "items": [
         {
@@ -7443,7 +7676,7 @@
           "source_id": "chemrxiv",
           "link": "https://doi.org/10.26434/chemrxiv.15014806/v2",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "score": 59.1
+          "score": 59.0
         },
         {
           "id": "d555caba9f2d15078c15121a261dcebf223dd764",
@@ -7470,7 +7703,7 @@
           "source_id": "top_journals_openalex",
           "link": "https://doi.org/10.1021/jacs.6c17847",
           "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 70.6
+          "score": 70.5
         },
         {
           "id": "f23f35c76816d295f77d9edd2eee8db7b97fb38a",
@@ -7485,7 +7718,7 @@
     },
     {
       "name": "Tm",
-      "heat": 1.25,
+      "heat": 1.02,
       "reports": 2,
       "items": [
         {
@@ -7504,13 +7737,38 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
+        }
+      ]
+    },
+    {
+      "name": "Yb",
+      "heat": 0.98,
+      "reports": 2,
+      "items": [
+        {
+          "id": "2c92d30bbadc64f8e661255d9347247d78eb4720",
+          "title": "MagLM: A Domain-Adapted Large Language Model Framework for Magnetic-Property Prediction and Inverse Design",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.47541v1",
+          "published_at": "2026-12-30T01:10:11+00:00",
+          "score": 61.0
+        },
+        {
+          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
+          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
+          "published_at": "2026-12-30T00:00:00+00:00",
+          "score": 53.2
         }
       ]
     },
     {
       "name": "Ho",
-      "heat": 1.08,
+      "heat": 0.88,
       "reports": 2,
       "items": [
         {
@@ -7529,13 +7787,13 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         }
       ]
     },
     {
       "name": "Sc",
-      "heat": 0.95,
+      "heat": 0.77,
       "reports": 3,
       "items": [
         {
@@ -7545,7 +7803,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "cccd93b36ce590b5ae4a647404cef176bcfc82e1",
@@ -7569,7 +7827,7 @@
     },
     {
       "name": "Lu",
-      "heat": 0.9,
+      "heat": 0.73,
       "reports": 2,
       "items": [
         {
@@ -7579,7 +7837,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "387079254aaee8d6c3cadedda4185b8fa516c2d2",
@@ -7594,7 +7852,7 @@
     },
     {
       "name": "Dy",
-      "heat": 0.88,
+      "heat": 0.72,
       "reports": 3,
       "items": [
         {
@@ -7604,7 +7862,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "9037dcf067243d74f678f19df7f4eba196af9ccd",
@@ -7627,8 +7885,42 @@
       ]
     },
     {
+      "name": "Gd",
+      "heat": 0.65,
+      "reports": 3,
+      "items": [
+        {
+          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
+          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.46942v1",
+          "published_at": "2026-12-29T16:59:02+00:00",
+          "score": 62.5
+        },
+        {
+          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
+          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 58.4
+        },
+        {
+          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+          "published_at": "2026-12-24T15:19:56.649571+00:00",
+          "score": 58.8
+        }
+      ]
+    },
+    {
       "name": "Pr",
-      "heat": 0.78,
+      "heat": 0.64,
       "reports": 2,
       "items": [
         {
@@ -7638,7 +7930,7 @@
           "source_id": "arxiv_mtrl",
           "link": "http://arxiv.org/abs/2612.46942v1",
           "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6
+          "score": 62.5
         },
         {
           "id": "d731c56a41f5b28e5e5f5a300ee54866342673c4",
@@ -7652,24 +7944,8 @@
       ]
     },
     {
-      "name": "Yb",
-      "heat": 0.59,
-      "reports": 1,
-      "items": [
-        {
-          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
-          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.2
-        }
-      ]
-    },
-    {
       "name": "Nd",
-      "heat": 0.59,
+      "heat": 0.48,
       "reports": 2,
       "items": [
         {
@@ -7693,8 +7969,42 @@
       ]
     },
     {
+      "name": "Eu",
+      "heat": 0.41,
+      "reports": 3,
+      "items": [
+        {
+          "id": "bda7d5c51d2595518309dc3bf72870a868c01b6b",
+          "title": "Magnetic structure and multiscale structural characterization of EuPd2Sn4",
+          "source": "arXiv cond-mat.mtrl-sci",
+          "source_id": "arxiv_mtrl",
+          "link": "http://arxiv.org/abs/2612.46440v1",
+          "published_at": "2026-12-29T11:43:20+00:00",
+          "score": 58.5
+        },
+        {
+          "id": "6d4be346d01fdef6e7c2019fe56f6dfeb1c0b708",
+          "title": "Surface-Induced Structural Rearrangement and Charge Transfer in a Molecular Europium Adsorbate",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15007148/v2",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "score": 58.5
+        },
+        {
+          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+          "published_at": "2026-12-24T15:19:56.649571+00:00",
+          "score": 58.8
+        }
+      ]
+    },
+    {
       "name": "Tb",
-      "heat": 0.47,
+      "heat": 0.38,
       "reports": 1,
       "items": [
         {
@@ -7705,6 +8015,40 @@
           "link": "http://arxiv.org/abs/2612.46820v1",
           "published_at": "2026-12-29T15:42:19+00:00",
           "score": 49.0
+        }
+      ]
+    },
+    {
+      "name": "Sm",
+      "heat": 0.37,
+      "reports": 3,
+      "items": [
+        {
+          "id": "dadf878eda5c58199e08e38057d20d9e69dd3127",
+          "title": "Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15015104/v1",
+          "published_at": "2026-12-29T00:00:00+00:00",
+          "score": 58.4
+        },
+        {
+          "id": "59c868e6b6c385ae47a6a45fbe2debf3b1a17d7a",
+          "title": "Turning a Non-Mesomorphic Fluorenone into a Liquid-Crystalline Ion Conductor by Crown Ether Salt Complexation",
+          "source": "ChemRxiv",
+          "source_id": "chemrxiv",
+          "link": "https://doi.org/10.26434/chemrxiv.15014921/v1",
+          "published_at": "2026-12-28T00:00:00+00:00",
+          "score": 51.6
+        },
+        {
+          "id": "239564d73f5a0ec4ff372410024ad208c73a8e70",
+          "title": "Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)",
+          "source": "Crossref + OpenAlex 关键词流",
+          "source_id": "crossref_openalex",
+          "link": "https://doi.org/10.48309/ajca.2027.585991.2172",
+          "published_at": "2026-12-24T15:19:56.649571+00:00",
+          "score": 58.8
         }
       ]
     }

@@ -97,6 +97,7 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-
 .topbar-left h1 { margin: 0; font-size: 18px; letter-spacing: -.3px; }
 .topbar-sub { font-size: 11px; color: var(--muted); font-weight: 600; }
 .topbar-date { font-size: 11px; color: var(--muted); }
+.topbar-edition { font-size: 11px; color: var(--accent, #2563eb); font-weight: 600; }
 .topbar-stats { font-size: 11px; color: var(--muted); }
 .topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .tabs { display: flex; gap: 2px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 2px; flex-wrap: wrap; }

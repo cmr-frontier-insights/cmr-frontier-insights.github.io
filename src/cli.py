@@ -49,7 +49,11 @@ def ingest(store: Store, hours: int = 72, offline: bool = False) -> list[Item]:
 def process_store(store: Store, hours: int = 720, rescore: bool = False) -> list[Item]:
     from .score.selector import (llm_enabled, llm_known_method, reset_llm_state)
 
+    from .normalize.dates import clamp_published_at
     items = cluster_events([annotate(it) for it in store.get_items(hours=hours)])
+    for it in items:
+        if clamp_published_at(it):
+            store.update_item(it)
     force = bool(rescore or os.getenv("CMR_FORCE_RESCORE") == "1")
     try:
         max_items = max(0, int(os.getenv("CMR_LLM_MAX_ITEMS", "150")))

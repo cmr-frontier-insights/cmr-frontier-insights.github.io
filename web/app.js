@@ -31,7 +31,7 @@
   };
   const state = { view: "daily", category: "all", hotBoard: "realtime", cumCategory: "element",
                   element: "", q: "", storyKey: "", storyTitle: "", prevView: "daily",
-                  reviewOrder: "desc", reviewDate: "", briefDate: "",
+                  reviewOrder: "desc", reviewType: "daily", reviewDate: "", briefDate: "",
                   confGroup: "all", confFocus: "" };
 
   const $ = s => document.querySelector(s);
@@ -50,8 +50,8 @@
     .replace(/\s+/g, " ").trim()
     .replace(/([A-Za-z0-9\)])\s+([₀₁₂₃₄₅₆₇₈₉₊₋₍₎⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁽⁾])/g, "$1$2");
   const txt = v => esc(cleanText(v));
-  const fmtDate = s => { try { return new Date(s).toLocaleString("zh-CN", { hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (_) { return s || ""; } };
-  const fmtDay = s => { try { return new Date(s).toLocaleDateString("zh-CN", { year: "numeric", month: "long", day: "numeric" }); } catch (_) { return s || ""; } };
+  const fmtDate = s => { try { return new Date(s).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }); } catch (_) { return s || ""; } };
+  const fmtDay = s => { try { const d = /^\d{4}-\d{2}-\d{2}$/.test(s) ? s + "T00:00:00+08:00" : s; return new Date(d).toLocaleDateString("zh-CN", { timeZone: "Asia/Shanghai", year: "numeric", month: "long", day: "numeric" }); } catch (_) { return s || ""; } };
 
   function chips(i) {
     const c = [`<span class="chip blue">${esc(CATEGORY_ZH[i.category] || i.category)}</span>`,
@@ -80,6 +80,8 @@
   function renderHero() {
     const dayText = fmtDay(D.date || D.generatedAt);
     const el = $("#hero-date-main"); if (el) el.textContent = dayText;
+    const ed = $("#hero-edition");
+    if (ed) ed.textContent = (D.edition && D.edition.label) || (D.date ? D.date + " 20:00 北京时间定版" : "");
     const c = D.counts || { items: ITEMS.length, selected: SELECTED.length, hot: (HOT.realtime || []).length };
     const channels = c.channels != null ? c.channels : (D.sources || []).filter(s => s.enabled).length;
     $("#topbar-stats").textContent = `收录 ${c.items} · 精选 ${c.selected} · 热点 ${c.hot} · 通道 ${channels}`;
@@ -241,7 +243,7 @@
   function showEventCollection(board, idx) {
     const e = (HOT[board] || [])[idx];
     if (!e) return;
-    const boardLabel = { realtime: "实时 48h", weekly: "周榜", monthly: "月榜" }[board] || board;
+    const boardLabel = { realtime: "实时 48h 榜", weekly: "周榜（近 7 天）", monthly: "月榜（近 30 天）" }[board] || board;
     showSourceModal(boardLabel, e.title,
       `${e.source_count || (e.items || []).length} 个独立信源 · 热度 ${Number(e.heat).toFixed(1)} · 点击标题直达原文`,
       e.items);
@@ -800,7 +802,7 @@
        "python -m src serve --port 8765\nGET /api/v1/items?mode=selected&window=7d\nGET /api/v1/hot-topics\nGET /api/v1/dailies/latest\nGET /llms.txt"],
       ["MCP Server", "stdio JSON-RPC，暴露 6 个工具与 5 个资源，供 Claude / Cursor / WorkBuddy 直接调用。",
        '{"mcpServers":{"cmr-frontier-insights":{\n  "command":"python","args":["-m","src","mcp"]\n}}}'],
-      ["定时成刊", "GitHub Actions 每 2 小时采集，每日北京时间 08:00 出日报并推送 Top5 到飞书。",
+      ["定时成刊", "GitHub Actions 每 2 小时采集，每日北京时间 20:00 定版日报并同步更新站点；周报按自然周、月报按自然月独立成刊。",
        ".github/workflows/ingest.yml\n.github/workflows/daily.yml\npython -m src pipeline --hours 72"],
       ["授权 RSS 桥", "微信公众号（含 X-MOL资讯）、X 白名单 List 通过自有/授权桥接入，令牌只存 .env。",
        "python -m src bridge --check\n详见 docs/rss-bridges.md"],
@@ -928,42 +930,55 @@
   function renderReview() {
     const box = $("#review-body");
     if (!box) return;
-    const reports = D.reports || (D.date ? { [D.date]: D.daily || "" } : {});
-    const all = reviewDates();
+    const type = state.reviewType || "daily";
+    const dailyReports = D.reports || (D.date ? { [D.date]: D.daily || "" } : {});
+    const mdMap = type === "daily" ? dailyReports : ((D.periodicals || {})[type] || {});
+    const all = type === "daily" ? reviewDates() : Object.keys(mdMap).sort();
     const ordered = state.reviewOrder === "desc" ? [...all].reverse() : all;
     if (!state.reviewDate || !all.includes(state.reviewDate))
       state.reviewDate = all.includes(D.date) ? D.date : (ordered[0] || "");
-    const date = state.reviewDate;
-    const idx = ordered.indexOf(date);
+    const key = state.reviewDate;
+    const idx = ordered.indexOf(key);
     const prev = idx > 0 ? ordered[idx - 1] : "";
     const next = idx >= 0 && idx < ordered.length - 1 ? ordered[idx + 1] : "";
-    const dayItems = ITEMS.filter(i => (i.published_at || "").slice(0, 10) === date)
-      .sort((a, b) => (b.selected ? 1 : 0) - (a.selected ? 1 : 0) || (b.score || 0) - (a.score || 0));
+    const md = mdMap[key] || "";
+    const typeLabel = { daily: "日成刊日报", weekly: "自然周周报", monthly: "自然月月报" }[type] || "成刊";
+    const wd = d => "日一二三四五六"[new Date(d + "T00:00:00+08:00").getDay()];
+    const dayItems = type === "daily"
+      ? ITEMS.filter(i => (i.published_at || "").slice(0, 10) === key)
+          .sort((a, b) => (b.selected ? 1 : 0) - (a.selected ? 1 : 0) || (b.score || 0) - (a.score || 0))
+      : [];
     const daySel = dayItems.filter(i => i.selected);
-    const md = reports[date] || "";
-    const wd = d => "日一二三四五六"[new Date(d + "T00:00:00").getDay()];
     const dayCount = d => ITEMS.filter(i => (i.published_at || "").slice(0, 10) === d).length;
+    const railTitle = type === "daily"
+      ? `时间轴 · ${all.length} 天 · ${Object.keys(dailyReports).length} 期日报`
+      : `时间轴 · ${all.length} 期${typeLabel}`;
     const rail = `<aside class="review-rail">
-      <div class="review-rail-head">时间轴 · ${all.length} 天 · ${Object.keys(reports).length} 期日报</div>
-      ${ordered.map(d => `<button class="review-day ${d === date ? "active" : ""}" data-review-date="${esc(d)}">
-        <span class="review-day-main">${esc(d)} <small>周${wd(d)}</small></span>
-        <span class="review-day-meta">${reports[d] ? '<i class="rdot"></i>已出刊' : "仅收录"} · ${dayCount(d)} 条</span>
+      <div class="review-rail-head">${railTitle}</div>
+      ${ordered.map(k => `<button class="review-day ${k === key ? "active" : ""}" data-review-date="${esc(k)}">
+        <span class="review-day-main">${type === "daily" ? `${esc(k)} <small>周${wd(k)}</small>` : esc(k)}</span>
+        <span class="review-day-meta">${type === "daily"
+          ? (dailyReports[k] ? '<i class="rdot"></i>已出刊' : "仅收录") + ` · ${dayCount(k)} 条`
+          : "已定版"}</span>
       </button>`).join("")}
     </aside>`;
+    const navTitle = type === "daily"
+      ? `${esc(fmtDay(key))} <small>周${wd(key)} · 精选 ${daySel.length} / 收录 ${dayItems.length}</small>`
+      : `${esc(key)} <small>${typeLabel} · 独立统计口径</small>`;
     const main = `<article class="review-main">
       <div class="review-nav">
         <button class="link-btn" data-review-step="${esc(prev)}" ${prev ? "" : "disabled"}>← 上一期${prev ? " " + esc(prev) : ""}</button>
-        <div class="review-nav-title">${esc(fmtDay(date))} <small>周${wd(date)} · 精选 ${daySel.length} / 收录 ${dayItems.length}</small></div>
+        <div class="review-nav-title">${navTitle}</div>
         <div class="review-nav-right">
           <button class="link-btn" data-review-latest>回到最新</button>
           <button class="link-btn" data-review-step="${esc(next)}" ${next ? "" : "disabled"}>下一期${next ? " " + esc(next) : ""} →</button>
         </div>
       </div>
       ${md ? `<div class="review-paper">
-        <div class="review-paper-head">当日成刊日报 <span class="muted">${esc(date)} · 完整回顾 · 原文链接可直接打开</span></div>
+        <div class="review-paper-head">${typeLabel} <span class="muted">${esc(key)} · 完整回顾 · 原文链接可直接打开</span></div>
         <div class="markdown md-rich">${renderMd(md)}</div>
-      </div>` : '<div class="card muted">该日期尚无成刊日报，以下为当日收录条目。</div>'}
-      ${dayItems.length ? `<div class="review-items">
+      </div>` : '<div class="card muted">该期尚无成刊内容。</div>'}
+      ${type === "daily" && dayItems.length ? `<div class="review-items">
         <div class="review-paper-head">当日收录条目 <span class="muted">${dayItems.length} 条 · 点击标题查看同事件多来源整合</span></div>
         <ol class="review-item-list">${dayItems.map(i => `<li>
           <a href="${esc(i.link)}" target="_blank" rel="noopener" data-story="${esc(i.event_key || i.id)}">${txt(i.title)}</a>
@@ -980,7 +995,7 @@
       const step = e.target.closest("[data-review-step]");
       if (step && step.dataset.reviewStep) { state.reviewDate = step.dataset.reviewStep; renderReview(); return; }
       if (e.target.closest("[data-review-latest]")) {
-        state.reviewDate = all.includes(D.date) ? D.date : (all[all.length - 1] || "");
+        state.reviewDate = all[all.length - 1] || "";
         renderReview();
       }
     };
@@ -1095,9 +1110,17 @@
       renderDaily();
     });
     $("#review-controls").addEventListener("click", e => {
+      const t = e.target.closest("[data-review-type]");
+      if (t) {
+        state.reviewType = t.dataset.reviewType;
+        state.reviewDate = "";
+        $("#review-controls").querySelectorAll("[data-review-type]").forEach(x => x.classList.toggle("active", x === t));
+        renderReview();
+        return;
+      }
       const b = e.target.closest("[data-review-order]"); if (!b) return;
       state.reviewOrder = b.dataset.reviewOrder;
-      $("#review-controls").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+      $("#review-controls").querySelectorAll("[data-review-order]").forEach(x => x.classList.toggle("active", x === b));
       renderReview();
     });
     $("#hot-tabs").addEventListener("click", e => {

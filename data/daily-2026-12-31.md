@@ -1,6 +1,6 @@
 # 化学·材料·稀土前沿日报 · 2026-12-31
 
-> 收录 938 条 · 精选 137 条 · 热点事件 20 个
+> 收录 1004 条 · 精选 141 条 · 热点事件 4 个
 
 ## 今日头条
 
@@ -105,7 +105,7 @@ The transition toward a a a a a a a clean energy future requires materials capab
 
 ### 10. Topological Interfacial Confinement Stabilizing Ultrahigh-Ni Cathodes
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 70.6 · 元素:La · 材料:电池正极 · 政策:稀土管理条例
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 70.5 · 元素:La · 材料:电池正极 · 政策:稀土管理条例
 
 The The surface surface structural structural instability and and and and and and and and and detrimental parasitic reactions reactions at at at the the the the the the the the the the the the the the the cathode/electrolyte interface interface interface severely impede commercial application of of of of of of ultrahigh-Ni ultrahigh-Ni cathodes cathodes (Ni ≥ 90%) in in in next-generation lithium-ion batteries. Herei
 
@@ -113,7 +113,17 @@ The The surface surface structural structural instability and and and and and an
 
 原文：https://doi.org/10.1021/jacs.6c17847
 
-### 11. Electrochemical Hydrodefluorination of Perfluorooctanoic Acid Regulated by Interfacial Pd-H*
+### 11. Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis
+
+Angewandte Chemie International Edition · paper · 评分 69.5 · 材料:合金与钢
+
+ABSTRACT Controlling reaction pathways on multimetallic catalysts requires understanding how chemically distinct metal centers cooperate electronically, yet such cooperation is often obscured by composition‐averaged descriptors. Here, we show that FeCoNiCuMn high‐entropy alloy nanoparticles supported on ZIF‐8‐derived N‐doped carbon (NC) form a coupled multimetal d‐state at the alloy‐carbon interface. This coupling di
+
+**推荐理由**：80%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie.7411477
+
+### 12. Electrochemical Hydrodefluorination of Perfluorooctanoic Acid Regulated by Interfacial Pd-H*
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69.5 · 材料:电池正极/合金与钢
 
@@ -122,16 +132,6 @@ Until now, highly cathodic potentials and and and and and and and and and and an
 **推荐理由**：57.2%、54.7%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
 
 原文：https://doi.org/10.1021/acscatal.6c06600
-
-### 12. Multimetal d‐State Coupling Gates Singlet‐Oxygen Formation in High‐Entropy Alloy Catalysis
-
-Angewandte Chemie International Edition · paper · 评分 69.4 · 材料:合金与钢
-
-ABSTRACT Controlling reaction pathways on multimetallic catalysts requires understanding how chemically distinct metal centers cooperate electronically, yet such cooperation is often obscured by composition‐averaged descriptors. Here, we show that FeCoNiCuMn high‐entropy alloy nanoparticles supported on ZIF‐8‐derived N‐doped carbon (NC) form a coupled multimetal d‐state at the alloy‐carbon interface. This coupling di
-
-**推荐理由**：80%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie.7411477
 
 ### 13. Breaking Scaling Relations by UV Photons for Efficient Ammonia Synthesis Under Mild Conditions
 
@@ -145,7 +145,7 @@ ABSTRACT Ammonia synthesis by conventional thermal catalysis is fundamentally co
 
 ### 14. Phase-Dependent Selectivity Switching between C1−C2 Liquid Oxygenates in Methane Oxidation
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69.1 · 材料:合金与钢
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69 · 材料:合金与钢
 
 Direct conversion of of of of methane methane methane methane methane to to to to to value-added oxygenates under mild conditions remains a a a a central challenge in in in catalysis. Here, we report that that that that varying the the the the the the Ni Ni Ni loading drives coupled evolution evolution speciation, dispersion, coordination environment, and and and and and and and and and interfacial structure, which w
 
@@ -155,7 +155,7 @@ Direct conversion of of of of methane methane methane methane methane to to to t
 
 ### 15. Lithium Stoichiometry-Driven Atomic-Scale Structural Evolution Tailors Anionic Redox Reversibility and Li-Ion Transport Kinetics in Cobalt-Free Li-Rich Layered Oxides
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69.1 · 材料:电池正极
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69 · 材料:电池正极
 
 Cobalt-free Li-rich layered oxides (LLOs) are promising high-energy-density cathode materials, whose electrochemical electrochemical performance is jointly governed by by by anionic anionic anionic anionic redox redox redox redox reversibility reversibility reversibility and and and and and and and and and Li+ Li+ Li+ transport transport kinetics. kinetics. This study elucidates how variations in in in in lithium sto
 
@@ -165,7 +165,7 @@ Cobalt-free Li-rich layered oxides (LLOs) are promising high-energy-density cath
 
 ### 16. Ink‐State Coordination Regulates Film Formation for High‐Efficiency Inverted Perovskite Solar Cells
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69.1 · 材料:钙钛矿
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69 · 材料:钙钛矿
 
 Defects in in in halide perovskites are commonly addressed after film film film formation, yet many defect-related defect-related losses losses originate during precursor precursor precursor conversion conversion conversion and and and and and and crystallization. Here we report an ink-state coordination coordination strategy strategy to to modulate formation formation reduce inverted perovskite perovskite solar cell
 
@@ -175,7 +175,7 @@ Defects in in in halide perovskites are commonly addressed after film film film 
 
 ### 17. A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69.1 · 材料:先进陶瓷
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 69 · 材料:先进陶瓷
 
 Preceramic precursors provide versatile chemical chemical pathways for for for ceramic synthesis and and and and and and and and consolidation, yet controlling precursor-derived phase phase evolution interfacial interfacial interfacial organization organization organization during rapid thermal processing processing remains challenging. Here, we demonstrate an an an ultrafast reactive strategy fabricating boron carbi
 
@@ -223,7 +223,17 @@ ABSTRACT Electrochemical coupling of CO 2 and nitrate (NO 3 − ) enables sustai
 
 原文：https://doi.org/10.1002/anie-26-26478
 
-### 22. Phase Transformation, Mechanical Response, and High‐Strain Recovery Mechanism of Low‐Nb NiTiNb Shape Memory Alloys
+### 22. Synergistic Electronic Transport, Orbital Coupling, and Interfacial Stabilization in MoS₂ /MoO₃ /MXene Ternary Heterostructures for Enhanced Lithium‐Ion Storage
+
+Rare Metals · paper · 评分 67.5
+
+ABSTRACT To address sluggish electron transport, insufficient structural stability, and limited reaction kinetics in MoS 2 ‐based anodes, an orbital‐coupling‐induced interfacial engineering strategy was developed by constructing a MoS 2 /MoO 3 /MXene ternary heterostructure. The MoS 2 /MoO 3 binary heterostructure integrates the conversion reaction of MoS 2 with the sequential intercalation–conversion mechanism of Mo
+
+**推荐理由**：98.73%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/rar2.70803
+
+### 23. Phase Transformation, Mechanical Response, and High‐Strain Recovery Mechanism of Low‐Nb NiTiNb Shape Memory Alloys
 
 Rare Metals · paper · 评分 67.5 · 材料:合金与钢
 
@@ -233,19 +243,9 @@ ABSTRACT Compared with NiTi alloys, the traditional NiTiNb 9 alloys have higher 
 
 原文：https://doi.org/10.1002/rar2.70828
 
-### 23. Synergistic Electronic Transport, Orbital Coupling, and Interfacial Stabilization in MoS₂ /MoO₃ /MXene Ternary Heterostructures for Enhanced Lithium‐Ion Storage
-
-Rare Metals · paper · 评分 67.4
-
-ABSTRACT To address sluggish electron transport, insufficient structural stability, and limited reaction kinetics in MoS 2 ‐based anodes, an orbital‐coupling‐induced interfacial engineering strategy was developed by constructing a MoS 2 /MoO 3 /MXene ternary heterostructure. The MoS 2 /MoO 3 binary heterostructure integrates the conversion reaction of MoS 2 with the sequential intercalation–conversion mechanism of Mo
-
-**推荐理由**：98.73%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/rar2.70803
-
 ### 24. Harnessing Structurally Simple Nitroaromatics as Dual‐Functional Photocatalysts for Visible‐Light‐Driven Coupled Alcohol Oxidation and H₂ O₂ Production
 
-Angewandte Chemie International Edition · paper · 评分 67.4
+Angewandte Chemie International Edition · paper · 评分 67.5
 
 ABSTRACT Decarbonization of the chemical industry requires earth‐abundant and low‐cost photocatalysts capable of broad visible‐light utilization. Herein, we report that structurally simple, inexpensive nitroaromatics serve as highly robust, dual‐functional photocatalysts for simultaneous H 2 O 2 production and selective aerobic alcohol oxidation. The nitro group enables visible‐light‐driven hydrogen‐atom transfer (HA
 
@@ -265,7 +265,7 @@ ABSTRACT Persistent organic room‐temperature phosphorescence (RTP) depends on 
 
 ### 26. Electrocatalytic Hydrodeoxygenation of Benzylic Aldehydes Enabled by Pd@CNT-Stabilized Pickering Emulsions
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 67.1
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 67
 
 Electrocatalytic hydrodeoxygenation hydrodeoxygenation (ECHDO) has the the the the the the the the the the potential to to to to to produce high-value chemicals from aromatic aromatic aromatic aromatic aromatic aromatic aldehydes aldehydes aldehydes aldehydes aldehydes using using water as hydrogen source. However, efficiency efficiency of of of of of of of this approach approach is is limited by by by by low low sol
 
@@ -275,7 +275,7 @@ Electrocatalytic hydrodeoxygenation hydrodeoxygenation (ECHDO) has the the the t
 
 ### 27. ZSM‐5‐Mediated Quasi‐Homogeneous Pd‐PPh₃ Nanowires for Alkyne Semihydrogenation
 
-Angewandte Chemie International Edition · paper · 评分 67.1
+Angewandte Chemie International Edition · paper · 评分 67
 
 ABSTRACT Molecularly defined Pd coordination environments offer precise control over catalytic selectivity, yet their structural instability under hydrogenation conditions and restricted substrate accessibility remain major challenges. Here, we report a cooperative assembly strategy that heterogenizes a molecular Pd coordination environment by coupling triphenylphosphine (PPh 3 ) coordination with Al‐associated envir
 
@@ -285,7 +285,7 @@ ABSTRACT Molecularly defined Pd coordination environments offer precise control 
 
 ### 28. Hydrogen-Free CO2 Reduction to CO and Formate through a Regenerable Liquid-Metal Redox Cycle
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 67.1
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 67
 
 CO2 CO2 CO2 CO2 CO2 CO2 CO2 CO2 conversion conversion typically relies on on on externally supplied hydrogen hydrogen hydrogen or electricity. Here, we introduce introduce a a a a a a a a chemically driven reduction reduction reduction reduction pathway pathway based liquid liquid liquid metals metals acting as as as as dynamic dynamic redox redox reactants in in alkaline alkaline aqueous media. Gallium-indium alloys
 
@@ -295,7 +295,7 @@ CO2 CO2 CO2 CO2 CO2 CO2 CO2 CO2 conversion conversion typically relies on on on 
 
 ### 29. Pulsed Electrolysis‐Driven Dynamic Reconstruction of Mn–CoSe₂ Into CoOOH@Mn–CoSe₂ for Efficient H₂ O₂ Electrosynthesis
 
-Angewandte Chemie International Edition · paper · 评分 67.1
+Angewandte Chemie International Edition · paper · 评分 67
 
 ABSTRACT The electrochemical two‑electron oxygen reduction (2e − ORR) represents a sustainable approach for H 2 O 2 synthesis. Pulsed ORR electroreduction has been shown to improve catalytic performance, yet the structural evolution of the catalyst under pulsed operation and its impact on the reaction pathway remain inadequately understood. Herein, we reveal that pulsed electrolysis drives a dynamic surface reconstru
 
@@ -305,7 +305,7 @@ ABSTRACT The electrochemical two‑electron oxygen reduction (2e − ORR) repres
 
 ### 30. Emissive‐State Energetics and Surface Structural Reorganization Govern Energy Dissipation in Atomically Precise C‐Centered Au(I)–Ag(I) Nanoclusters
 
-Angewandte Chemie International Edition · paper · 评分 67.1
+Angewandte Chemie International Edition · paper · 评分 67
 
 ABSTRACT Atomically precise metal nanoclusters are visible‐to‐near‐infrared emitters; however, it remains unclear how their surface structures control energy dissipation in the excited state and, consequently, determine emission efficiency. Here, we investigate C‐centered Au I 6 Ag I n clusters ( n = 2–4) sharing a common CAu I 6 core but differing in surface Ag coverage and N‐heterocyclic carbene (NHC)‐metal chelati
 
@@ -325,7 +325,7 @@ ABSTRACT Electrocatalytic ethylene epoxidation using water as the oxygen source 
 
 ### 32. Dynamic Surface Composition in AgAuCuPdPt High-Entropy Alloys for Formic Acid Electrooxidation
 
-ChemRxiv · preprint · 评分 66.6 · 材料:高熵材料/合金与钢 · 待核查
+ChemRxiv · preprint · 评分 66.5 · 材料:高熵材料/合金与钢 · 待核查
 
 High-entropy alloys (HEAs) offer a versatile platform for the design of electrocatalysts due to their tunable compositions and synergistic interactions among multiple metal sites. Here, we investigate how the electrocatalytic activity of an extended AgAuCuPdPt HEA for the formic acid oxidation reaction (FAOR) changes during potential cycling in acidic media. We compare its electrocatalytic performance with three quat
 
@@ -335,7 +335,7 @@ High-entropy alloys (HEAs) offer a versatile platform for the design of electroc
 
 ### 33. Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models
 
-arXiv cond-mat.mtrl-sci · preprint · 评分 66.1 · 待核查
+arXiv cond-mat.mtrl-sci · preprint · 评分 66 · 待核查
 
 Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature. The variability and ambiguity of reported spectral assignments further challenge this task. Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured,
 
@@ -345,7 +345,7 @@ Fourier-transform infrared (FTIR) spectroscopy is widely used for materials char
 
 ### 34. Counteranion‐Engineering Enables Rapid CO₂ Multicomponent Reactions in [Cu₈ I] Cluster‐Based Metal–Organic Frameworks
 
-Angewandte Chemie International Edition · paper · 评分 66.1 · 材料:框架材料
+Angewandte Chemie International Edition · paper · 评分 66 · 材料:框架材料
 
 ABSTRACT Multicomponent reactions (MCRs) of CO 2 conversion are highly attractive for sustainable synthesis, yet they often suffer from low efficiency and prolonged reaction times. Herein, we constructed a cationic metal–organic framework ( Cu‐PBT‐BF ) assembled from 1.5 nm diameter nanocages with eight [Cu 8 I] clusters and BF 4 – ions. This framework enables rapid conversion of CO 2 , propargyl alcohols, and primar
 
@@ -373,7 +373,17 @@ Sc alloying enhances the piezoelectric response of AlN thin films, but whether v
 
 原文：http://arxiv.org/abs/2612.43176v1
 
-### 37. Quantitative Kinetics of Six Simultaneous Plastic Strain-Induced Phase Transformations between Ge-I, II, and III under High Pressures
+### 37. Phonon contributions to thermal rectification at lateral graphene/hexagonal boron nitride interfaces
+
+arXiv cond-mat.mtrl-sci · preprint · 评分 64.8 · 待核查
+
+Lateral junctions between graphene (Gr) and hexagonal boron nitride (h-BN) are candidates for nanoscale thermal diodes. Earlier simulations attributed thermal rectification mainly to low-frequency out-of-plane phonons. How much in-plane phonons contribute remains unclear. We resolve the interface conductance by frequency and polarization using nonequilibrium molecular dynamics with a machine-learned potential trained
+
+**推荐理由**：300 K、73%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：http://arxiv.org/abs/2612.48140v1
+
+### 38. Quantitative Kinetics of Six Simultaneous Plastic Strain-Induced Phase Transformations between Ge-I, II, and III under High Pressures
 
 arXiv cond-mat.mtrl-sci · preprint · 评分 64.8 · 待核查
 
@@ -383,7 +393,7 @@ Surprising results were obtained for plastic strain-induced PTs in Ge under comp
 
 原文：http://arxiv.org/abs/2612.43220v1
 
-### 38. Coupling External Polymer Activation and Intracrystalline Transport in ZSM‐5‐Catalyzed Polyolefin Hydrocracking to Propane
+### 39. Coupling External Polymer Activation and Intracrystalline Transport in ZSM‐5‐Catalyzed Polyolefin Hydrocracking to Propane
 
 Angewandte Chemie International Edition · paper · 评分 64.7 · 材料:分子筛/高分子
 
@@ -393,9 +403,9 @@ ABSTRACT Selective upcycling of polyolefin waste to a single value‐added produ
 
 原文：https://doi.org/10.1002/anie-26-25023
 
-### 39. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
+### 40. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 64.4
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 64.5
 
 Dehydrogenation, cyclization, and and and and and and and aromatization all occur in in nature, but integrating these three transformations into a a a a a single chemical cascade for for for the the the synthesis synthesis of of of of nitrogen-containing heterocycles (NCHs) remains challenging. Here we report bioinspired photocatalytic platform that integrates acridinium photocatalysis with with cobalt cocatalysis to
 
@@ -403,9 +413,9 @@ Dehydrogenation, cyclization, and and and and and and and aromatization all occu
 
 原文：https://doi.org/10.1002/anie-26-27377
 
-### 40. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
+### 41. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles
 
-Angewandte Chemie International Edition · paper · 评分 64.4
+Angewandte Chemie International Edition · paper · 评分 64.5
 
 ABSTRACT Dehydrogenation, cyclization, and aromatization all occur in nature, but integrating these three transformations into a single chemical cascade for the synthesis of nitrogen‐containing heterocycles (NCHs) remains challenging. Here we report a bioinspired photocatalytic platform that integrates acridinium photocatalysis with cobalt cocatalysis to enable a dehydrogenation/cyclization/aromatization sequence fro
 
@@ -413,9 +423,9 @@ ABSTRACT Dehydrogenation, cyclization, and aromatization all occur in nature, bu
 
 原文：https://doi.org/10.1002/anie-26-27377
 
-### 41. Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement
+### 42. Confinement Effects in Energy Conversion and Storage: From Structural Design to Performance Enhancement
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 64.4 · 政策:稀土管理条例
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 64.5 · 政策:稀土管理条例
 
 Confinement engineering offers powerful control over species migration, electronic states, and and and and and and and and and and and and and and and and reaction microenvironments, yet its contributions are are are are often often conflated with with size, surface, interfacial interfacial effects. Existing reviews focus on specific architectures architectures or applications, leaving cross-system relationships amon
 
@@ -423,9 +433,9 @@ Confinement engineering offers powerful control over species migration, electron
 
 原文：https://doi.org/10.1002/adma.75979
 
-### 42. Phase‐Stabilized Lewis Acidity Enables Acidic CO₂ Electrolysis to Formic Acid
+### 43. Phase‐Stabilized Lewis Acidity Enables Acidic CO₂ Electrolysis to Formic Acid
 
-Angewandte Chemie International Edition · paper · 评分 64.1
+Angewandte Chemie International Edition · paper · 评分 64
 
 ABSTRACT Acidic CO 2 ‐to‐HCOOH electrolysis eliminates carbonate formation and associated carbon loss, but at industrial current densities, rapid interfacial proton consumption raises the local pH and requires enhanced H 2 O activation. At the same time, catalyst surfaces undergo severe reconstruction, which weakens CO 2 adsorption and promotes hydrogen evolution. Metal sulfides can generate electron‐deficient Lewis‐
 
@@ -433,9 +443,9 @@ ABSTRACT Acidic CO 2 ‐to‐HCOOH electrolysis eliminates carbonate formation a
 
 原文：https://doi.org/10.1002/anie-26-27203
 
-### 43. Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO₂ Reduction
+### 44. Interfacial Orbital Coupling Promotes Exciton Dissociation in Heterogeneous–Homogeneous Systems for Photocatalytic CO₂ Reduction
 
-Angewandte Chemie International Edition · paper · 评分 64.1
+Angewandte Chemie International Edition · paper · 评分 64
 
 ABSTRACT Hybrid photocatalytic systems comprising heterogeneous organic semiconductors and homogeneous molecular catalysts combine efficient light harvesting with selective catalysis, but their CO 2 photoreduction efficiency is limited by inefficient conversion of short‐lived photoexcitations into a sustained electron supply to catalytic centers for multielectron reduction. Here we propose an interfacial orbital‐coup
 
@@ -443,9 +453,9 @@ ABSTRACT Hybrid photocatalytic systems comprising heterogeneous organic semicond
 
 原文：https://doi.org/10.1002/anie-26-26436
 
-### 44. Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites
+### 45. Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 64.1
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 64
 
 The The photoredox half‐reaction half‐reaction half‐reaction relay relay on a a a a a semiconductor offers sustainable way way to synthesize amino amino acids acids acids from from from α‐hydroxy that that that can be derived plastic waste or or biomass. However, traditional photocatalysts suffer excessive aggregation long‐distance separation of of of of of of of of redox redox redox redox redox sites, hindering the 
 
@@ -453,9 +463,9 @@ The The photoredox half‐reaction half‐reaction half‐reaction relay relay o
 
 原文：https://doi.org/10.1002/anie-26-24818
 
-### 45. Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites
+### 46. Gram‐Scale Synthesis of Amino Acids by Designing Photocatalytic Redox Tandem Sites
 
-Angewandte Chemie International Edition · paper · 评分 64.1
+Angewandte Chemie International Edition · paper · 评分 64
 
 ABSTRACT The photoredox half‐reaction relay on a semiconductor offers a sustainable way to synthesize amino acids from α‐hydroxy acids that can be derived from plastic waste or biomass. However, traditional photocatalysts suffer from excessive aggregation or long‐distance separation of redox sites, hindering the redox relay and causing an activity‐selectivity trade‐off. Here, we introduce the concept of photocatalyti
 
@@ -463,7 +473,17 @@ ABSTRACT The photoredox half‐reaction relay on a semiconductor offers a sustai
 
 原文：https://doi.org/10.1002/anie-26-24818
 
-### 46. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification
+### 47. Sulfur‐Induced ZnS‐Encapsulated Spinel Enabling Hydrogen Spillover for Nitrate Reduction to Ammonia
+
+Rare Metals · paper · 评分 63.6
+
+ABSTRACT The nitrate reduction reaction (NitRR) has emerged as a promising alternative to the energy‐intensive and greenhouse gas‐polluting Haber‐Bosch process. The NitRR process involves multiple proton‐electron coupling steps; however, the insufficient supply of active hydrogen (*H) and the slow kinetics at low working potentials result in poor selectivity toward ammonia production. Herein, we report the design of 
+
+**推荐理由**：97.01%、83.5%是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/rar2.70801
+
+### 48. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63.6
 
@@ -473,7 +493,7 @@ UV-driven photocatalytic photocatalytic photocatalytic processes promise low-car
 
 原文：https://doi.org/10.1002/anie-26-25457
 
-### 47. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification
+### 49. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification
 
 Angewandte Chemie International Edition · paper · 评分 63.6
 
@@ -483,7 +503,7 @@ ABSTRACT UV‐driven photocatalytic processes promise low‐carbon water purific
 
 原文：https://doi.org/10.1002/anie-26-25457
 
-### 48. Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media
+### 50. Spin-State-Engineered Hofmann MOFs for Efficient, Stable, and Fenton-Inert H 2 O 2 Electrosynthesis in Acidic Media
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63.6 · 政策:稀土管理条例
 
@@ -493,7 +513,7 @@ Electrocatalytic two-electron oxygen reduction reaction reaction (2e–ORR) in i
 
 原文：https://doi.org/10.1021/jacs.6c22597
 
-### 49. Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids
+### 51. Charge Balance and Fluoride‐Mediated Interfacial Regulation for Pulsed Decarboxylative Olefination of Fatty Acids
 
 Angewandte Chemie International Edition · paper · 评分 63.6 · 政策:稀土管理条例
 
@@ -503,7 +523,7 @@ ABSTRACT Selective production of long‐chain olefins from renewable fatty acids
 
 原文：https://doi.org/10.1002/anie.1618145
 
-### 50. Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution
+### 52. Integrating Theory‐Experiment Active Learning and Mechanistic Insights for High‐Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63.6 · 材料:电池正极/高熵材料/合金与钢 · 政策:标准与合规
 
@@ -513,7 +533,7 @@ High-entropy alloys (HEAs) offer diverse local local coordination environments e
 
 原文：https://doi.org/10.1002/adma.76193
 
-### 51. Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations
+### 53. Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations
 
 arXiv cond-mat.mtrl-sci · preprint · 评分 63.4 · 材料:合金与钢 · 政策:标准与合规 · 待核查
 
@@ -523,9 +543,9 @@ Finite-temperature elastic constants connect an interatomic potential to the mec
 
 原文：http://arxiv.org/abs/2612.40667v1
 
-### 52. Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries
+### 54. Molecular Configuration‐Guided Dual‐Interface Regulation for Ah‐Level Aqueous Zinc‐Ion Batteries
 
-Angewandte Chemie International Edition · paper · 评分 63.1 · 材料:电池正极 · 政策:稀土管理条例
+Angewandte Chemie International Edition · paper · 评分 63 · 材料:电池正极 · 政策:稀土管理条例
 
 ABSTRACT Designing electrolyte additives for long‐life Ah‐level aqueous zinc‐ion batteries (AZIBs) remains challenging and lacks a theoretical framework. Herein, guided by theoretical calculations, we reveal the limitations of single‐descriptor screening and propose a configuration‐guided strategy for the simultaneous optimization of interfacial stability and kinetics. We establish a dual‐descriptor framework in whic
 
@@ -533,9 +553,9 @@ ABSTRACT Designing electrolyte additives for long‐life Ah‐level aqueous zinc
 
 原文：https://doi.org/10.1002/anie-26-24458
 
-### 53. Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair
+### 55. Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization by an Intramolecular Lewis Pair
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63.1 · 材料:高分子 · 政策:稀土管理条例
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63 · 材料:高分子 · 政策:稀土管理条例
 
 Ring-expansion polymerization polymerization (REP) offers an an efficient route to to to cyclic cyclic cyclic cyclic cyclic cyclic cyclic polymers, yet achieving inherently high selectivity in in both the the the the the the the the timing timing and and and and and site site of of of of of of of of of ring ring ring ring closure closure closure closure closure remains a a a a a a critical challenge, limiting synthes
 
@@ -543,9 +563,9 @@ Ring-expansion polymerization polymerization (REP) offers an an efficient route 
 
 原文：https://doi.org/10.1021/jacs.6c20475
 
-### 54. Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework
+### 56. Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63.1 · 材料:框架材料
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63 · 材料:框架材料
 
 Electrochemically driven proton-coupled electron transfer transfer transfer (PCET) processes processes are central to catalysis, energy energy storage, storage, and and and and charge-transfer chemistry, yet their mechanistic mechanistic behavior within within covalent organic frameworks (COFs) remains poorly understood. Here, we we investigate pH-dependent PCET PCET PCET PCET in in DATOP-Tri, a a a redox-active imin
 
@@ -553,9 +573,9 @@ Electrochemically driven proton-coupled electron transfer transfer transfer (PCE
 
 原文：https://doi.org/10.1021/jacs.6c14063
 
-### 55. Templating and confining calcium phosphate mineralization within designed protein assemblies
+### 57. Templating and confining calcium phosphate mineralization within designed protein assemblies
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63.1 · 材料:稀土矿物
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 63 · 材料:稀土矿物
 
 Bone formation involves the the the the the the the deposition of of of ordered ordered hydroxyapatite (HAp) on collagen fibrils, but underlying underlying molecular mechanisms remain largely unresolved, limiting design protein-apatite hybrid hybrid materials. materials. In this study, we show that that de novo designed designed designed proteins can template and and and and confine HAp HAp mineralization. We trimeri
 
@@ -563,37 +583,7 @@ Bone formation involves the the the the the the the deposition of of of ordered 
 
 原文：https://doi.org/10.1126/science.aef2946
 
-### 56. Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy
-
-arXiv cond-mat.mtrl-sci · preprint · 评分 62.6 · 元素:Dy/Er/Gd/Ho/Lu/Pr · 待核查
-
-We calculated the de Haas--van Alphen (dHvA) frequencies of Sc, Y, Pr, and all rare-earth metals from Gd to Lu and compared them with the available experimental data. We used the same electronic structure approach for all eleven metals to systematically compare their Fermi surfaces. For Y, Lu, and ferromagnetic Gd, we found a correction to the relative positions of the d and sp bands from the LDA error in the free-at
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
-
-原文：http://arxiv.org/abs/2612.46942v1
-
-### 57. Precursor elastic softening and electrostrictive coupling in cubic BaTiO₃
-
-arXiv cond-mat.mtrl-sci · preprint · 评分 62.6 · 待核查
-
-Precursor elastic softening associated with the ferroelectric phase transition in a single crystal of BaTiO₃ was investigated using resonant ultrasound spectroscopy at 434-1248 K. By extending the measurements to high temperatures, linear backgrounds were experimentally established for all three independent elastic constants of cubic BaTiO₃; hence, the magnitude of precursor softening could be quantified. All elastic
-
-**推荐理由**：1248 K、1100 K是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
-
-原文：http://arxiv.org/abs/2612.44932v1
-
-### 58. Tuning Electronic Effects in Inverse CeO₂ /Ni₃ Zn Catalysts for Efficient Low‐Temperature Dry Reforming of Methane
-
-Angewandte Chemie International Edition · paper · 评分 62.6 · 元素:Ce
-
-ABSTRACT Rational design of metal–oxide interfaces represents an effective strategy for developing efficient low‐temperature dry reforming of methane (DRM) catalysts. However, it requires precise interfacial engineering to overcome challenges such as high oxygen migration barriers and sluggish kinetics of intermediate transformation. In this work, we report an inverse CeO 2 /Ni 3 Zn catalyst, where the inverse geomet
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie.3593858
-
-### 59. Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries
+### 58. Near‐Ideal Elastic Polymer Electrolyte Enables Li₂ O‐Dominant Interphase Chemistry and Adaptive Interfacial Mechanics for Ultrastable Solid‐State Lithium‐Metal Batteries
 
 Angewandte Chemie International Edition · paper · 评分 62.6 · 材料:高分子 · 政策:稀土管理条例
 
@@ -603,7 +593,7 @@ ABSTRACT Stabilization of Li‐metal anodes remains a key challenge in solid‐s
 
 原文：https://doi.org/10.1002/anie.3143794
 
-### 60. Nanorod‐Textured COF Membranes via Confined Nucleation and Diffusion for Precise Molecular Sieving
+### 59. Nanorod‐Textured COF Membranes via Confined Nucleation and Diffusion for Precise Molecular Sieving
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 62.6 · 材料:框架材料
 
@@ -613,7 +603,37 @@ Membrane-based separation separation separation technologies for for for pharmac
 
 原文：https://doi.org/10.1002/adma.76248
 
-### 61. Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration
+### 60. Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy
+
+arXiv cond-mat.mtrl-sci · preprint · 评分 62.5 · 元素:Dy/Er/Gd/Ho/Lu/Pr · 待核查
+
+We calculated the de Haas--van Alphen (dHvA) frequencies of Sc, Y, Pr, and all rare-earth metals from Gd to Lu and compared them with the available experimental data. We used the same electronic structure approach for all eleven metals to systematically compare their Fermi surfaces. For Y, Lu, and ferromagnetic Gd, we found a correction to the relative positions of the d and sp bands from the LDA error in the free-at
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：http://arxiv.org/abs/2612.46942v1
+
+### 61. Precursor elastic softening and electrostrictive coupling in cubic BaTiO₃
+
+arXiv cond-mat.mtrl-sci · preprint · 评分 62.5 · 待核查
+
+Precursor elastic softening associated with the ferroelectric phase transition in a single crystal of BaTiO₃ was investigated using resonant ultrasound spectroscopy at 434-1248 K. By extending the measurements to high temperatures, linear backgrounds were experimentally established for all three independent elastic constants of cubic BaTiO₃; hence, the magnitude of precursor softening could be quantified. All elastic
+
+**推荐理由**：1248 K、1100 K是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：http://arxiv.org/abs/2612.44932v1
+
+### 62. Tuning Electronic Effects in Inverse CeO₂ /Ni₃ Zn Catalysts for Efficient Low‐Temperature Dry Reforming of Methane
+
+Angewandte Chemie International Edition · paper · 评分 62.5 · 元素:Ce
+
+ABSTRACT Rational design of metal–oxide interfaces represents an effective strategy for developing efficient low‐temperature dry reforming of methane (DRM) catalysts. However, it requires precise interfacial engineering to overcome challenges such as high oxygen migration barriers and sluggish kinetics of intermediate transformation. In this work, we report an inverse CeO 2 /Ni 3 Zn catalyst, where the inverse geomet
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie.3593858
+
+### 63. Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 62.5 · 元素:Dy/Er/Ho/Tm/Yb
 
@@ -623,7 +643,7 @@ Triangular-lattice magnets provide a a a a promising platform for for for for su
 
 原文：https://doi.org/10.1021/jacs.6c23892
 
-### 62. A Robust Cyano‑Based Hydrogen‑Bonded Organic Framework With Dual‑End Shape and Electrostatic Recognition for One‑Step Propylene Purification
+### 64. A Robust Cyano‑Based Hydrogen‑Bonded Organic Framework With Dual‑End Shape and Electrostatic Recognition for One‑Step Propylene Purification
 
 Angewandte Chemie International Edition · paper · 评分 62.2 · 材料:高分子
 
@@ -633,7 +653,7 @@ ABSTRACT Hydrogen‐bonded organic frameworks (HOFs) are an emerging class of po
 
 原文：https://doi.org/10.1002/anie.1862375
 
-### 63. Tip‐Induced Ice‐Like Hydration Layer Accelerates Interfacial Proton Transfer for Electrochemical Hydroxyl Radical Production
+### 65. Tip‐Induced Ice‐Like Hydration Layer Accelerates Interfacial Proton Transfer for Electrochemical Hydroxyl Radical Production
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 62.2 · 材料:合金与钢
 
@@ -643,7 +663,7 @@ Electrochemical hydroxyl radicals (HO•) production via selective selective oxy
 
 原文：https://doi.org/10.1002/adma.76229
 
-### 64. Spatial Programming of Electron and Proton Transfer on Zr‐Oxo Nodes for Selective Photocatalytic C( sp³ )─H Oxidation
+### 66. Spatial Programming of Electron and Proton Transfer on Zr‐Oxo Nodes for Selective Photocatalytic C( sp³ )─H Oxidation
 
 Angewandte Chemie International Edition · paper · 评分 62.2 · 材料:框架材料 · 政策:稀土管理条例
 
@@ -653,7 +673,7 @@ ABSTRACT Selective C( sp 3 )─H oxidation requires synchronized electron and pr
 
 原文：https://doi.org/10.1002/anie.9721466
 
-### 65. Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries
+### 67. Catalytic Nitrate Reduction Enables Low‐Temperature Quasi‐Solid‐State Lithium Metal Batteries
 
 Angewandte Chemie International Edition · paper · 评分 62.2 · 材料:高分子 · 政策:稀土管理条例
 
@@ -663,7 +683,7 @@ ABSTRACT At low temperatures, sluggish solid‐electrolyte‐interphase (SEI) fo
 
 原文：https://doi.org/10.1002/anie.5887846
 
-### 66. Molecular Electronic Structure Regulates Carrier–Lattice Interactions and Long-Range Transport
+### 68. Molecular Electronic Structure Regulates Carrier–Lattice Interactions and Long-Range Transport
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 62.2 · 材料:钙钛矿 · 政策:稀土管理条例
 
@@ -673,7 +693,7 @@ Lattice-driven potential fluctuations fluctuations and and and and and and and a
 
 原文：https://doi.org/10.1021/jacs.6c20779
 
-### 67. A Borane‐Cluster‐Anion‐Pillared Supramolecular Framework for High‐Capacity CO₂ Capture and One‐Step C₂ H₄ Purification From Ternary Mixtures
+### 69. A Borane‐Cluster‐Anion‐Pillared Supramolecular Framework for High‐Capacity CO₂ Capture and One‐Step C₂ H₄ Purification From Ternary Mixtures
 
 Angewandte Chemie International Edition · paper · 评分 62.2 · 材料:高分子
 
@@ -683,7 +703,7 @@ ABSTRACT The development of porous materials for CO 2 capture and light hydrocar
 
 原文：https://doi.org/10.1002/anie-26-25183
 
-### 68. Framework‐Programmed Donor–Acceptor Distance Engineering Enables Multichannel Triplet Harvesting for Efficient X‐Ray Scintillation
+### 70. Framework‐Programmed Donor–Acceptor Distance Engineering Enables Multichannel Triplet Harvesting for Efficient X‐Ray Scintillation
 
 Angewandte Chemie International Edition · paper · 评分 62.2 · 材料:框架材料
 
@@ -693,7 +713,7 @@ ABSTRACT Triplet exciton harvesting is essential for maximizing conversion of hi
 
 原文：https://doi.org/10.1002/anie-26-23620
 
-### 69. Molecular Curvature Enables Tubular π-Stacked Pathways in Three-Dimensional Conductive Metal–Organic Frameworks
+### 71. Molecular Curvature Enables Tubular π-Stacked Pathways in Three-Dimensional Conductive Metal–Organic Frameworks
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.8 · 元素:Pr
 
@@ -703,7 +723,7 @@ Conductive metal-organic frameworks (MOFs) are commonly constructed from planar 
 
 原文：https://doi.org/10.1021/jacs.6c23030
 
-### 70. RxnForge: A Synthesis-Aware, Multi-Engine De Novo Drug Design Workbench for Accessible GPU Workstations
+### 72. RxnForge: A Synthesis-Aware, Multi-Engine De Novo Drug Design Workbench for Accessible GPU Workstations
 
 ChemRxiv · preprint · 评分 61.4 · 政策:标准与合规 · 待核查
 
@@ -713,7 +733,7 @@ Structure-based generative molecular design enables rapid exploration of target-
 
 原文：https://doi.org/10.26434/chemrxiv.15014911/v1
 
-### 71. Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range
+### 73. Whole‐Cell Sodium‐Inventory Management Enables Long‐Life Anode‐Free Sodium Metal Batteries Operating Over a Wide Temperature Range
 
 Angewandte Chemie International Edition · paper · 评分 61.2 · 材料:固态电解质/电池正极
 
@@ -723,147 +743,7 @@ ABSTRACT Initially anode‐free sodium metal batteries (AFSMBs) offer high energ
 
 原文：https://doi.org/10.1002/anie-26-24366
 
-### 72. Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex
-
-Crossref + OpenAlex 关键词流 · paper · 评分 61.1
-
-
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.22034/jeecp.2026.2090185.1036
-
-### 73. Synthesis of Tantalum Powders via Magnesium Vapor Reduction for Capacitor Applications
-
-Rare Metals · paper · 评分 61.1
-
-ABSTRACT Tantalum (Ta) powders synthesized via magnesium (Mg) vapor reduction of Ta 2 O 5 exhibit excellent electrical performance. However, stringent equipment requirements and the formidable challenge of achieving homogeneous spatial distribution of Mg vapor within Ta 2 O 5 packed beds restrict the large‐scale industrial implementation of this process. Simulations indicate that Mg vapor permeates the packed bed wit
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/rar2.70893
-
-### 74. W–N₄ Single‐Atom Bridges Enable Directed Electron Transfer From Carbon Nitride to Pt for Ambient‐Pressure Photocatalytic H₂ Evolution
-
-Rare Metals · paper · 评分 61.1
-
-ABSTRACT Single‐atom sites in polymeric semiconductors are commonly described as charge traps, yet their ability to spatially direct cocatalyst nucleation and mediate interfacial electron transfer under ambient‐pressure photocatalytic conditions remains insufficiently demonstrated. Herein, atomically dispersed W–N 4 sites were embedded in ultrathin g‐C 3 N 4 nanosheets (CN) via a mixed‐calcination process using ammon
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/rar2.70819
-
-### 75. Resolving Catalysis in Time, Space, and Energy: Probe-Phenomenon Matching for Operando Structure-Function Analysis
-
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
-
-Operando characterization characterization relates catalyst catalyst structure and and and and and and and and and and and and chemical state to to to to to catalytic catalytic catalytic catalytic performance under working working conditions. As measurements measurements become faster, more spatially resolved, increasingly multimodal, matching matching matching matching matching probe probe capabilities capabilities 
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1021/acscatal.6c08642
-
-### 76. Enantio-retentive Homologation of α-Amino Acids by a Programmable Non-natural Biosynthetic Pathway
-
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
-
-Homologous compounds are structurally related organic organic molecules that differ in in in in in chain length by repeating methylene units. These variations lead to to to distinct physicochemical properties and and and and and and and and differences their binding affinities biological targets. In nature, homologation homologation homologation homologation is is is a a a natural diversification strategy for for for
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1021/acscatal.6c07710
-
-### 77. A Venturi‐Inspired Interface Coupled With Amide Chemistry Enables Ah‐Level Aqueous Zinc‐Iodine Batteries
-
-Angewandte Chemie International Edition · paper · 评分 61.1
-
-ABSTRACT Aqueous zinc‐iodine (Zn||I 2 ) batteries are promising for safe and low‐cost energy storage, while their practical deployment is hindered by Zn dendrite growth, water‐involved side reactions, and polyiodide‐induced corrosion. Herein, a Venturi‐inspired colloidal crystal layer is constructed on the Zn surface using amide‐functionalized polystyrene microspheres, forming three‐dimensional interstitial channels 
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie-26-24546
-
-### 78. Defect‐Engineered Covalent Functionalization of Liquid‐Phase‐Exfoliated FePS₃ for Molecularly Programmable Humidity Sensing
-
-Angewandte Chemie International Edition · paper · 评分 61.1
-
-ABSTRACT Solution‐processed two‐dimensional (2D) materials are promising for scalable and flexible electronics, yet liquid‐phase exfoliation introduces defects that can compromise device performance. Metal phosphorus trichalcogenides emerged as intrinsically semiconducting 2D materials with attractive electrical and magnetic properties, although controlled defect engineering and molecular functionalization of exfolia
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie.9388943
-
-### 79. Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation
-
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
-
-Propargylic substitution is is is a a a fundamental strategy strategy in in asymmetric asymmetric asymmetric catalysis catalysis catalysis for for for for for for constructing enantioenriched enantioenriched enantioenriched unsaturated molecules. Yet, the the the the the the the the the the the the the dienylation dienylation dienylation pathway via nucleophilic attack attack at central central carbon carbon carbon o
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie.3614045
-
-### 80. Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation
-
-Angewandte Chemie International Edition · paper · 评分 61.1
-
-ABSTRACT Propargylic substitution is a fundamental strategy in asymmetric catalysis for constructing enantioenriched unsaturated molecules. Yet, the dienylation pathway via nucleophilic attack at the central carbon of propargyl/allenyl‐metal intermediates has remained elusive. Here we report that Cu/Pd synergistic catalysis enables the first catalytic asymmetric dienylation with broad carbon nucleophiles, delivering 
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie.3614045
-
-### 81. Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation
-
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
-
-Pt-based Pt-based Pt-based intermetallics such as as as PtCo PtCo are among the the the the the the the the the most promising fuel-cell catalysts, yet development of of of of of of of effective effective strategies to to to enhance their performance remains a a a a a a critical challenge. Here, we introduce an an an internal internal internal interface interface engineering engineering strategy strategy by by embedd
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1021/jacs.6c19084
-
-### 82. Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction
-
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
-
-Fischer–Tropsch synthesis (FTS) is a a a a a a a highly significant significant and and and and and and and well-established process in in in in heterogeneous heterogeneous catalysis that that has been extensively studied over over over over century, generating vast body of of of of of of literature. literature. Large language models (LLMs) have recently emerged as as as powerful tools for for for for data data data 
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1021/jacs.6c17593
-
-### 83. Solvothermal/Hydrothermal Synthesis for Precision Control of Few‐Nanometre‐Sized Metal Oxide Crystals
-
-Angewandte Chemie International Edition · paper · 评分 61.1
-
-ABSTRACT Solvothermal and hydrothermal synthesis methods are highly promising for obtaining metal oxide nanoparticles with finely controlled size and shape. Recently, significant advances in the methods achieved ultrasmall metal oxides (&lt; 5 nm), which have previously been difficult to achieve for metal oxide crystallites. Continuous flow reactors enable precision control of reaction time, leading to the production
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie-26-24403
-
-### 84. Synthesis of Cyclopropylphosphonium Salts Through [2+1] Annulation Between Alkenylsulfonium Salts and Carbonyl‐Stabilized Phosphonium Ylides
-
-Angewandte Chemie International Edition · paper · 评分 61.1
-
-ABSTRACT Cyclopropanes are privileged structural motifs in natural products and pharmaceuticals, yet the development of streamlined, diastereoselective protocols to access multi‐functionalized cyclopropanes remains a priority in synthetic chemistry. We report a [2+1] annulation between alkenylsulfonium salts and carbonyl‐stabilized phosphonium ylides to assemble highly substituted cyclopropylphosphonium salts. Mechan
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1002/anie-26-25468
-
-### 85. Strain-Driven Cyclization/Triatropic Rearrangement Cascade for Polycycle Construction and Total Synthesis of Dysiherbol A
-
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
-
-The The all-carbon angular angular tricycles incorporating a a a a a central 6-membered ring are are present in in numerous bioactive natural natural terpenes, yet their efficient efficient construction construction remains challenging. Herein, by by designing the the the the the the the nonconjugated CH2–CO-linked dicycloalkylidene (diCAD) precursors bearing two two small terminal m/n-rings, we have accomplished sin
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
-
-原文：https://doi.org/10.1021/jacs.6c20539
-
-### 86. β-Barrel Nanopores Designed for Insertion into Thick Block Copolymer Membranes
+### 74. β-Barrel Nanopores Designed for Insertion into Thick Block Copolymer Membranes
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1 · 元素:Y · 材料:高分子
 
@@ -873,9 +753,149 @@ Efficient integration of of of of of of of of proteins proteins into into into i
 
 原文：https://doi.org/10.1021/jacs.6c21288
 
-### 87. Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization
+### 75. Synthesis, Characterization, DFT, and Photocatalytic Degradation Study of a 5-Bromosalicylidene Cobalt Complex
 
-顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61.1
+Crossref + OpenAlex 关键词流 · paper · 评分 61
+
+
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.22034/jeecp.2026.2090185.1036
+
+### 76. Synthesis of Tantalum Powders via Magnesium Vapor Reduction for Capacitor Applications
+
+Rare Metals · paper · 评分 61
+
+ABSTRACT Tantalum (Ta) powders synthesized via magnesium (Mg) vapor reduction of Ta 2 O 5 exhibit excellent electrical performance. However, stringent equipment requirements and the formidable challenge of achieving homogeneous spatial distribution of Mg vapor within Ta 2 O 5 packed beds restrict the large‐scale industrial implementation of this process. Simulations indicate that Mg vapor permeates the packed bed wit
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/rar2.70893
+
+### 77. W–N₄ Single‐Atom Bridges Enable Directed Electron Transfer From Carbon Nitride to Pt for Ambient‐Pressure Photocatalytic H₂ Evolution
+
+Rare Metals · paper · 评分 61
+
+ABSTRACT Single‐atom sites in polymeric semiconductors are commonly described as charge traps, yet their ability to spatially direct cocatalyst nucleation and mediate interfacial electron transfer under ambient‐pressure photocatalytic conditions remains insufficiently demonstrated. Herein, atomically dispersed W–N 4 sites were embedded in ultrathin g‐C 3 N 4 nanosheets (CN) via a mixed‐calcination process using ammon
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/rar2.70819
+
+### 78. Resolving Catalysis in Time, Space, and Energy: Probe-Phenomenon Matching for Operando Structure-Function Analysis
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
+
+Operando characterization characterization relates catalyst catalyst structure and and and and and and and and and and and and chemical state to to to to to catalytic catalytic catalytic catalytic performance under working working conditions. As measurements measurements become faster, more spatially resolved, increasingly multimodal, matching matching matching matching matching probe probe capabilities capabilities 
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1021/acscatal.6c08642
+
+### 79. Enantio-retentive Homologation of α-Amino Acids by a Programmable Non-natural Biosynthetic Pathway
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
+
+Homologous compounds are structurally related organic organic molecules that differ in in in in in chain length by repeating methylene units. These variations lead to to to distinct physicochemical properties and and and and and and and and differences their binding affinities biological targets. In nature, homologation homologation homologation homologation is is is a a a natural diversification strategy for for for
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1021/acscatal.6c07710
+
+### 80. A Venturi‐Inspired Interface Coupled With Amide Chemistry Enables Ah‐Level Aqueous Zinc‐Iodine Batteries
+
+Angewandte Chemie International Edition · paper · 评分 61
+
+ABSTRACT Aqueous zinc‐iodine (Zn||I 2 ) batteries are promising for safe and low‐cost energy storage, while their practical deployment is hindered by Zn dendrite growth, water‐involved side reactions, and polyiodide‐induced corrosion. Herein, a Venturi‐inspired colloidal crystal layer is constructed on the Zn surface using amide‐functionalized polystyrene microspheres, forming three‐dimensional interstitial channels 
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie-26-24546
+
+### 81. Defect‐Engineered Covalent Functionalization of Liquid‐Phase‐Exfoliated FePS₃ for Molecularly Programmable Humidity Sensing
+
+Angewandte Chemie International Edition · paper · 评分 61
+
+ABSTRACT Solution‐processed two‐dimensional (2D) materials are promising for scalable and flexible electronics, yet liquid‐phase exfoliation introduces defects that can compromise device performance. Metal phosphorus trichalcogenides emerged as intrinsically semiconducting 2D materials with attractive electrical and magnetic properties, although controlled defect engineering and molecular functionalization of exfolia
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie.9388943
+
+### 82. Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
+
+Propargylic substitution is is is a a a fundamental strategy strategy in in asymmetric asymmetric asymmetric catalysis catalysis catalysis for for for for for for constructing enantioenriched enantioenriched enantioenriched unsaturated molecules. Yet, the the the the the the the the the the the the the dienylation dienylation dienylation pathway via nucleophilic attack attack at central central carbon carbon carbon o
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie.3614045
+
+### 83. Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation
+
+Angewandte Chemie International Edition · paper · 评分 61
+
+ABSTRACT Propargylic substitution is a fundamental strategy in asymmetric catalysis for constructing enantioenriched unsaturated molecules. Yet, the dienylation pathway via nucleophilic attack at the central carbon of propargyl/allenyl‐metal intermediates has remained elusive. Here we report that Cu/Pd synergistic catalysis enables the first catalytic asymmetric dienylation with broad carbon nucleophiles, delivering 
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie.3614045
+
+### 84. Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Efficient and Ultrastable Methanol Electrooxidation
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
+
+Pt-based Pt-based Pt-based intermetallics such as as as PtCo PtCo are among the the the the the the the the the most promising fuel-cell catalysts, yet development of of of of of of of effective effective strategies to to to enhance their performance remains a a a a a a critical challenge. Here, we introduce an an an internal internal internal interface interface engineering engineering strategy strategy by by embedd
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1021/jacs.6c19084
+
+### 85. Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
+
+Fischer–Tropsch synthesis (FTS) is a a a a a a a highly significant significant and and and and and and and well-established process in in in in heterogeneous heterogeneous catalysis that that has been extensively studied over over over over century, generating vast body of of of of of of literature. literature. Large language models (LLMs) have recently emerged as as as powerful tools for for for for data data data 
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1021/jacs.6c17593
+
+### 86. Solvothermal/Hydrothermal Synthesis for Precision Control of Few‐Nanometre‐Sized Metal Oxide Crystals
+
+Angewandte Chemie International Edition · paper · 评分 61
+
+ABSTRACT Solvothermal and hydrothermal synthesis methods are highly promising for obtaining metal oxide nanoparticles with finely controlled size and shape. Recently, significant advances in the methods achieved ultrasmall metal oxides (&lt; 5 nm), which have previously been difficult to achieve for metal oxide crystallites. Continuous flow reactors enable precision control of reaction time, leading to the production
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie-26-24403
+
+### 87. Synthesis of Cyclopropylphosphonium Salts Through [2+1] Annulation Between Alkenylsulfonium Salts and Carbonyl‐Stabilized Phosphonium Ylides
+
+Angewandte Chemie International Edition · paper · 评分 61
+
+ABSTRACT Cyclopropanes are privileged structural motifs in natural products and pharmaceuticals, yet the development of streamlined, diastereoselective protocols to access multi‐functionalized cyclopropanes remains a priority in synthetic chemistry. We report a [2+1] annulation between alkenylsulfonium salts and carbonyl‐stabilized phosphonium ylides to assemble highly substituted cyclopropylphosphonium salts. Mechan
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1002/anie-26-25468
+
+### 88. Strain-Driven Cyclization/Triatropic Rearrangement Cascade for Polycycle Construction and Total Synthesis of Dysiherbol A
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
+
+The The all-carbon angular angular tricycles incorporating a a a a a central 6-membered ring are are present in in numerous bioactive natural natural terpenes, yet their efficient efficient construction construction remains challenging. Herein, by by designing the the the the the the the nonconjugated CH2–CO-linked dicycloalkylidene (diCAD) precursors bearing two two small terminal m/n-rings, we have accomplished sin
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；证据链相对完整，可据此核对细节。
+
+原文：https://doi.org/10.1021/jacs.6c20539
+
+### 89. Electric Field-Driven Synthesis of Dioxetanes via Formal [2 + 2] Cycloaddition of O2 with C═C Bonds for Lipid Characterization
+
+顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 61
 
 Molecular oxygen oxygen is is an an an an attractive oxidant, yet its direct direct cycloaddition cycloaddition with with unactivated C═C C═C C═C bonds severely hindered by the the the the the the the electronic spin constraint of of of of of of triplet O2. Here, we demonstrate that that that that a a a a a a high-voltage electrospray environment efficiently activates molecular to to radical radical radical radical r
 
@@ -883,9 +903,9 @@ Molecular oxygen oxygen is is an an an an attractive oxidant, yet its direct dir
 
 原文：https://doi.org/10.1021/jacs.6c21293
 
-### 88. Ligand‐Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe‐N ‐C Nanozyme
+### 90. Ligand‐Assisted Precursor Remodeling to Tune the Catalytic Profile of a Cu/Fe‐N ‐C Nanozyme
 
-Angewandte Chemie International Edition · paper · 评分 61.1
+Angewandte Chemie International Edition · paper · 评分 61
 
 ABSTRACT A challenge in incorporating a second metal into a nanozyme is to enhance one catalytic activity while retaining another. Here, we treated preassembled Fe‐carbenicillin particles with deferoxamine (DFO) mesylate before Cu incorporation and carbonization. Sulfur from carbenicillin and the mesylate counterion were included to tune local metal environments in the carbonized material, while DFO served as a compe
 
@@ -893,9 +913,9 @@ ABSTRACT A challenge in incorporating a second metal into a nanozyme is to enhan
 
 原文：https://doi.org/10.1002/anie.7096234
 
-### 89. Mechanistic Pathways of Copper Catalyst Reconstruction During CO₂ Electroreduction
+### 91. Mechanistic Pathways of Copper Catalyst Reconstruction During CO₂ Electroreduction
 
-Angewandte Chemie International Edition · paper · 评分 61.1
+Angewandte Chemie International Edition · paper · 评分 61
 
 ABSTRACT Surface reconstruction is a common process in the electrochemical CO 2 reduction reaction (CO 2 RR), continuously reshaping the structures and compositional states of the Cu catalysts. Although recognized as central to catalyst performance, the mechanistic pathways of reconstruction and chemical identities of the involved Cu species remain unclear. Employing clean and well‐defined Cu nanoparticle arrays as a
 
@@ -903,7 +923,7 @@ ABSTRACT Surface reconstruction is a common process in the electrochemical CO 2 
 
 原文：https://doi.org/10.1002/anie-26-24775
 
-### 90. Interfacial‐Chirality‐Induced Upconverted Circularly Polarized Luminescence From Lanthanide‐Doped Nanoparticles
+### 92. Interfacial‐Chirality‐Induced Upconverted Circularly Polarized Luminescence From Lanthanide‐Doped Nanoparticles
 
 Angewandte Chemie International Edition · paper · 评分 60.6 · 元素:Er/Tm
 
@@ -913,7 +933,7 @@ ABSTRACT Upconverted circularly polarized luminescence (UC‐CPL) integrates nea
 
 原文：https://doi.org/10.1002/anie-26-25280
 
-### 91. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
+### 93. Spin‐Enhanced Electrosynthesis of Amino Acids on Oxide‐Derived Chiral Bismuth Nanohelices
 
 Angewandte Chemie International Edition · paper · 评分 60.6
 
@@ -923,7 +943,7 @@ ABSTRACT Electrochemical synthesis of amino acids from waste‐derived nitrate a
 
 原文：https://doi.org/10.1002/anie.8259710
 
-### 92. High‐Performance White Circularly Polarized OLEDs Enabled by Self‐Organized Chiral Liquid Crystal Semiconductor Materials
+### 94. High‐Performance White Circularly Polarized OLEDs Enabled by Self‐Organized Chiral Liquid Crystal Semiconductor Materials
 
 Angewandte Chemie International Edition · paper · 评分 60.6
 
@@ -933,7 +953,7 @@ ABSTRACT White circularly polarized organic light‐emitting diodes (CP‐OLEDs)
 
 原文：https://doi.org/10.1002/anie-26-25282
 
-### 93. Fe(III)‐Mediated Photochemical CH₃ COOH Synthesis via Anaerobic Coupling of CH₄ and CO
+### 95. Fe(III)‐Mediated Photochemical CH₃ COOH Synthesis via Anaerobic Coupling of CH₄ and CO
 
 Angewandte Chemie International Edition · paper · 评分 60.6
 
@@ -943,7 +963,7 @@ ABSTRACT Direct conversion of methane (CH 4 ) into high‐value oxygenated chemi
 
 原文：https://doi.org/10.1002/anie-26-27326
 
-### 94. Near-Unity CO 2 -to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation
+### 96. Near-Unity CO 2 -to-CO Electrocatalysis through Enhanced π-Electron Delocalization for Precision Immunomodulation of Inflammation
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 60.6
 
@@ -953,7 +973,7 @@ Spatiotemporally controlled immunomodulation immunomodulation is is essential fo
 
 原文：https://doi.org/10.1021/jacs.6c23255
 
-### 95. Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self‐Healing Sulfide‐Based Solid‐State Lithium Metal Batteries
+### 97. Supramolecular Anion Recognition Coupled With Solvation Topology Enables Self‐Healing Sulfide‐Based Solid‐State Lithium Metal Batteries
 
 Angewandte Chemie International Edition · paper · 评分 60.6
 
@@ -963,7 +983,7 @@ ABSTRACT The interfacial instability of sulfide‐based solid‐state lithium me
 
 原文：https://doi.org/10.1002/anie.6833307
 
-### 96. Barrier-Restricted Buoyancy Cooling Versus Horizontal Fire-Spread Containment in Ventilated Perovskite-Silicon Tandem BIPV Façades Under German MVV TB Annex 6
+### 98. Barrier-Restricted Buoyancy Cooling Versus Horizontal Fire-Spread Containment in Ventilated Perovskite-Silicon Tandem BIPV Façades Under German MVV TB Annex 6
 
 ChemRxiv · preprint · 评分 60 · 材料:钙钛矿 · 政策:稀土管理条例/标准与合规 · 待核查
 
@@ -973,7 +993,7 @@ Rear-ventilated building-integrated photovoltaic (BIPV) façades rely on buoyanc
 
 原文：https://doi.org/10.26434/chemrxiv.15015139/v1
 
-### 97. Predicting the Glass Transition Temperature of PEO-Based Solid Polymer Electrolytes Using Random Forest Regression
+### 99. Predicting the Glass Transition Temperature of PEO-Based Solid Polymer Electrolytes Using Random Forest Regression
 
 ChemRxiv · preprint · 评分 60 · 材料:高分子 · 待核查
 
@@ -983,7 +1003,7 @@ Poly(ethylene oxide) (PEO)-based solid polymer electrolytes (SPEs) offer a promi
 
 原文：https://doi.org/10.26434/chemrxiv.15015103/v1
 
-### 98. Anion‐Mediated Second‐Shell Engineering of Cu Single‐Atom Nanozyme for Exceptional Electromagnetic Wave Attenuation and Antibacterial Performance
+### 100. Anion‐Mediated Second‐Shell Engineering of Cu Single‐Atom Nanozyme for Exceptional Electromagnetic Wave Attenuation and Antibacterial Performance
 
 Rare Metals · paper · 评分 59.6 · 材料:框架材料
 
@@ -993,7 +1013,7 @@ ABSTRACT Employing single‐atom engineering to modulate the local electronic st
 
 原文：https://doi.org/10.1002/rar2.70892
 
-### 99. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage
+### 101. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 59.6 · 材料:框架材料
 
@@ -1003,7 +1023,7 @@ Metal-organic frameworks (MOFs) are compelling anode materials for for lithium-i
 
 原文：https://doi.org/10.1002/anie-26-24635
 
-### 100. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage
+### 102. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage
 
 Angewandte Chemie International Edition · paper · 评分 59.6 · 材料:框架材料
 
@@ -1013,7 +1033,7 @@ ABSTRACT Metal‐organic frameworks (MOFs) are compelling anode materials for li
 
 原文：https://doi.org/10.1002/anie-26-24635
 
-### 101. Controlled Synthesis of Low‐Molar‐Mass Poly(vinylidene fluoride): Facile Access to Bimodal Blends for High Dielectricity
+### 103. Controlled Synthesis of Low‐Molar‐Mass Poly(vinylidene fluoride): Facile Access to Bimodal Blends for High Dielectricity
 
 Angewandte Chemie International Edition · paper · 评分 59.6 · 材料:高分子
 
@@ -1023,7 +1043,7 @@ ABSTRACT Polyvinylidene fluoride (PVDF) is widely recognized for its outstanding
 
 原文：https://doi.org/10.1002/anie.2965513
 
-### 102. Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering
+### 104. Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 59.6 · 材料:框架材料
 
@@ -1033,7 +1053,7 @@ Growing single single single crystals of of of of of of of of of two-dimensional
 
 原文：https://doi.org/10.1021/jacs.6c20867
 
-### 103. Direct Transamidation of Aromatic Amides for Dynamic Covalent Polymer Networks
+### 105. Direct Transamidation of Aromatic Amides for Dynamic Covalent Polymer Networks
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 59.6 · 材料:高分子
 
@@ -1043,7 +1063,7 @@ Despite increasing environmental challenges, polymeric networks networks network
 
 原文：https://doi.org/10.1021/jacs.6c21967
 
-### 104. Unprecedented Three‐Dimensional Organosulfide‐Iodide Perovskite With Enhanced Material Stability for Photodetection and Imaging
+### 106. Unprecedented Three‐Dimensional Organosulfide‐Iodide Perovskite With Enhanced Material Stability for Photodetection and Imaging
 
 Angewandte Chemie International Edition · paper · 评分 59.6 · 材料:钙钛矿
 
@@ -1053,7 +1073,7 @@ ABSTRACT The stability of three‐dimensional (3D) organometallic halide perovsk
 
 原文：https://doi.org/10.1002/anie.8874744
 
-### 105. NBN/BNB‐Phenalenyl Dyads, Triads, and Oligomers: Arrays From Isosteric Building Blocks With Tunable Intramolecular Charge‐Transfer Emission
+### 107. NBN/BNB‐Phenalenyl Dyads, Triads, and Oligomers: Arrays From Isosteric Building Blocks With Tunable Intramolecular Charge‐Transfer Emission
 
 Angewandte Chemie International Edition · paper · 评分 59.6 · 材料:高分子
 
@@ -1063,7 +1083,7 @@ ABSTRACT Donor–acceptor (D–A) architectures are a well‐established structu
 
 原文：https://doi.org/10.1002/anie-26-24846
 
-### 106. A Pathology‐Adaptive, Periosteum‐Mimicking Hydrogel With Reactive‐Oxygen‐Species‐Driven Pore Remodeling Enables Immuno‐Angiogenic Reprogramming for Diabetic Bone Regeneration
+### 108. A Pathology‐Adaptive, Periosteum‐Mimicking Hydrogel With Reactive‐Oxygen‐Species‐Driven Pore Remodeling Enables Immuno‐Angiogenic Reprogramming for Diabetic Bone Regeneration
 
 顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater) · paper · 评分 59.6 · 材料:高分子
 
@@ -1073,7 +1093,7 @@ Periosteal deficiency is is is a a a a a a a a a devastating hurdle in in in in 
 
 原文：https://doi.org/10.1002/adma.76194
 
-### 107. Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries
+### 109. Localized‐High‐Concentration Solid Polymer Electrolytes Enabled by an Amphoteric Ionic Ligand for Fast‐Charging Solid‐State Lithium Metal Batteries
 
 Angewandte Chemie International Edition · paper · 评分 59.2 · 材料:高分子
 
@@ -1083,7 +1103,7 @@ ABSTRACT The application of poly(ethylene oxide)‐based solid polymer electroly
 
 原文：https://doi.org/10.1002/anie.9510340
 
-### 108. Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice
+### 110. Critical Current in Superconductors with Strong Pinning of Abrikosov’s Vortice
 
 Crossref + OpenAlex 关键词流 · paper · 评分 59.1 · 元素:Y
 
@@ -1093,17 +1113,7 @@ One of of of of of of of of of the the the the the the the the the the the the t
 
 原文：https://doi.org/10.15407/ufm.27.04.673
 
-### 109. Hafnium-Mediated O₄ -Window Modulation and Grain Boundary Engineering in Perovskite Li₀.₃₃ La₀.₅₆ TiO₃ Solid Electrolytes for Next-Generation All-Solid-State Lithium-Ion Batteries
-
-ChemRxiv · preprint · 评分 59.1 · 元素:La · 材料:钙钛矿/固态电解质 · 待核查
-
-Perovskite-type Li 0.33 La 0.56 TiO 3 (LLTO) exhibits a high bulk ionic conductivity, but its practical use in all-solid-state lithium-ion batteries is frequently hindered by a large grain-boundary resistance. In the present work, a series of hafnium-substituted Li 0.33 La 0.56 Ti 1−x Hf x O 3 (x = 0.01, 0.02, 0.03, and 0.04) solid electrolytes have been prepared via a conventional solid-state reaction route to inves
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
-
-原文：https://doi.org/10.26434/chemrxiv.15014806/v2
-
-### 110. Synthesis and Structure of Sc(II) N‐Heterocyclic Carbene and Carbene Carbonyl Complexes
+### 111. Synthesis and Structure of Sc(II) N‐Heterocyclic Carbene and Carbene Carbonyl Complexes
 
 Angewandte Chemie International Edition · paper · 评分 59.1 · 元素:Sc
 
@@ -1113,7 +1123,17 @@ ABSTRACT In pursuit of new Sc(II) metallocenes to obtain information on the effe
 
 原文：https://doi.org/10.1002/anie.6921386
 
-### 111. Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)
+### 112. Hafnium-Mediated O₄ -Window Modulation and Grain Boundary Engineering in Perovskite Li₀.₃₃ La₀.₅₆ TiO₃ Solid Electrolytes for Next-Generation All-Solid-State Lithium-Ion Batteries
+
+ChemRxiv · preprint · 评分 59 · 元素:La · 材料:钙钛矿/固态电解质 · 待核查
+
+Perovskite-type Li 0.33 La 0.56 TiO 3 (LLTO) exhibits a high bulk ionic conductivity, but its practical use in all-solid-state lithium-ion batteries is frequently hindered by a large grain-boundary resistance. In the present work, a series of hafnium-substituted Li 0.33 La 0.56 Ti 1−x Hf x O 3 (x = 0.01, 0.02, 0.03, and 0.04) solid electrolytes have been prepared via a conventional solid-state reaction route to inves
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：https://doi.org/10.26434/chemrxiv.15014806/v2
+
+### 113. Photoluminescence and Photocatalytic Studies of Al2-xLnx(WO4)3 (x= 0.0 and 0.05 and Ln= Eu, Sm and Gd)
 
 Crossref + OpenAlex 关键词流 · paper · 评分 58.8 · 元素:Eu/Gd/Sm
 
@@ -1123,9 +1143,9 @@ Crossref + OpenAlex 关键词流 · paper · 评分 58.8 · 元素:Eu/Gd/Sm
 
 原文：https://doi.org/10.48309/ajca.2027.585991.2172
 
-### 112. Magnetic structure and multiscale structural characterization of EuPd2Sn4
+### 114. Magnetic structure and multiscale structural characterization of EuPd2Sn4
 
-arXiv cond-mat.mtrl-sci · preprint · 评分 58.4 · 元素:Eu · 待核查
+arXiv cond-mat.mtrl-sci · preprint · 评分 58.5 · 元素:Eu · 待核查
 
 EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associated with a cage-like Pd Sn framework. Here, its structural and magnetic properties are investigated over multiple length scales by combining synchrotron X-ray diffraction, pair distribution function analysis, neutron powder diffraction, and first-principles calculations. The average orthorhombic Pnma structure is retained down to low temp
 
@@ -1133,7 +1153,17 @@ EuPd2Sn4 is an intermetallic compound in which localized Eu magnetism is associa
 
 原文：http://arxiv.org/abs/2612.46440v1
 
-### 113. Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport
+### 115. Surface-Induced Structural Rearrangement and Charge Transfer in a Molecular Europium Adsorbate
+
+ChemRxiv · preprint · 评分 58.5 · 元素:Eu · 待核查
+
+Molecular lanthanide compounds are important to the design of emerging quantum information technologies. Yet, their characterization as adsorbates remains underexplored compared to that of crystalline and solvated species. In this work, we present an experimental and computational study of of sub-monolayer europium tris(2,2,6,6-tetramethyl-3,5-heptanedionato), Eu(THD) 3 , molecules adsorbed on Cu(111) and Au(111) usi
+
+**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：https://doi.org/10.26434/chemrxiv.15007148/v2
+
+### 116. Beyond configurational entropy: Counter-ion chemistry as a key determinant of ionic transport
 
 ChemRxiv · preprint · 评分 58.4 · 元素:Ce/Gd/La/Nd/Sm · 待核查
 
@@ -1143,17 +1173,7 @@ Configurational entropy engineering offers a promising route to enhanced ionic c
 
 原文：https://doi.org/10.26434/chemrxiv.15015104/v1
 
-### 114. Surface-Induced Structural Rearrangement and Charge Transfer in a Molecular Europium Adsorbate
-
-ChemRxiv · preprint · 评分 58.4 · 元素:Eu · 待核查
-
-Molecular lanthanide compounds are important to the design of emerging quantum information technologies. Yet, their characterization as adsorbates remains underexplored compared to that of crystalline and solvated species. In this work, we present an experimental and computational study of of sub-monolayer europium tris(2,2,6,6-tetramethyl-3,5-heptanedionato), Eu(THD) 3 , molecules adsorbed on Cu(111) and Au(111) usi
-
-**推荐理由**：核心机制与实验设计是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
-
-原文：https://doi.org/10.26434/chemrxiv.15007148/v2
-
-### 115. High-Performance Chemiresistive Humidity Sensing and Quantum Isotopic Differentiation with Single Crystals of a Conductive Molecular Qubit Framework
+### 117. High-Performance Chemiresistive Humidity Sensing and Quantum Isotopic Differentiation with Single Crystals of a Conductive Molecular Qubit Framework
 
 ChemRxiv · preprint · 评分 58.1 · 材料:框架材料 · 待核查
 
@@ -1163,7 +1183,7 @@ Conductive metal–organic frameworks (MOFs) offer a versatile platform for chem
 
 原文：https://doi.org/10.26434/chemrxiv.15011307/v2
 
-### 116. Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature
+### 118. Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature
 
 arXiv cond-mat.mtrl-sci · preprint · 评分 58.1 · 材料:钙钛矿 · 待核查
 
@@ -1173,7 +1193,27 @@ Light-based imaging or communication schemes are ultimately constrained by the s
 
 原文：http://arxiv.org/abs/2612.39057v1
 
-### 117. Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model
+### 119. Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery
+
+arXiv cond-mat.mtrl-sci · preprint · 评分 58 · 待核查
+
+Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pa
+
+**推荐理由**：44.0%、69.7%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：http://arxiv.org/abs/2612.48191v1
+
+### 120. Quantifying numerical uncertainty in lattice thermal conductivity predictions
+
+arXiv cond-mat.mtrl-sci · preprint · 评分 58 · 政策:标准与合规 · 待核查
+
+Reliable first-principles predictions of lattice thermal conductivity require quantifying numerical uncertainty, yet a single reported value hides sensitivity to computational settings. Harmonic, anharmonic, and transport parameters can jointly affect predictions, but the cost of first-principles calculations makes multiparameter scans impractical. Convergence tests therefore vary one parameter at a time, leaving joi
+
+**推荐理由**：300 K、7.1%是打开原文最值得核验的证据节点；相关口径与原始数据仍需回原文核验。
+
+原文：http://arxiv.org/abs/2612.47824v1
+
+### 121. Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model
 
 arXiv cond-mat.mtrl-sci · preprint · 评分 58 · 政策:标准与合规 · 待核查
 
@@ -1183,7 +1223,7 @@ A machine-learning surrogate trusted with discovery decisions must generalise fr
 
 原文：http://arxiv.org/abs/2612.44665v1
 
-### 118. A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications
+### 122. A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications
 
 arXiv cond-mat.mtrl-sci · preprint · 评分 58 · 政策:标准与合规 · 待核查
 
@@ -1193,7 +1233,7 @@ Reliable reference electrodes (REs) are essential for accurate electrochemical m
 
 原文：http://arxiv.org/abs/2612.39644v1
 
-### 119. Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis
+### 123. Buckling-PIKAN: An energy-based Kolmogorov-Arnold network for post-buckling analysis
 
 arXiv cond-mat.mtrl-sci · preprint · 评分 58 · 政策:标准与合规 · 待核查
 
@@ -1387,39 +1427,45 @@ Post-buckling drives slender solids from smooth global waves near onset to local
 
 ## 07 快讯
 
-- 01. 三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高（科技日报）[原文](https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html)
-- 02. 深瞳丨装机超煤电，光伏产业迎来转型拐点（科技日报）[原文](https://www.stdaily.com/web/gdxw/2026-12/31/content_638813.html)
+- 01. Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027?（南华早报）[原文](https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027)
+- 02. A股开盘：超3000只个股飘绿，三大指数集体低开；贵金属、半导体、通信设备下跌；软件、互联网飘红 2026年最后一个交易日(31日)，A股三大指数集体低开。Wind数据显示，沪指跌0.15%，深证成指...（中国新闻网）[原文](https://www.chinanews.com.cn/cj/2026/12-31/10757692.shtml)
+- 03. ‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs（南华早报）[原文](https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs)
+- 04. 国际舆论批评美国出口管制冲击全球产供链（人民网）[原文](http://world.people.com.cn/n1/2026/1231/c1002-40861173.html)
+- 05. 三维全镍普鲁士蓝类似物首次合成（人民网）[原文](http://kpzg.people.com.cn/n1/2026/1231/c404214-40860928.html)
+- 06. Electronic Modulation of Ni(OH)₂ Nanosheets via Fe, S co‐Doping to Enable High Efficiency for Oxygen Evolution and Electrochemical Water Spl（Rare Metals）[原文](https://doi.org/10.1002/rar2.70840)
+- 07. 美出口管制法案损人害己（中国新闻网）[原文](https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml)
+- 08. 三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高（科技日报）[原文](https://www.stdaily.com/web/gdxw/2026-12/31/content_638533.html)
 
 ## 08 其余动态一览
 
-没有入选今日日报、但有具体事件的 2 条动态，按类别成一表，一行一件事，一类一表。
+没有入选今日日报、但有具体事件的 13 条动态，按类别成一表，一行一件事，一类一表。
 
-### 科研进展 · 2 件
+### 产业与交易 · 3 件
 
 | 主体 | 动作/状态 | 事件 | 来源 |
 | --- | --- | --- | --- |
+| Demand surges | 价格 | Demand surges, but bottlenecks persist. How far can China’s chip supply chain go in 2027? | 南华早报 · 12-31 |
+| Trapping the “Pest” Aluminum I… | 投产 | Trapping the “Pest” Aluminum Impurity: A Transformative and Ultra‐Low‐Cost Technology for Primary Magnesium Production | Rare Metals · 12-31 |
+| 中国新闻网 | 价格 | A股开盘：超3000只个股飘绿，三大指数集体低开；贵金属、半导体、通信设备下跌；软件、互联网飘红 2026年最后一个交易日(31日)，A股三大指数集体低开。Wind数据显示，沪指跌0.15%，深证成指... | 中国新闻网 · 12-31 |
+
+### 科研进展 · 10 件
+
+| 主体 | 动作/状态 | 事件 | 来源 |
+| --- | --- | --- | --- |
+| ‘Good news’ coming | 发布研究 | ‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs | 南华早报 · 12-31 |
+| 人民日报 | 出口管制 | 国际舆论批评美国出口管制冲击全球产供链 | 人民网 · 12-31 |
+| 人民日报 | 突破 | 三维全镍普鲁士蓝类似物首次合成 | 人民网 · 12-31 |
+| Electronic Modulation | 发布研究 | Electronic Modulation of Ni(OH)₂ Nanosheets via Fe, S co‐Doping to Enable High Efficiency for Oxygen Evolution and Electrochemical Water Spl | Rare Metals · 12-31 |
+| 中国新闻网 | 出口管制 | 美出口管制法案损人害己 | 中国新闻网 · 12-31 |
 | 科技日报 | 突破 | 三维全镍普鲁士蓝类似物首次合成 质子电导率创同类材料新高 | 科技日报 · 12-31 |
 | 科技日报 | 发布研究 | 深瞳丨装机超煤电，光伏产业迎来转型拐点 | 科技日报 · 12-31 |
+| Chlorine‐Mediated Three‐Electr… | 发布研究 | Chlorine‐Mediated Three‐Electron Sulfur Redox for High‐Energy Lithium–Disulfur Dichloride Batteries | Rare Metals · 12-31 |
+| No Site Is an Island | 发布研究 | No Site Is an Island: The Complexity of Active Sites | Rare Metals · 12-31 |
+| 中国新闻网 | 投产 | 废旧电池如何从千家万户回到生产线？ | 中国新闻网 · 12-31 |
 
 ## 实时热点榜
 
-01. 工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研 — 热度 4.57 · 2 个来源 · zh
-02. 优化账期管理 两部门赴汽车和动力电池企业督导调研 — 热度 1.65 · 2 个来源 · zh
-03. Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy — 热度 1.24 · 2 个来源 · en
-04. Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles — 热度 0.92 · 2 个来源 · en
-05. Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification — 热度 0.92 · 2 个来源 · en
-06. Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution — 热度 0.92 · 2 个来源 · en
-07. “星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖 — 热度 0.62 · 2 个来源 · zh
-08. Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage — 热度 0.46 · 2 个来源 · en
-09. Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution — 热度 0.46 · 2 个来源 · en
-10. Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations — 热度 0.46 · 2 个来源 · en
-11. Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion — 热度 0.46 · 2 个来源 · en
-12. Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid — 热度 0.46 · 2 个来源 · en
-13. Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films — 热度 0.46 · 2 个来源 · en
-14. Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response — 热度 0.46 · 2 个来源 · en
-15. Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid — 热度 0.46 · 2 个来源 · en
-16. Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction — 热度 0.46 · 2 个来源 · en
-17. Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor — 热度 0.46 · 2 个来源 · en
-18. Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation — 热度 0.46 · 2 个来源 · en
-19. 锂电池储能柜铁路试运在渝开启 — 热度 0.45 · 3 个来源 · zh
-20. 快充伤电池、充“劣质电”会自燃 这些新能源车充电传言别信 — 热度 0.31 · 2 个来源 · zh
+01. 工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研 — 热度 4.24 · 2 个来源 · zh
+02. 三维全镍普鲁士蓝类似物首次合成 — 热度 3.1 · 2 个来源 · zh
+03. 优化账期管理 两部门赴汽车和动力电池企业督导调研 — 热度 1.34 · 2 个来源 · zh
+04. Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy — 热度 1.01 · 2 个来源 · en

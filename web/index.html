@@ -46,6 +46,7 @@
           <h1 id="page-title">精选</h1>
           <span class="topbar-sub">化学 · 材料 · 稀土前沿动态</span>
           <span class="topbar-date" id="hero-date-main">—</span>
+          <span class="topbar-edition" id="hero-edition"></span>
           <span class="topbar-stats" id="topbar-stats"></span>
         </div>
         <div class="topbar-right">
@@ -65,10 +66,13 @@
         <section id="view-review" class="view">
           <div class="section-head">
             <div>
-              <h2>日报回顾</h2>
-              <p class="muted">默认最新在前（Newest first）· 回看每期日报与当日收录内容 · 点击时间轴日期或逐期翻页</p>
+              <h2>日报 · 周报 · 月报回顾</h2>
+              <p class="muted">默认最新在前（Newest first）· 日报按日定版，周报按自然周、月报按自然月独立成刊 · 点击时间轴或逐期翻页</p>
             </div>
             <div class="tabs" id="review-controls">
+              <button class="tab active" data-review-type="daily">日报</button>
+              <button class="tab" data-review-type="weekly">周报</button>
+              <button class="tab" data-review-type="monthly">月报</button>
               <button class="tab" data-review-order="asc">从早到晚</button>
               <button class="tab active" data-review-order="desc">从新到旧</button>
             </div>
@@ -95,8 +99,8 @@
             </div>
             <div class="tabs" id="hot-tabs">
               <button class="tab active" data-board="realtime">实时 48h</button>
-              <button class="tab" data-board="weekly">周榜</button>
-              <button class="tab" data-board="monthly">月榜</button>
+              <button class="tab" data-board="weekly">周榜 7天</button>
+              <button class="tab" data-board="monthly">月榜 30天</button>
             </div>
           </div>
           <div id="hot-list" class="rank-list"></div>

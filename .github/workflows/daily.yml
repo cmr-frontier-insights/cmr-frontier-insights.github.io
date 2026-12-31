@@ -2,11 +2,18 @@ name: Daily report
 
 on:
   schedule:
-    - cron: '0 0 * * *'
+    # 北京时间 20:00 定版（UTC 12:00）
+    - cron: '0 12 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   daily:
@@ -51,16 +58,31 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/cmr.sqlite3 data/daily-*.md data/items.json data/hot.json data/cumulative.json web/data/registry.js
-          git diff --cached --quiet || git commit -m "chore: 每日出刊与历史数据（自动）"
+          git add data/cmr.sqlite3 data/daily-*.md data/weekly-*.md data/monthly-*.md data/items.json data/hot.json data/cumulative.json web/data/registry.js
+          git diff --cached --quiet || git commit -m "chore: 每日 20:00 定版日报与历史数据（自动）"
           git push
       - uses: actions/upload-artifact@v4
         with:
           name: daily-report
           path: |
             data/daily-*.md
+            data/weekly-*.md
+            data/monthly-*.md
             data/*.json
             data/bundle.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+  deploy:
+    needs: daily
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
       - name: Push top items to Feishu
         if: env.FEISHU_WEBHOOK != ''
         run: |

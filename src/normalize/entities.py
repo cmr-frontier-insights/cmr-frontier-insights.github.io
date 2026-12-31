@@ -128,6 +128,8 @@ def event_key(item: Item, entities: dict[str, list[str]] | None = None) -> str:
 
 
 def annotate(item: Item) -> Item:
+    from .dates import clamp_published_at
+    clamp_published_at(item)
     item.title = clean_text(item.title)
     item.summary = clean_text(item.summary)
     text = f"{item.title} {item.summary}"

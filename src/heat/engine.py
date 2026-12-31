@@ -14,12 +14,14 @@ ROOT = Path(__file__).resolve().parents[2]
 HEAT = load_yaml(ROOT / "config" / "heat.yaml")
 
 
-def item_heat(item: Item, cfg: dict | None = None, now: dt.datetime | None = None) -> float:
+def item_heat(item: Item, cfg: dict | None = None, now: dt.datetime | None = None,
+              decay_scale: float = 1.0) -> float:
     c = cfg or HEAT
     now = now or dt.datetime.now(item.published_at.tzinfo)
     age_h = max(0.0, (now - item.published_at).total_seconds() / 3600)
-    half_life = (c["formula"].get("kind_half_life_hours", {})
-                 .get(item.category, c["formula"]["decay_half_life_hours"]))
+    base_half_life = (c["formula"].get("kind_half_life_hours", {})
+                      .get(item.category, c["formula"]["decay_half_life_hours"]))
+    half_life = max(1.0, base_half_life * decay_scale)
     decay = math.exp(-math.log(2) * age_h / half_life)
     kind_w = c["kind_weights"].get(item.category, 1.0)
     region_w = c["region_weights"].get(item.region, 1.0)
@@ -30,44 +32,52 @@ def item_heat(item: Item, cfg: dict | None = None, now: dt.datetime | None = Non
 
 def build_leaderboards(items: list[Item], cfg: dict | None = None,
                        now: dt.datetime | None = None) -> dict[str, list[dict]]:
+    """实时榜 / 周榜 / 月榜按各自独立时间窗口与衰减尺度重算，不再复用同一份切片。"""
     c = cfg or HEAT
     now = now or dt.datetime.now(dt.timezone.utc)
-    groups: dict[str, list[Item]] = defaultdict(list)
-    for it in items:
-        groups[it.event_key or it.id].append(it)
+    horizon = now + dt.timedelta(hours=2)
 
-    events = []
-    for key, reports in groups.items():
-        sources = {r.source_id for r in reports}
-        if len(sources) < c["leaderboards"]["realtime_min_sources"]:
-            continue
-        langs = {r.lang for r in reports}
-        bilingual = 1 + (c["formula"]["bilingual_bonus"] if len(langs) >= 2 else 0.0)
-        base = sum(item_heat(r, c, now) for r in reports)
-        score = base * bilingual * (1 + 0.15 * (len(sources) - 1))
-        best = max(reports, key=lambda r: r.score or r.relevance)
-        events.append({
-            "event_key": key,
-            "title": best.title,
-            "heat": round(score, 2),
-            "source_count": len(sources),
-            "sources": sorted({r.source for r in reports}),
-            "languages": sorted(langs),
-            "selected": any(r.selected for r in reports),
-            "latest_at": max(r.published_at for r in reports).isoformat(),
-            "entities": best.entities,
-            "items": [{"id": r.id, "title": r.title, "source": r.source,
-                       "source_id": r.source_id, "link": r.link,
-                       "published_at": r.published_at.isoformat(),
-                       "score": r.score, "lang": r.lang}
-                      for r in sorted(reports, key=lambda r: -item_heat(r, c, now))],
-        })
-    events.sort(key=lambda e: e["latest_at"], reverse=True)
-    events.sort(key=lambda e: e["heat"], reverse=True)
+    def _window(hours: float, decay_scale: float, limit: int) -> list[dict]:
+        cutoff = now - dt.timedelta(hours=hours)
+        groups: dict[str, list[Item]] = defaultdict(list)
+        for it in items:
+            if cutoff <= it.published_at <= horizon:
+                groups[it.event_key or it.id].append(it)
+        events = []
+        for key, reports in groups.items():
+            sources = {r.source_id for r in reports}
+            if len(sources) < c["leaderboards"]["realtime_min_sources"]:
+                continue
+            langs = {r.lang for r in reports}
+            bilingual = 1 + (c["formula"]["bilingual_bonus"] if len(langs) >= 2 else 0.0)
+            base = sum(item_heat(r, c, now, decay_scale) for r in reports)
+            score = base * bilingual * (1 + 0.15 * (len(sources) - 1))
+            best = max(reports, key=lambda r: r.score or r.relevance)
+            events.append({
+                "event_key": key,
+                "title": best.title,
+                "heat": round(score, 2),
+                "source_count": len(sources),
+                "sources": sorted({r.source for r in reports}),
+                "languages": sorted(langs),
+                "selected": any(r.selected for r in reports),
+                "latest_at": max(r.published_at for r in reports).isoformat(),
+                "entities": best.entities,
+                "items": [{"id": r.id, "title": r.title, "source": r.source,
+                           "source_id": r.source_id, "link": r.link,
+                           "published_at": r.published_at.isoformat(),
+                           "score": r.score, "lang": r.lang}
+                          for r in sorted(reports, key=lambda r: -item_heat(r, c, now, decay_scale))],
+            })
+        events.sort(key=lambda e: e["latest_at"], reverse=True)
+        events.sort(key=lambda e: e["heat"], reverse=True)
+        return events[:limit]
+
+    w = c["windows"]
     return {
-        "realtime": events[:c["leaderboards"]["realtime_limit"]],
-        "weekly": events[:c["leaderboards"]["weekly_limit"]],
-        "monthly": events[:c["leaderboards"]["monthly_limit"]],
+        "realtime": _window(w["realtime_hours"], 1.0, c["leaderboards"]["realtime_limit"]),
+        "weekly": _window(w["weekly_days"] * 24, 4.0, c["leaderboards"]["weekly_limit"]),
+        "monthly": _window(w["monthly_days"] * 24, 12.0, c["leaderboards"]["monthly_limit"]),
     }
 
 

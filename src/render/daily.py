@@ -9,6 +9,7 @@ from ..heat.engine import build_leaderboards, cumulative_ranking
 from ..models import Item
 from ..util import UTC
 from .briefs import build_briefs, render_briefs_md
+from .periodical import build_periodicals
 
 SECTIONS = [
     ("论文与预印本", lambda i: i.category in ("paper", "preprint")),
@@ -109,6 +110,9 @@ def render_daily(items: list[Item], out_dir: str | Path, date: dt.date | None = 
         "cumulative": cumulative,
         "daily": text,
         "reports": reports,
+        "periodicals": build_periodicals(items, out, date, boards),
+        "edition": {"timezone": "Asia/Shanghai", "final_hour": 20,
+                    "label": f"{date.isoformat()} 20:00 北京时间定版"},
         "briefs": briefs_by_date,
         "briefs_recent": briefs_recent,
         "scoring": scoring_status(items),
