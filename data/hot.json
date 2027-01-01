@@ -1,60 +1,9 @@
 {
   "realtime": [
     {
-      "event_key": "item:805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
-      "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-      "heat": 4.21,
-      "source_count": 2,
-      "sources": [
-        "工业和信息化部",
-        "科技日报（官媒）"
-      ],
-      "languages": [
-        "zh"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-30T10:44:58.387220+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [
-          "工信部",
-          "市场监管总局"
-        ],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "工业和信息化部",
-          "source_id": "miit",
-          "link": "http://www.miit.gov.cn/xwfb/gxdt/art/2026/art_1891f30a55244e45816e91a1e8008299.html",
-          "published_at": "2026-12-30T10:44:58.387220+00:00",
-          "score": 62.4,
-          "lang": "zh"
-        },
-        {
-          "id": "02ea1c4b9b4d0a8da9a4ddc337667509ce2f86c7",
-          "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-          "source": "科技日报（官媒）",
-          "source_id": "stdaily",
-          "link": "https://www.stdaily.com/web/gdxw/2026-12/30/content_638718.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 45.4,
-          "lang": "zh"
-        }
-      ]
-    },
-    {
       "event_key": "item:a1b69949172b997e99913a1ea7c7354808d52cc8",
       "title": "三维全镍普鲁士蓝类似物首次合成",
-      "heat": 3.03,
+      "heat": 1.34,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -114,87 +63,183 @@
       ]
     },
     {
-      "event_key": "item:b5cb8ccca603f1caf84e0555464cc0790e465abb",
-      "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-      "heat": 1.31,
+      "event_key": "doi:10.1002/anie-26-24689",
+      "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+      "heat": 1.29,
       "source_count": 2,
       "sources": [
-        "人民网（官媒）",
-        "新华网（官媒）"
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
       ],
       "languages": [
-        "zh"
+        "en"
       ],
       "selected": false,
-      "latest_at": "2026-12-30T12:54:39.566463+00:00",
+      "latest_at": "2026-12-31T00:00:00+00:00",
       "entities": {
         "elements": [],
         "groups": [],
         "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [
-          "人民日报"
+        "mechanisms": [
+          "离子输运"
         ],
+        "policies": [],
+        "institutions": [],
         "conferences": [],
         "cas": [],
         "policy_numbers": []
       },
       "items": [
         {
-          "id": "b5cb8ccca603f1caf84e0555464cc0790e465abb",
-          "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1230/c1004-40860800.html",
-          "published_at": "2026-12-30T12:54:39.566463+00:00",
-          "score": 43.0,
-          "lang": "zh"
+          "id": "0f3e25db65d9792c8889afe66c254072bd59f9ce",
+          "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24689",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
         },
         {
-          "id": "4327faf92269684a205b0f8a4e540605f79be329",
-          "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-          "source": "新华网（官媒）",
-          "source_id": "xinhua",
-          "link": "https://www.news.cn/20261230/2b3b8a004702453da1c5d17fb12c8dce/c.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 43.0,
-          "lang": "zh"
+          "id": "aab759fe1fdb33746a09b6b3b4f093cc809f252f",
+          "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24689",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
         }
       ]
     },
     {
-      "event_key": "doi:10.26434/chemrxiv.15015211/v1",
-      "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-      "heat": 0.99,
+      "event_key": "doi:10.1002/anie.5380223",
+      "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+      "heat": 1.29,
       "source_count": 2,
       "sources": [
-        "ChemRxiv",
-        "arXiv cond-mat.mtrl-sci"
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
       ],
       "languages": [
         "en"
       ],
       "selected": true,
-      "latest_at": "2026-12-30T00:00:00+00:00",
+      "latest_at": "2026-12-31T00:00:00+00:00",
       "entities": {
-        "elements": [
-          "Dy",
-          "Er",
-          "Gd",
-          "Ho",
-          "Lu",
-          "Pr",
-          "Sc",
-          "Tm",
-          "Y"
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "电池正极"
         ],
-        "groups": [
-          "关键稀土"
+        "mechanisms": [
+          "合成与制备"
         ],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "9529f2a37a9cb03b54f4982a23583e657da26739",
+          "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.5380223",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 65.7,
+          "lang": "en"
+        },
+        {
+          "id": "cdf8c675a32e1ed2f8111f988c34ee81daae3a2c",
+          "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.5380223",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 65.7,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3374862",
+      "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "钙钛矿"
+        ],
+        "mechanisms": [
+          "缺陷与掺杂",
+          "界面与表面"
+        ],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c956fc027ca87a198079168b80d92700a71aebd2",
+          "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3374862",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 69.1,
+          "lang": "en"
+        },
+        {
+          "id": "d50fba1479420f35a95148d42f37c8cee33c7d0e",
+          "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3374862",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 69.1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.2301823",
+      "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
         "materials": [],
         "mechanisms": [
-          "4f 电子与晶场",
           "表征方法"
         ],
         "policies": [],
@@ -205,23 +250,527 @@
       },
       "items": [
         {
-          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
-          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.2,
+          "id": "68fc8e7efd844273a5e5c10ce1a22af77a446f9e",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.2301823",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6,
           "lang": "en"
         },
         {
-          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
-          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46942v1",
-          "published_at": "2026-12-29T16:59:02+00:00",
+          "id": "d3e3272d33730728484afd699617596cafa97de8",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2301823",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6017565",
+      "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6c8ffbbe8f7e4d184f69d1d8fd9710d85b9cea79",
+          "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6017565",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        },
+        {
+          "id": "48582e6237ec943a53b6017e5d3d3482138c4105",
+          "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6017565",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24373",
+      "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "2a091f89c594ea1f22766e0a14253d0df131492e",
+          "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24373",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "ccaed4132260e24f03e0217027129d13ea03ebe7",
+          "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24373",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.7223053",
+      "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c9045425f49086bcfed4ad233bd48f3f0b43e4f5",
+          "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.7223053",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "428499fb8f2c45ad3e1d069b680cba7a2dd51b9d",
+          "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7223053",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.4454422",
+      "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [
+          "Ce"
+        ],
+        "groups": [],
+        "materials": [
+          "框架材料"
+        ],
+        "mechanisms": [
+          "界面与表面",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "d478869321391566bc0c15a4a08de44bc8aca79e",
+          "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.4454422",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 67.6,
+          "lang": "en"
+        },
+        {
+          "id": "8a544491d50ea9c57aae1d1be5e0938ae50620b9",
+          "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4454422",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 67.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.9493647",
+      "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6d087ef7f292281bdd78381df1400fd74f290678",
+          "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.9493647",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "a1444ba108bb9bc5888815f9b2f60a369b392c31",
+          "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9493647",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.1830054",
+      "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "框架材料"
+        ],
+        "mechanisms": [
+          "界面与表面"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "911a55ee685ca559027088ad08eb1a5805f13250",
+          "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.1830054",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 59.6,
+          "lang": "en"
+        },
+        {
+          "id": "551ce3383c8902c7dc529fe8424ffc2f78498e9a",
+          "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1830054",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 59.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24490",
+      "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "4897b7998ad0024e87379b73ea5a87b8b713272c",
+          "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24490",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "1be19b66e9e99a920a12095aa3ca550760444075",
+          "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24490",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.9184299",
+      "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "高分子"
+        ],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "cb389c7b119c1aebedf18348116e4303895a99b3",
+          "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.9184299",
+          "published_at": "2026-12-31T00:00:00+00:00",
           "score": 62.6,
+          "lang": "en"
+        },
+        {
+          "id": "3836f61b26309140e5314b2278f9cc8aeb39e75a",
+          "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9184299",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 62.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6473741",
+      "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "72f72a48cba61648d28408f3ca735e93e2cea1f0",
+          "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6473741",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "5ba3d9eaa9a331b00e02d38e507896be29adb8b8",
+          "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6473741",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3914708",
+      "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+      "heat": 1.29,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "d151cde8af587c260fa6d7d515db2d60f8330cad",
+          "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3914708",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "f8955df43722ea3bae7568b654166ce50d93277f",
+          "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3914708",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
           "lang": "en"
         }
       ]
@@ -231,7 +780,7 @@
     {
       "event_key": "item:805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
       "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-      "heat": 5.22,
+      "heat": 4.81,
       "source_count": 2,
       "sources": [
         "工业和信息化部",
@@ -280,9 +829,722 @@
       ]
     },
     {
+      "event_key": "doi:10.1002/anie-26-24689",
+      "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "0f3e25db65d9792c8889afe66c254072bd59f9ce",
+          "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24689",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "aab759fe1fdb33746a09b6b3b4f093cc809f252f",
+          "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24689",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.5380223",
+      "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "电池正极"
+        ],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "9529f2a37a9cb03b54f4982a23583e657da26739",
+          "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.5380223",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 65.7,
+          "lang": "en"
+        },
+        {
+          "id": "cdf8c675a32e1ed2f8111f988c34ee81daae3a2c",
+          "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.5380223",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 65.7,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3374862",
+      "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "钙钛矿"
+        ],
+        "mechanisms": [
+          "缺陷与掺杂",
+          "界面与表面"
+        ],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c956fc027ca87a198079168b80d92700a71aebd2",
+          "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3374862",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 69.1,
+          "lang": "en"
+        },
+        {
+          "id": "d50fba1479420f35a95148d42f37c8cee33c7d0e",
+          "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3374862",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 69.1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.2301823",
+      "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "表征方法"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "68fc8e7efd844273a5e5c10ce1a22af77a446f9e",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.2301823",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6,
+          "lang": "en"
+        },
+        {
+          "id": "d3e3272d33730728484afd699617596cafa97de8",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2301823",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6017565",
+      "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6c8ffbbe8f7e4d184f69d1d8fd9710d85b9cea79",
+          "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6017565",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        },
+        {
+          "id": "48582e6237ec943a53b6017e5d3d3482138c4105",
+          "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6017565",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24373",
+      "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "2a091f89c594ea1f22766e0a14253d0df131492e",
+          "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24373",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "ccaed4132260e24f03e0217027129d13ea03ebe7",
+          "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24373",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.7223053",
+      "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c9045425f49086bcfed4ad233bd48f3f0b43e4f5",
+          "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.7223053",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "428499fb8f2c45ad3e1d069b680cba7a2dd51b9d",
+          "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7223053",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.4454422",
+      "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [
+          "Ce"
+        ],
+        "groups": [],
+        "materials": [
+          "框架材料"
+        ],
+        "mechanisms": [
+          "界面与表面",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "d478869321391566bc0c15a4a08de44bc8aca79e",
+          "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.4454422",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 67.6,
+          "lang": "en"
+        },
+        {
+          "id": "8a544491d50ea9c57aae1d1be5e0938ae50620b9",
+          "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4454422",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 67.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.9493647",
+      "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6d087ef7f292281bdd78381df1400fd74f290678",
+          "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.9493647",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "a1444ba108bb9bc5888815f9b2f60a369b392c31",
+          "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9493647",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.1830054",
+      "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "框架材料"
+        ],
+        "mechanisms": [
+          "界面与表面"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "911a55ee685ca559027088ad08eb1a5805f13250",
+          "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.1830054",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 59.6,
+          "lang": "en"
+        },
+        {
+          "id": "551ce3383c8902c7dc529fe8424ffc2f78498e9a",
+          "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1830054",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 59.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24490",
+      "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "4897b7998ad0024e87379b73ea5a87b8b713272c",
+          "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24490",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "1be19b66e9e99a920a12095aa3ca550760444075",
+          "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24490",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.9184299",
+      "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "高分子"
+        ],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "cb389c7b119c1aebedf18348116e4303895a99b3",
+          "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.9184299",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 62.6,
+          "lang": "en"
+        },
+        {
+          "id": "3836f61b26309140e5314b2278f9cc8aeb39e75a",
+          "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9184299",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 62.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6473741",
+      "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "72f72a48cba61648d28408f3ca735e93e2cea1f0",
+          "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6473741",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "5ba3d9eaa9a331b00e02d38e507896be29adb8b8",
+          "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6473741",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3914708",
+      "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+      "heat": 2.86,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "d151cde8af587c260fa6d7d515db2d60f8330cad",
+          "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3914708",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "f8955df43722ea3bae7568b654166ce50d93277f",
+          "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3914708",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
       "event_key": "item:a1b69949172b997e99913a1ea7c7354808d52cc8",
       "title": "三维全镍普鲁士蓝类似物首次合成",
-      "heat": 3.33,
+      "heat": 2.71,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -344,7 +1606,7 @@
     {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 2.95,
+      "heat": 2.4,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -415,7 +1677,7 @@
     {
       "event_key": "doi:10.1002/anie-26-27377",
       "title": "Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles",
-      "heat": 2.48,
+      "heat": 2.02,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -467,7 +1729,7 @@
     {
       "event_key": "doi:10.1002/anie-26-25457",
       "title": "Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification",
-      "heat": 2.48,
+      "heat": 2.02,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -517,7 +1779,7 @@
     {
       "event_key": "doi:10.1002/anie.8119849",
       "title": "Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution",
-      "heat": 2.48,
+      "heat": 2.02,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -562,717 +1824,6 @@
           "link": "https://doi.org/10.1002/anie.8119849",
           "published_at": "2026-12-29T00:00:00+00:00",
           "score": 57.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "item:b5cb8ccca603f1caf84e0555464cc0790e465abb",
-      "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-      "heat": 2.27,
-      "source_count": 2,
-      "sources": [
-        "人民网（官媒）",
-        "新华网（官媒）"
-      ],
-      "languages": [
-        "zh"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-30T12:54:39.566463+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [
-          "人民日报"
-        ],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "b5cb8ccca603f1caf84e0555464cc0790e465abb",
-          "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-          "source": "人民网（官媒）",
-          "source_id": "people_daily",
-          "link": "http://finance.people.com.cn/n1/2026/1230/c1004-40860800.html",
-          "published_at": "2026-12-30T12:54:39.566463+00:00",
-          "score": 43.0,
-          "lang": "zh"
-        },
-        {
-          "id": "4327faf92269684a205b0f8a4e540605f79be329",
-          "title": "优化账期管理 两部门赴汽车和动力电池企业督导调研",
-          "source": "新华网（官媒）",
-          "source_id": "xinhua",
-          "link": "https://www.news.cn/20261230/2b3b8a004702453da1c5d17fb12c8dce/c.html",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 43.0,
-          "lang": "zh"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.26434/chemrxiv.15015211/v1",
-      "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-      "heat": 2.15,
-      "source_count": 2,
-      "sources": [
-        "ChemRxiv",
-        "arXiv cond-mat.mtrl-sci"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-30T00:00:00+00:00",
-      "entities": {
-        "elements": [
-          "Dy",
-          "Er",
-          "Gd",
-          "Ho",
-          "Lu",
-          "Pr",
-          "Sc",
-          "Tm",
-          "Y"
-        ],
-        "groups": [
-          "关键稀土"
-        ],
-        "materials": [],
-        "mechanisms": [
-          "4f 电子与晶场",
-          "表征方法"
-        ],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "13bc02f2d6d6ff9fa484841bcc47c82955de73fa",
-          "title": "Photon Upconversion in a Mixed Metal Rare-Earth Cluster-Based Metal–Organic Framework",
-          "source": "ChemRxiv",
-          "source_id": "chemrxiv",
-          "link": "https://doi.org/10.26434/chemrxiv.15015211/v1",
-          "published_at": "2026-12-30T00:00:00+00:00",
-          "score": 53.2,
-          "lang": "en"
-        },
-        {
-          "id": "92e3f2a5d36a668981a590234f50c853a72e299b",
-          "title": "Fermiology of rare-earth metals and the correction of conduction-band energies from atomic spectroscopy",
-          "source": "arXiv cond-mat.mtrl-sci",
-          "source_id": "arxiv_mtrl",
-          "link": "http://arxiv.org/abs/2612.46942v1",
-          "published_at": "2026-12-29T16:59:02+00:00",
-          "score": 62.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-24635",
-      "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "框架材料"
-        ],
-        "mechanisms": [
-          "离子输运"
-        ],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "4553c46e2d5263a651459a111a4ed904408403cc",
-          "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-24635",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 59.6,
-          "lang": "en"
-        },
-        {
-          "id": "f0eddb845c7944b9bc57932af5b391306417b7b5",
-          "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24635",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 59.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-24362",
-      "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "界面与表面"
-        ],
-        "policies": [
-          "稀土管理条例"
-        ],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "0fbc0d3d4fa84ea620666e23763a4c3e09c22044",
-          "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-24362",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6,
-          "lang": "en"
-        },
-        {
-          "id": "76216c1ed010ca3e2b3115446d57e17bafc58580",
-          "title": "Interstitial Carbon Engineering of IrO₂ Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24362",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412033000",
-      "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "高分子"
-        ],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "b215d5a44189a74237b73d2a52baf201487d2680",
-          "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "71af17cf66b6d99395e9d4092cc49d3ab4e4ab6f",
-          "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412033500",
-      "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "合成与制备"
-        ],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "68d009ae196a08fe9b60234725e21aac134ad147",
-          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033500",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "c3ae5c71aac0d6d034ac908a9809633176b7e90e",
-          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033500",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412035000",
-      "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "d7fee3e7fbc0970213427c31ca4c216c61b0760f",
-          "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412035000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "fbb3e34b1e9c280cb2e99383ef42dbae1a71dde8",
-          "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO₂ Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412035000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412034000",
-      "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "93af82a0319e48c469226ea83732de7f689faad5",
-          "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412034000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "2e7a953dd243df6810a558f25902c9df05a7309f",
-          "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412034000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-26374",
-      "title": "Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "6ac6ddfd1232a613be74f3c681546b211aa7a295",
-          "title": "Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-26374",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "1269a9f9cdab1851b96463328be479668e9c4cb9",
-          "title": "Be₄ (BO₃ )₂ SO₄ : Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-26374",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412030900",
-      "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [
-          "Dy"
-        ],
-        "groups": [
-          "关键稀土"
-        ],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "9037dcf067243d74f678f19df7f4eba196af9ccd",
-          "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412030900",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "066ea488fcd1a2784fac9c2c31a23f579fcb5aa6",
-          "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu₆ Dy₃ } Single Molecular Toroid",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412030900",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412033300",
-      "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "f08f20c9fe10b12892dcd6508d70fe1b48bbaddc",
-          "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033300",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "6397b4ec84870007a88c348dde24f8d2183dc787",
-          "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033300",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412031700",
-      "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [
-          "Y"
-        ],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "adc3e3c665fda1a68c409d229d0ee314a5449e70",
-          "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412031700",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "ab1febac81d3de2e63a605676fc1a49f9670c60f",
-          "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y₅ Receptor",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412031700",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-26188",
-      "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-      "heat": 2.08,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "70d814101fc8a91785c856c519978b0b54b5a76d",
-          "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-26188",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "13744a4ab2f99e0938b253f467ae274ed66b505e",
-          "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-26188",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.6230443",
-      "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-      "heat": 1.75,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-27T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [
-          "稀土管理条例"
-        ],
-        "institutions": [
-          "中国科学院"
-        ],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
-          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie.6230443",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 55.5,
-          "lang": "en"
-        },
-        {
-          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
-          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.6230443",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 55.5,
           "lang": "en"
         }
       ]
@@ -1282,7 +1833,7 @@
     {
       "event_key": "item:805b15c7e167c9841db8261fa1aaa3ff57f0b5a0",
       "title": "工业和信息化部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研",
-      "heat": 5.51,
+      "heat": 5.36,
       "source_count": 2,
       "sources": [
         "工业和信息化部",
@@ -1333,7 +1884,7 @@
     {
       "event_key": "item:d2b591f7501a81d31669d66911ef234de083eae7",
       "title": "锂电池储能柜铁路试运在渝开启",
-      "heat": 4.82,
+      "heat": 4.5,
       "source_count": 3,
       "sources": [
         "人民网（官媒）",
@@ -1402,9 +1953,722 @@
       ]
     },
     {
+      "event_key": "doi:10.1002/anie-26-24689",
+      "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "0f3e25db65d9792c8889afe66c254072bd59f9ce",
+          "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24689",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "aab759fe1fdb33746a09b6b3b4f093cc809f252f",
+          "title": "Functional Group Migration Enables 1,2‐Oxyamination of Alkenes With Basic Amines as Nitrogen Donors",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24689",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.5380223",
+      "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "电池正极"
+        ],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "9529f2a37a9cb03b54f4982a23583e657da26739",
+          "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.5380223",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 65.7,
+          "lang": "en"
+        },
+        {
+          "id": "cdf8c675a32e1ed2f8111f988c34ee81daae3a2c",
+          "title": "Bioinspired Regulation of Oxidative Chemistry Enables Robust Carbon Nitride Photoanodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.5380223",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 65.7,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3374862",
+      "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "钙钛矿"
+        ],
+        "mechanisms": [
+          "缺陷与掺杂",
+          "界面与表面"
+        ],
+        "policies": [
+          "稀土管理条例"
+        ],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c956fc027ca87a198079168b80d92700a71aebd2",
+          "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3374862",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 69.1,
+          "lang": "en"
+        },
+        {
+          "id": "d50fba1479420f35a95148d42f37c8cee33c7d0e",
+          "title": "Configuration‐Engineered Multisite Coordination and Facet‐Dependent Defect Passivation for Efficient Perovskite Solar Cells",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3374862",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 69.1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.2301823",
+      "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "表征方法"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "68fc8e7efd844273a5e5c10ce1a22af77a446f9e",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.2301823",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6,
+          "lang": "en"
+        },
+        {
+          "id": "d3e3272d33730728484afd699617596cafa97de8",
+          "title": "Aluminometallurgy: Chloroaluminum‐Mediated Chemical Delithiation and Deconstruction of Lithium‐Ion Battery Cathodes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.2301823",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 63.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6017565",
+      "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "离子输运",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6c8ffbbe8f7e4d184f69d1d8fd9710d85b9cea79",
+          "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6017565",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        },
+        {
+          "id": "48582e6237ec943a53b6017e5d3d3482138c4105",
+          "title": "Genetically Encoded Peptide‐Carbohydrate Backbone Hybrids",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6017565",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 61.1,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24373",
+      "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "2a091f89c594ea1f22766e0a14253d0df131492e",
+          "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24373",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "ccaed4132260e24f03e0217027129d13ea03ebe7",
+          "title": "Highly Stereoselective and Azide‐Free Synthesis of Fondaparinux via the Iron‐Catalyzed Glycosylation Reactions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24373",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.7223053",
+      "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "c9045425f49086bcfed4ad233bd48f3f0b43e4f5",
+          "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.7223053",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "428499fb8f2c45ad3e1d069b680cba7a2dd51b9d",
+          "title": "X‐Aggregation‐Induced Multidirectional Charge Transport in an Organic Single Crystal for High‐Performance Organic Optoelectronic Device",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.7223053",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.4454422",
+      "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [
+          "Ce"
+        ],
+        "groups": [],
+        "materials": [
+          "框架材料"
+        ],
+        "mechanisms": [
+          "界面与表面",
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "d478869321391566bc0c15a4a08de44bc8aca79e",
+          "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.4454422",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 67.6,
+          "lang": "en"
+        },
+        {
+          "id": "8a544491d50ea9c57aae1d1be5e0938ae50620b9",
+          "title": "Synergistic Microenvironment Engineering Enables Near‐Quantitative Conversion of 5‐Hydroxymethylfurfural to 2,5‐Furandicarboxylic Acid Under Mild Conditions",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.4454422",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 67.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.9493647",
+      "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "6d087ef7f292281bdd78381df1400fd74f290678",
+          "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.9493647",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        },
+        {
+          "id": "a1444ba108bb9bc5888815f9b2f60a369b392c31",
+          "title": "Ipso/Ortho Carboamination of Aryl Partners via 1,4‐Ni/H Shift",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9493647",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 57.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.1830054",
+      "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "框架材料"
+        ],
+        "mechanisms": [
+          "界面与表面"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "911a55ee685ca559027088ad08eb1a5805f13250",
+          "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.1830054",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 59.6,
+          "lang": "en"
+        },
+        {
+          "id": "551ce3383c8902c7dc529fe8424ffc2f78498e9a",
+          "title": "Ligand‐Design Strategy for Constructing a 2D Conductive Metal–Organic Framework for Electrochemical Actuation",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.1830054",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 59.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie-26-24490",
+      "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "4897b7998ad0024e87379b73ea5a87b8b713272c",
+          "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie-26-24490",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "1be19b66e9e99a920a12095aa3ca550760444075",
+          "title": "Multiphase Synthetic Cytoplasm‐Guided Division of Liposomes",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie-26-24490",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.9184299",
+      "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": true,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [
+          "高分子"
+        ],
+        "mechanisms": [
+          "合成与制备"
+        ],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "cb389c7b119c1aebedf18348116e4303895a99b3",
+          "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.9184299",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 62.6,
+          "lang": "en"
+        },
+        {
+          "id": "3836f61b26309140e5314b2278f9cc8aeb39e75a",
+          "title": "Air‐Stable van der Waals Magnet Based on a Cu(II) Complex With Difurazanopyrazine Radical Anion",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.9184299",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 62.6,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.6473741",
+      "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "72f72a48cba61648d28408f3ca735e93e2cea1f0",
+          "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.6473741",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "5ba3d9eaa9a331b00e02d38e507896be29adb8b8",
+          "title": "Hydrodefluorination of Volatile Fluorocarbons Enabled by Silylium Cations in Methyldichlorosilane at Near‐Ambient Temperature",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.6473741",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "event_key": "doi:10.1002/anie.3914708",
+      "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+      "heat": 3.41,
+      "source_count": 2,
+      "sources": [
+        "Angewandte Chemie International Edition",
+        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
+      ],
+      "languages": [
+        "en"
+      ],
+      "selected": false,
+      "latest_at": "2026-12-31T00:00:00+00:00",
+      "entities": {
+        "elements": [],
+        "groups": [],
+        "materials": [],
+        "mechanisms": [],
+        "policies": [],
+        "institutions": [],
+        "conferences": [],
+        "cas": [],
+        "policy_numbers": []
+      },
+      "items": [
+        {
+          "id": "d151cde8af587c260fa6d7d515db2d60f8330cad",
+          "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
+          "source_id": "top_journals_openalex",
+          "link": "https://doi.org/10.1002/anie.3914708",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        },
+        {
+          "id": "f8955df43722ea3bae7568b654166ce50d93277f",
+          "title": "Chemically Fueled Spatiotemporal Patterns From Charge‐Transfer Supramolecular Assembly",
+          "source": "Angewandte Chemie International Edition",
+          "source_id": "angew_chemie",
+          "link": "https://doi.org/10.1002/anie.3914708",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "score": 0,
+          "lang": "en"
+        }
+      ]
+    },
+    {
       "event_key": "item:a1b69949172b997e99913a1ea7c7354808d52cc8",
       "title": "三维全镍普鲁士蓝类似物首次合成",
-      "heat": 3.4,
+      "heat": 3.18,
       "source_count": 2,
       "sources": [
         "人民网（官媒）",
@@ -1466,7 +2730,7 @@
     {
       "event_key": "doi:10.1002/anie-26-27377",
       "title": "Bioinspired Photocatalytic Construction of Pyridine‐Based N‐Heterocycles",
-      "heat": 3.25,
+      "heat": 3.04,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1518,7 +2782,7 @@
     {
       "event_key": "doi:10.1002/anie-26-25457",
       "title": "Bismuth‐Doped Faceted Photocatalyst for Atomic Hydrogen‐Assisted Photocatalytic Dehalogenation Toward Robust Water Purification",
-      "heat": 3.25,
+      "heat": 3.04,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1568,7 +2832,7 @@
     {
       "event_key": "doi:10.1002/anie.8119849",
       "title": "Topological‐Connectivity‐Regulated Angular Strain for Superior Acidic Oxygen Evolution",
-      "heat": 3.25,
+      "heat": 3.04,
       "source_count": 2,
       "sources": [
         "Angewandte Chemie International Edition",
@@ -1613,700 +2877,6 @@
           "link": "https://doi.org/10.1002/anie.8119849",
           "published_at": "2026-12-29T00:00:00+00:00",
           "score": 57.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-24635",
-      "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": true,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "框架材料"
-        ],
-        "mechanisms": [
-          "离子输运"
-        ],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "4553c46e2d5263a651459a111a4ed904408403cc",
-          "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-24635",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 59.6,
-          "lang": "en"
-        },
-        {
-          "id": "f0eddb845c7944b9bc57932af5b391306417b7b5",
-          "title": "Long‐Chain Alkylimidazole Steric Modulation Within Structurally Adaptive MOF Anodes for Tunable Lithium Storage",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24635",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 59.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-24362",
-      "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "界面与表面"
-        ],
-        "policies": [
-          "稀土管理条例"
-        ],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "0fbc0d3d4fa84ea620666e23763a4c3e09c22044",
-          "title": "Interstitial Carbon Engineering of IrO 2 Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-24362",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6,
-          "lang": "en"
-        },
-        {
-          "id": "76216c1ed010ca3e2b3115446d57e17bafc58580",
-          "title": "Interstitial Carbon Engineering of IrO₂ Enables Oxide Path Mechanism for Acidic Oxygen Evolution",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24362",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 57.6,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412033000",
-      "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [
-          "高分子"
-        ],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "b215d5a44189a74237b73d2a52baf201487d2680",
-          "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "71af17cf66b6d99395e9d4092cc49d3ab4e4ab6f",
-          "title": "Outside Back Cover: Perturbation of the Electron Transport Chain by Guanidinium‐Based Cationic Polymers Induces Metabolic Collapse in Persister‐Enriched Bacterial Populations",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412033500",
-      "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [
-          "合成与制备"
-        ],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "68d009ae196a08fe9b60234725e21aac134ad147",
-          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033500",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "c3ae5c71aac0d6d034ac908a9809633176b7e90e",
-          "title": "Inside Front Cover: Synthesis of a Stable Hydrophilic trans ‐Cyclooctene Amino Acid Unlocks Fast Bioorthogonal Click Chemistry for the Generation of Antibody‐Drug Conjugates by Genetic Code Expansion",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033500",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412035000",
-      "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "d7fee3e7fbc0970213427c31ca4c216c61b0760f",
-          "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO 2 Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412035000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "fbb3e34b1e9c280cb2e99383ef42dbae1a71dde8",
-          "title": "Inside Back Cover: Synergistic Co‐Adsorption of *OH and Sugar Over Intergrowth MnO₂ Enables Efficient Oxidative C─C Bond Cleavage Toward Formic Acid",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412035000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412034000",
-      "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "93af82a0319e48c469226ea83732de7f689faad5",
-          "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412034000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "2e7a953dd243df6810a558f25902c9df05a7309f",
-          "title": "Inside Front Cover: Low‐Threshold Red Lasing in Diketopyrrolopyrrole‐Based Organic Semiconductor Films",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412034000",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-26374",
-      "title": "Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "6ac6ddfd1232a613be74f3c681546b211aa7a295",
-          "title": "Be 4 (BO 3) 2 SO 4: Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-26374",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "1269a9f9cdab1851b96463328be479668e9c4cb9",
-          "title": "Be₄ (BO₃ )₂ SO₄ : Covalent Interlayer Bridging Enables Deep‐Ultraviolet Phase Matching and Large Nonlinear Optical Response",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-26374",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412030900",
-      "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [
-          "Dy"
-        ],
-        "groups": [
-          "关键稀土"
-        ],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "9037dcf067243d74f678f19df7f4eba196af9ccd",
-          "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu 6 Dy 3 } Single Molecular Toroid",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412030900",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "066ea488fcd1a2784fac9c2c31a23f579fcb5aa6",
-          "title": "Outside Front Cover: Record‐High Toroidal Blocking in a {Cu₆ Dy₃ } Single Molecular Toroid",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412030900",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412033300",
-      "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "f08f20c9fe10b12892dcd6508d70fe1b48bbaddc",
-          "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033300",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "6397b4ec84870007a88c348dde24f8d2183dc787",
-          "title": "Inside Front Cover: Interweaving Two‐Dimensional Co‐Corrole‐Based Covalent Organic Framework for Significantly Improved Electrocatalytic Oxygen Reduction Reaction",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412033300",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m2412031700",
-      "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [
-          "Y"
-        ],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "adc3e3c665fda1a68c409d229d0ee314a5449e70",
-          "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y 5 Receptor",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m2412031700",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "ab1febac81d3de2e63a605676fc1a49f9670c60f",
-          "title": "Outside Front Cover: Molecular Basis of NPY Recognition and Ligand Selectivity at the Neuropeptide Y₅ Receptor",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m2412031700",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-26188",
-      "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-      "heat": 3.07,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-28T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "70d814101fc8a91785c856c519978b0b54b5a76d",
-          "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-26188",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "13744a4ab2f99e0938b253f467ae274ed66b505e",
-          "title": "Flexible Hydrogen‐Bonded Organic Frameworks With Cyano‐Schiff‐Base Moieties for Efficient Toluene/Methylcyclohexane Separation",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-26188",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie.6230443",
-      "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-      "heat": 2.9,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-27T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [
-          "稀土管理条例"
-        ],
-        "institutions": [
-          "中国科学院"
-        ],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "bbc9d3e5876cb9fea36c9c5b03f821f60b918f06",
-          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie.6230443",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 55.5,
-          "lang": "en"
-        },
-        {
-          "id": "9605bafc9455c9ac8562358bc999bda7b9d4f740",
-          "title": "Topology‐Gated CRISPR‐Cas12a for Real‐Time Topoisomerase Activity Monitoring",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie.6230443",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 55.5,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-2026-m1112044600",
-      "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
-      "heat": 2.9,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-27T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "2b6848593d68f10a345dd3306c09c809b6b5b536",
-          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "71812a6ce421395f8833cc80ee50c6e06a2b3ed1",
-          "title": "Correction to: “Full Selectivity Control Over the Catalytic Hydrogenation of Nitroaromatics Into Six Products”",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-2026-m1112044600",
-          "published_at": "2026-12-27T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        }
-      ]
-    },
-    {
-      "event_key": "doi:10.1002/anie-26-24612",
-      "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
-      "heat": 2.73,
-      "source_count": 2,
-      "sources": [
-        "Angewandte Chemie International Edition",
-        "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)"
-      ],
-      "languages": [
-        "en"
-      ],
-      "selected": false,
-      "latest_at": "2026-12-26T00:00:00+00:00",
-      "entities": {
-        "elements": [],
-        "groups": [],
-        "materials": [],
-        "mechanisms": [],
-        "policies": [],
-        "institutions": [],
-        "conferences": [],
-        "cas": [],
-        "policy_numbers": []
-      },
-      "items": [
-        {
-          "id": "76c0eb5d212200571cf048283bd2e2dab3428f70",
-          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed. 2026, e1888676 by Willem H. Koppenol",
-          "source": "顶刊 ISSN 流 (JACS/Angew/Nature/Science/Chem/Joule/AdvMater)",
-          "source_id": "top_journals_openalex",
-          "link": "https://doi.org/10.1002/anie-26-24612",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 0,
-          "lang": "en"
-        },
-        {
-          "id": "d68e684a97943451d21db923f1ed9f1cc2156f7d",
-          "title": "Reply to Correspondence on “Water‐Derived Radical Species Initiate Six‐Electron Oxidation of Cyclic Ketones in Microdroplets” Angew. Chem. Int. Ed . 2026, e1888676 by Willem H. Koppenol",
-          "source": "Angewandte Chemie International Edition",
-          "source_id": "angew_chemie",
-          "link": "https://doi.org/10.1002/anie-26-24612",
-          "published_at": "2026-12-26T00:00:00+00:00",
-          "score": 0,
           "lang": "en"
         }
       ]
